@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 69,
+  "name": "Datadog",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "docs.datadoghq.com/api"
+ },
+ "finding": {
+  "one_liner": "Cloud-scale monitoring and security platform providing observability, APM, log management, and AI tooling via a broad REST API and official MCP server.",
+  "auth_methods": [
+   "api_key",
+   "token",
+   "oauth2"
+  ],
+  "auth_note": "Authenticate to the API using an API key via the DD-API-KEY header, and an Application key via DD-APPLICATION-KEY for read requests. Personal Access Tokens or Service Access Tokens are recommended for AI agents and MCP clients.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free trial or free tier account self-serve to generate API keys, tokens, and access the platform.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers infrastructure monitoring, metrics, events, dashboards, monitors, logs, services, and account management.",
+  "mcp": "official",
+  "mcp_note": "Datadog provides an official Model Context Protocol (MCP) server that connects AI agents to Datadog observability tools and data.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for self-serve access, use the broad REST API, or connect the official Datadog MCP server immediately.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.datadoghq.com/api/latest/",
+    "quote": "Authenticate to the API with an API key using the header DD-API-KEY. For some endpoints, you also need an Application key, which uses the header DD-APPLICATION-KEY."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.datadoghq.com/pricing/",
+    "quote": "When your free trial ends, you can choose to upgrade to a paid plan or move to the Free tier. On the Free tier, you get up to five Basic hosts with 1-day metric retention, at no cost."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.datadoghq.com/api/latest/",
+    "quote": "The Datadog API is an HTTP REST API. The API uses resource-oriented URLs to call the API, uses status codes to indicate the success or failure of requests, returns JSON from all requests"
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/datadog-labs/mcp-server",
+    "quote": "Official Datadog MCP Server · Datadog's managed MCP server connects your AI agents to Datadog's observability tools and data."
+   },
+   {
+    "field": "verdict",
+    "url": "https://github.com/datadog-labs/mcp-server",
+    "quote": "claude mcp add --transport http datadog https://mcp.datadoghq.com/v1/mcp"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Datadog API authentication developer documentation docs.datadoghq.com/api",
+  "Datadog API access pricing plan requirements",
+  "Datadog MCP server official"
+ ],
+ "picked": [
+  "https://docs.datadoghq.com/api/latest/",
+  "https://docs.datadoghq.com/api/latest/authentication/",
+  "https://docs.datadoghq.com/account_management/api-app-keys/",
+  "https://docs.datadoghq.com/api/latest/using-the-api/",
+  "https://www.datadoghq.com/pricing/",
+  "https://docs.datadoghq.com/mcp_server/",
+  "https://github.com/datadog-labs/mcp-server"
+ ],
+ "read": [
+  "https://docs.datadoghq.com/api/latest/",
+  "https://docs.datadoghq.com/api/latest/authentication/",
+  "https://docs.datadoghq.com/account_management/api-app-keys/",
+  "https://docs.datadoghq.com/api/latest/using-the-api/",
+  "https://www.datadoghq.com/pricing/",
+  "https://docs.datadoghq.com/mcp_server/",
+  "https://github.com/datadog-labs/mcp-server"
+ ]
+}

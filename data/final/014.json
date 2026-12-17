@@ -1,0 +1,108 @@
+{
+ "app": {
+  "id": 14,
+  "name": "Front",
+  "category": "Support and Helpdesk",
+  "hint": "front.com"
+ },
+ "finding": {
+  "one_liner": "An all-in-one customer communication and helpdesk platform with APIs and an official MCP server for AI agents.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "The Core API uses Bearer tokens (either via OAuth or manually generated API tokens), while the MCP server uses OAuth 2.1 with PKCE.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free developer account providing a free developer environment to build and test APIs.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Core API covers a wide range of backend resources from Contacts and Comments to Conversations and Inboxes.",
+  "mcp": "official",
+  "mcp_note": "Front provides an official MCP server at https://mcp.frontapp.com/mcp for AI assistants.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can immediately sign up for a free account, obtain API credentials or configure OAuth, and build a toolkit today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://dev.frontapp.com/docs/authentication",
+    "quote": "The Core API uses Bearer tokens to authenticate its user. You MUST send the token for each request in the Authorization header."
+   },
+   {
+    "field": "access",
+    "url": "https://dev.frontapp.com/docs/welcome",
+    "quote": "You can create a developer account by signing up here. You’ll get access to a free developer environment that will provide everything you need to begin building with our APIs."
+   },
+   {
+    "field": "api",
+    "url": "https://dev.frontapp.com/reference/introduction",
+    "quote": "Here is Front's Core API, a backend API that gives comprehensive control over all entities in Front from Contacts to Comments."
+   },
+   {
+    "field": "mcp",
+    "url": "https://dev.frontapp.com/docs/mcp-server",
+    "quote": "Front's MCP server (mcp.frontapp.com/mcp) lets AI agents act on Front conversation data using a single OAuth-authenticated endpoint."
+   },
+   {
+    "field": "verdict",
+    "url": "https://dev.frontapp.com/docs/welcome",
+    "quote": "You can create a developer account by signing up here. You’ll get access to a free developer environment that will provide everything you need to begin building with our APIs."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://dev.frontapp.com/docs/authentication",
+   "quote": "The Core API uses Bearer tokens to authenticate its user. You MUST send the token for each request in the Authorization header.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://dev.frontapp.com/docs/welcome",
+   "quote": "You can create a developer account by signing up here. You’ll get access to a free developer environment that will provide everything you need to begin building with our APIs.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://dev.frontapp.com/reference/introduction",
+   "quote": "Here is Front's Core API, a backend API that gives comprehensive control over all entities in Front from Contacts to Comments.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://dev.frontapp.com/docs/mcp-server",
+   "quote": "Front's MCP server (mcp.frontapp.com/mcp) lets AI agents act on Front conversation data using a single OAuth-authenticated endpoint.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://dev.frontapp.com/docs/welcome",
+   "quote": "You can create a developer account by signing up here. You’ll get access to a free developer environment that will provide everything you need to begin building with our APIs.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://help.front.com/en/articles/2360",
+  "https://community.front.com/developer-q-a-37/do-you-support-oauth-how-can-i-get-my-oauth-credentials-and-update-redirect-urls-102",
+  "https://community.front.com/developer-q-a-37/do-you-support-oauth-how-can-i-get-my-oauth-credentials-and-update-redirect-urls-102?postid=207#post207",
+  "https://help.salesforce.com/s/articleView?id=000392280&type=1"
+ ]
+}

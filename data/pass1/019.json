@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 19,
+  "name": "Gorgias",
+  "category": "Support and Helpdesk",
+  "hint": "gorgias.com"
+ },
+ "finding": {
+  "one_liner": "Gorgias is an ecommerce helpdesk and customer support platform featuring a REST API and an official MCP server.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "To authenticate API requests, Gorgias uses HTTP Basic Authentication with your email and an API key, or OAuth2 for public apps.",
+  "access": "self_serve_free",
+  "access_note": "You can sign up and find or generate REST API credentials directly from your Gorgias helpdesk settings.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers core objects including tickets, customers, events, macros, rules, statistics, and users.",
+  "mcp": "official",
+  "mcp_note": "Gorgias provides an official MCP server that connects your helpdesk to AI assistants like Claude and ChatGPT.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using self-serve API credentials or the official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.gorgias.com/en-US/rest-api-208286",
+    "quote": "To authenticate API requests, Gorgias uses HTTP Basic Authentication with three pieces of information: your base API URL, your email address, and an API key."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.gorgias.com/en-US/rest-api-208286",
+    "quote": "Available on all Helpdesk plans. The account owner and admins can access the API credentials and create API keys"
+   },
+   {
+    "field": "api",
+    "url": "https://developers.gorgias.com/reference/limitations",
+    "quote": "The Gorgias REST API lets you read and write data in your helpdesk programmatically."
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546",
+    "quote": "The Gorgias MCP lets you work with your Gorgias helpdesk using an AI assistant, like Claude or ChatGPT."
+   },
+   {
+    "field": "verdict",
+    "url": "https://updates.gorgias.com/publications/gorgias-mcp-is-now-in-open-beta",
+    "quote": "Gorgias MCP is in open beta today, a first-party server that plugs your workspace into Claude, ChatGPT, Cursor, and any MCP-compatible tool."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Gorgias API authentication developer documentation gorgias.com",
+  "Gorgias API access pricing plan requirements",
+  "Gorgias MCP server official"
+ ],
+ "picked": [
+  "https://developers.gorgias.com/",
+  "https://docs.gorgias.com/en-US/rest-api-208286",
+  "https://developers.gorgias.com/docs/oauth2-authentication-for-creating-apps-with-gorgias",
+  "https://www.gorgias.com/pricing",
+  "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546",
+  "https://updates.gorgias.com/publications/gorgias-mcp-is-now-in-open-beta",
+  "https://developers.gorgias.com/reference/limitations"
+ ],
+ "read": [
+  "https://developers.gorgias.com/",
+  "https://docs.gorgias.com/en-US/rest-api-208286",
+  "https://developers.gorgias.com/docs/oauth2-authentication-for-creating-apps-with-gorgias",
+  "https://www.gorgias.com/pricing",
+  "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546",
+  "https://updates.gorgias.com/publications/gorgias-mcp-is-now-in-open-beta",
+  "https://developers.gorgias.com/reference/limitations"
+ ]
+}

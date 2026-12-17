@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 34,
+  "name": "GoHighLevel",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "highlevel.stoplight.io"
+ },
+ "finding": {
+  "one_liner": "GoHighLevel provides a CRM and marketing platform with extensive REST APIs and an official Model Context Protocol (MCP) server.",
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "HighLevel supports OAuth 2.0 and Private Integration Tokens (PIT), which act as static/fixed OAuth2 Access Tokens.",
+  "access": "paid_plan",
+  "access_note": "API access is available across subscription plans (Starter, Unlimited, and Founder), requiring a paid subscription starting at $97/month.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers contacts, conversations, calendars, workflows, payments, webhooks, and numerous other CRM features.",
+  "mcp": "official",
+  "mcp_note": "An official HighLevel MCP server (LeadConnector MCP Server) exists and connects via OAuth across major AI clients.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A developer can build toolkits today, but a paid subscription plan is required to access the API and subscription levels dictate endpoint availability.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation",
+    "quote": "HighLevel supports two primary authentication methods for modern API integrations. Private Integration Tokens (PIT) ... OAuth 2.0"
+   },
+   {
+    "field": "access",
+    "url": "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation",
+    "quote": "HighLevel offers API access across its subscription plans, including Starter, Unlimited, and Founder."
+   },
+   {
+    "field": "api",
+    "url": "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation",
+    "quote": "The APIs support contacts, conversations, calendars, workflows, payments, webhooks, and more."
+   },
+   {
+    "field": "mcp",
+    "url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+    "quote": "The HighLevel MCP Server, also called the LeadConnector MCP Server, connects through OAuth: sign in, choose the sub-account or sub-accounts to include, and approve the requested permissions."
+   },
+   {
+    "field": "verdict",
+    "url": "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation",
+    "quote": "API access is available across HighLevel subscription plans. However, certain endpoints and capabilities may require a higher-tier plan."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "GoHighLevel API authentication developer documentation highlevel.stoplight.io",
+  "GoHighLevel API access pricing plan requirements",
+  "GoHighLevel MCP server official"
+ ],
+ "picked": [
+  "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation",
+  "https://marketplace.gohighlevel.com/docs/",
+  "https://marketplace.gohighlevel.com/docs/Authorization/DeveloperGlossary/",
+  "https://marketplace.gohighlevel.com/docs/Authorization/PrivateIntegrationsToken",
+  "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide",
+  "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+  "https://marketplace.gohighlevel.com/docs/other/mcp/"
+ ],
+ "read": [
+  "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation",
+  "https://marketplace.gohighlevel.com/docs/",
+  "https://marketplace.gohighlevel.com/docs/Authorization/DeveloperGlossary/",
+  "https://marketplace.gohighlevel.com/docs/Authorization/PrivateIntegrationsToken/index.html",
+  "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide",
+  "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+  "https://marketplace.gohighlevel.com/docs/other/mcp/"
+ ]
+}

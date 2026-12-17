@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 39,
+  "name": "Threads (Meta)",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "developers.facebook.com/docs/threads"
+ },
+ "finding": {
+  "one_liner": "Create posts, retrieve media and profiles, moderate replies, and access insights via the Threads REST API.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "API authentication is handled by Threads user access tokens that conform to the OAuth 2.0 protocol.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a Meta Developer account and create an app with the Threads use case at no cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Covers profiles, posts, media containers, replies, insights, webhooks, and rate limits.",
+  "mcp": "community",
+  "mcp_note": "An open-source community MCP server exists for the Threads API.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "An API and self-serve developer access exist today, alongside community MCP options.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.facebook.com/documentation/threads/get-started",
+    "quote": "API authentication is handled by Threads user access tokens that conform to the OAuth 2.0 protocol."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.facebook.com/documentation/threads/get-started",
+    "quote": "A Meta app created with the Threads use case."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.facebook.com/documentation/threads",
+    "quote": "Use the Threads API to create and publish posts, retrieve media and profiles, moderate replies, and access insights."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/quinnjr/threads-mcp",
+    "quote": "Production-ready Model Context Protocol server for Threads.com API."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.facebook.com/documentation/threads/get-started",
+    "quote": "To access the Threads API, create an app and pick the Threads use case."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Threads (Meta) API authentication developer documentation developers.facebook.com/docs/threads",
+  "Threads (Meta) API access pricing plan requirements",
+  "Threads (Meta) MCP server official"
+ ],
+ "picked": [
+  "https://developers.facebook.com/documentation/threads",
+  "https://developers.facebook.com/documentation/threads/get-started",
+  "https://developers.facebook.com/documentation/threads/get-started/get-access-tokens-and-permissions",
+  "https://developers.facebook.com/documentation/threads/overview",
+  "https://developers.facebook.com/documentation/threads/posts",
+  "https://developers.facebook.com/documentation/mcp",
+  "https://github.com/quinnjr/threads-mcp"
+ ],
+ "read": [
+  "https://developers.facebook.com/documentation/threads",
+  "https://developers.facebook.com/documentation/threads/get-started",
+  "https://developers.facebook.com/documentation/threads/get-started/get-access-tokens-and-permissions",
+  "https://developers.facebook.com/documentation/threads/overview",
+  "https://developers.facebook.com/documentation/threads/posts",
+  "https://developers.facebook.com/documentation/mcp",
+  "https://github.com/quinnjr/threads-mcp"
+ ]
+}

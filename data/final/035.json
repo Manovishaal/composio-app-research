@@ -1,0 +1,112 @@
+{
+ "app": {
+  "id": 35,
+  "name": "Mailchimp",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "mailchimp.com/developer"
+ },
+ "finding": {
+  "one_liner": "Mailchimp provides marketing and transactional email APIs for campaigns, automations, and subscriber management.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Mailchimp supports both static API keys generated in account settings and OAuth 2.0 for user authentication.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account and generate API keys or set up OAuth applications without cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Marketing API generally follows REST conventions and uses OpenAPI specifications for endpoints.",
+  "mcp": "official",
+  "mcp_note": "Mailchimp provides official MCP servers including a documentation search server and a Transactional Messaging MCP server at mandrillapp.com/mcp.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Toolkits can be built today using self-serve free developer access and official first-party MCP support.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://mailchimp.com/developer/marketing/api-concepts/api-structure",
+    "quote": "Authentication API keys OAuth 2"
+   },
+   {
+    "field": "access",
+    "url": "https://mailchimp.com/help/about-api-keys/",
+    "quote": "Users with Manager permissions can generate their own API keys. Users with Admin permissions can also see the API keys other account users have generated."
+   },
+   {
+    "field": "api",
+    "url": "https://mailchimp.com/developer/marketing/api-concepts/api-structure",
+    "quote": "The Marketing API generally follows REST conventions, with some deviations. Resources are typically nouns like subscribers or campaigns."
+   },
+   {
+    "field": "mcp",
+    "url": "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp",
+    "quote": "Our MCP specifically allows you to interact with the Transactional Messaging API, give onboarding help regarding Transactional Messaging, and submit feedback."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": "none"
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://mailchimp.com/developer/marketing/api-concepts/api-structure",
+   "quote": "Authentication API keys OAuth 2",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://mailchimp.com/help/about-api-keys/",
+   "quote": "Users with Manager permissions can generate their own API keys. Users with Admin permissions can also see the API keys other account users have generated.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://mailchimp.com/developer/marketing/api-concepts/api-structure",
+   "quote": "The Marketing API generally follows REST conventions, with some deviations. Resources are typically nouns like subscribers or campaigns.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp",
+   "quote": "Our MCP specifically allows you to interact with the Transactional Messaging API, give onboarding help regarding Transactional Messaging, and submit feedback.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "mcp",
+     "problem": "The researcher listed MCP as 'official', but Mailchimp provides both a documentation MCP server and an official Transactional Messaging MCP server ('https://mandrillapp.com/mcp'), and the API Use Policy outlines the Model Context Protocol server integration guidelines. The correct categorization or note should acknowledge these specific servers rather than a broad 'official' without context, though official servers do exist.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "auth",
+     "problem": "The answers list 'api_key', but the cURL example in 'Send your first API request' shows sending the API key as the password in a Basic authentication header (--user anystring:${apikey}). According to the instructions, an API key sent in a Basic header is 'api_key', but the credentials carry basic characteristics or require checking. Wait, the instructions state: 'An API key sent in a Basic header is 'api_key', never 'basic'.' So 'api_key' is correct here, but let's check auth methods: Mailchimp also supports OAuth 2.0. However, are there other authentication requirements? The docs state API keys can be used alongside OAuth 2.0. No objection for auth.",
+     "by": "critic"
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://mailchimp.com/legal/api_use/",
+  "https://mailchimp.com/pricing/transactional-email/",
+  "https://mailchimp.com/",
+  "https://mailchimp.com/developer/marketing/build/start-developing/send-your-first-api-request"
+ ]
+}

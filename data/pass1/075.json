@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 75,
+  "name": "Asana",
+  "category": "Productivity and Project Management",
+  "hint": "developers.asana.com"
+ },
+ "finding": {
+  "one_liner": "Project management and work tracking platform providing a comprehensive REST API and official Model Context Protocol (MCP) servers.",
+  "auth_methods": [
+   "oauth2",
+   "api_key",
+   "token"
+  ],
+  "auth_note": "Asana supports OAuth 2.0 authorization code flow, personal access tokens (PATs), and service accounts.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free developer account and create apps or generate personal access tokens directly in the developer console.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers most objects in Asana including tasks, projects, portfolios, goals, users, custom fields, and webhooks.",
+  "mcp": "official",
+  "mcp_note": "Asana provides an official V2 Model Context Protocol (MCP) server supporting OAuth authentication.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Toolkits can be built immediately using self-serve developer accounts and standard OAuth or token authentication.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.asana.com/docs/authentication",
+    "quote": "Asana’s API has several options for authenticating. The purpose of your app, who uses it, and its features will dictate the method of auth that’s best for your app."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.asana.com/docs/oauth",
+    "quote": "Applications can be created from the developer console (i.e., \"My apps\")"
+   },
+   {
+    "field": "api",
+    "url": "https://developers.asana.com/reference/rest-api-reference",
+    "quote": "The Asana API is a RESTful interface with predictable resource-oriented URLs, accepts JSON or form-encoded requests, returns JSON, and uses standard HTTP features"
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.asana.com/docs/using-asanas-mcp-server",
+    "quote": "Asana offers a Model Context Protocol (MCP) server that allows AI assistants and other applications to access the Asana Work Graph."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.asana.com/docs/integrating-with-asanas-mcp-server",
+    "quote": "This guide walks you through connecting your MCP client to the official Asana MCP server. You'll create an OAuth app in the Asana developer console and use it to authenticate your MCP client."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Asana API authentication developer documentation developers.asana.com",
+  "Asana API access pricing plan requirements",
+  "Asana MCP server official"
+ ],
+ "picked": [
+  "https://developers.asana.com/",
+  "https://developers.asana.com/docs/authentication",
+  "https://developers.asana.com/docs/oauth",
+  "https://developers.asana.com/docs/personal-access-token",
+  "https://developers.asana.com/reference/rest-api-reference",
+  "https://developers.asana.com/docs/using-asanas-mcp-server",
+  "https://developers.asana.com/docs/integrating-with-asanas-mcp-server"
+ ],
+ "read": [
+  "https://developers.asana.com/",
+  "https://developers.asana.com/docs/authentication",
+  "https://developers.asana.com/docs/oauth",
+  "https://developers.asana.com/docs/personal-access-token",
+  "https://developers.asana.com/reference/rest-api-reference",
+  "https://developers.asana.com/docs/using-asanas-mcp-server",
+  "https://developers.asana.com/docs/integrating-with-asanas-mcp-server"
+ ]
+}

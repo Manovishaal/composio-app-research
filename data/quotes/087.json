@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+   "quote": "OAuth 2.0 is a protocol that lets your app access a user’s account without accessing their password. Your app requests specific permission scopes and is granted an access token upon a user’s approval.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://developer.xero.com/pricing",
+   "quote": "Multi Organisation App Pricing. Apps that connect to many Xero organisations. Pick a plan based on how many connections you need and how much data your app uses. Starter: No charge.",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://developer.xero.com/pricing",
+   "quote": "Every plan includes: Open APIs and webhooks. AI Toolkit: MCP server, agentic SDKs, and prompt library.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/xeroapi/xero-mcp-server",
+   "quote": "This is a Model Context Protocol (MCP) server implementation for Xero. It provides a bridge between the MCP protocol and Xero's API, allowing for standardized access to Xero's accounting and business features.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developer.xero.com/",
+   "quote": "Xero's AI Toolkit. Get Started with Xero's AI Toolkit including OpenAI Agents SDK, MCP Server, LangChain and prompt examples.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "access",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://developer.xero.com/pricing : Multi Organisation App Pricing. Apps that connect to many Xero organisations. Pick a plan based on how many connections you need and how much data your app uses. Starter: No charge."
+  }
+ ]
+}

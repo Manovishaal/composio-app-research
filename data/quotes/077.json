@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developer.clickup.com/docs/authentication",
+   "quote": "Authenticate to the ClickUp API using a personal token or OAuth.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developer.clickup.com/docs/authentication",
+   "quote": "Under API Token, click Generate or Regenerate.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developer.clickup.com/",
+   "quote": "Develop innovative solutions with the ClickUp API Build integrations and apps with our Public API.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+   "quote": "Our MCP server URL is https://mcp.clickup.com/mcp.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+   "quote": "ClickUp's MCP Server is available on all plans.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

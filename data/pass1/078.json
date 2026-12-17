@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 78,
+  "name": "Coda",
+  "category": "Productivity and Project Management",
+  "hint": "coda.io/developers"
+ },
+ "finding": {
+  "one_liner": "Coda is a collaborative workspace platform providing a REST API and SCIM directory for documents, tables, and user management.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "The API requires an 'Authorization' header with the value 'Bearer <api_token>'.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a Coda account and generate an API token directly from their account settings at no cost.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Coda exposes a REST API at https://coda.io/apis/v1 for docs, pages, tables, and rows, as well as a SCIM 2.0 API for org-level provisioning.",
+  "mcp": "official",
+  "mcp_note": "Coda provides an official Model Context Protocol server enabling AI clients to create docs, read tables, and update content directly.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built today using self-serve API credentials and the available REST API or official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://rollout.com/integration-guides/coda/api-essentials",
+    "quote": "Uses Bearer token authentication"
+   },
+   {
+    "field": "access",
+    "url": "https://rollout.com/integration-guides/coda/api-essentials",
+    "quote": "Log in to your Coda account. Go to your Account Settings page (coda.io/account). Scroll down to the \"API Settings\" section. Click \"Generate API Token\""
+   },
+   {
+    "field": "api",
+    "url": "https://rollout.com/integration-guides/coda/api-essentials",
+    "quote": "Coda provides a RESTful API ... Allows programmatic interaction with Coda docs ... Supports operations like: Listing and searching docs, Creating and copying docs, Listing tables and pages, Retrieving, inserting, and updating rows"
+   },
+   {
+    "field": "mcp",
+    "url": "https://coda.io/resources/guides/getting_started_with_coda_mcp",
+    "quote": "Under the hood, Superhuman Docs runs an MCP server built on the open Model Context Protocol standard, giving AI clients tools to work directly in your docs."
+   },
+   {
+    "field": "verdict",
+    "url": "https://dlthub.com/context/source/coda-docs-migration",
+    "quote": "Coda is a productivity platform that provides a REST API for programmatically interacting with documents, tables, and account information."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Coda API authentication developer documentation coda.io/developers",
+  "Coda API access pricing plan requirements",
+  "Coda MCP server official"
+ ],
+ "picked": [
+  "https://coda.io/developers/apis/v1beta1",
+  "https://coda.io/trust/developer",
+  "https://rollout.com/integration-guides/coda/api-essentials",
+  "https://www.stitchflow.com/user-management/coda/api",
+  "https://dlthub.com/context/source/coda-docs-migration",
+  "https://coda.io/resources/guides/getting_started_with_coda_mcp",
+  "https://github.com/orellazri/coda-mcp"
+ ],
+ "read": [
+  "https://docs.superhuman.com/developers/apis/v1",
+  "https://coda.io/trust/developer",
+  "https://rollout.com/integration-guides/coda/api-essentials",
+  "https://www.stitchflow.com/user-management/coda/api",
+  "https://dlthub.com/context/source/coda-docs-migration",
+  "https://coda.io/resources/guides/getting_started_with_coda_mcp",
+  "https://github.com/orellazri/coda-mcp"
+ ]
+}

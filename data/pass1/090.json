@@ -1,0 +1,74 @@
+{
+ "app": {
+  "id": 90,
+  "name": "PitchBook",
+  "category": "Finance and Fintech",
+  "hint": "pitchbook.com (research API)"
+ },
+ "finding": {
+  "one_liner": "PitchBook provides a financial data API and Model Context Protocol (MCP) servers for accessing comprehensive private market information.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "Authentication uses an Authorization header with a custom token prefix format.",
+  "access": "paid_plan",
+  "access_note": "Access requires a standalone contract agreement, purchasing API credits, and contacting an account manager.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers companies, deals, people, investors, funds, service providers, and limited partners.",
+  "mcp": "official",
+  "mcp_note": "PitchBook operates an official MCP external gateway providing secure access to connected MCP servers.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A developer can build a toolkit, but it requires a paid contract and purchased credits rather than a free self-serve account.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+    "quote": "To authenticate to the PitchBook API, simply include a header named \"Authorization\" with the value of \"PB-Token {API_KEY}\" with each API request."
+   },
+   {
+    "field": "access",
+    "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+    "quote": "The API is a separate offering from the PitchBook platform that requires a standalone contract agreement."
+   },
+   {
+    "field": "api",
+    "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+    "quote": "The PitchBook API allows for direct, real time access to our expansive database of Companies, Deals, People, Investors, Fund, Service Provider and Limited Partner information."
+   },
+   {
+    "field": "mcp",
+    "url": "https://mcp-proxy-external.pitchbook.com/",
+    "quote": "PitchBook MCP External Gateway\nStatus\nMetrics\nSign In\n                        PitchBook MCP Gateway\nProduction Environment\n                        Secure Access to PitchBook's MCP Servers"
+   },
+   {
+    "field": "verdict",
+    "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+    "quote": "Once you have estimated your API credit requirements, reach out to your Customer Success Manager to be invoiced for the required dollar amount."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "PitchBook API authentication developer documentation pitchbook.com (research API)",
+  "PitchBook API access pricing plan requirements",
+  "PitchBook MCP server official"
+ ],
+ "picked": [
+  "https://pitchbook.com/help/PitchBook-api",
+  "https://pitchbook.com/help/developer-and-api",
+  "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+  "https://pitchbook.com/pricing",
+  "https://pitchbook.com/products/premium-connectors",
+  "https://pitchbook.com/help/getting-started-with-pitchbook-premium-connector",
+  "https://mcp-proxy-external.pitchbook.com/"
+ ],
+ "read": [
+  "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+  "https://mcp-proxy-external.pitchbook.com/"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "app": {
+  "id": 82,
+  "name": "Plaid",
+  "category": "Finance and Fintech",
+  "hint": "plaid.com/docs"
+ },
+ "finding": {
+  "one_liner": "Plaid provides an API platform that connects financial accounts to applications for checking balances, transactions, identity, and other banking data.",
+  "auth_methods": [
+   "api_key",
+   "oauth2",
+   "other"
+  ],
+  "auth_note": "Almost all Plaid API endpoints require a client_id and secret, which can be sent in the body or via PLAID-CLIENT-ID and PLAID-SECRET headers. OAuth tokens are also used for specific scopes like Dashboard MCP access.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up on the Plaid Dashboard and receive client IDs and secrets immediately for free sandbox use, with free trial plans available for production testing.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The API is JSON over HTTP supporting core financial products like Auth, Balance, Transactions, and Identity, plus an OpenAPI definition and Postman collection.",
+  "mcp": "official",
+  "mcp_note": "Plaid officially publishes both a remote Dashboard MCP server and a local AI coding toolkit MCP server.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "You can sign up for free, get API keys immediately, and use both official MCP servers and the Plaid API right away.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://plaid.com/docs/api/",
+    "quote": "Almost all Plaid API endpoints require a client_id and secret. These may be sent either in the request body or in the headers PLAID-CLIENT-ID and PLAID-SECRET."
+   },
+   {
+    "field": "access",
+    "url": "https://plaid.com/docs/api/",
+    "quote": "To gain access to the Plaid API, create an account on the Plaid Dashboard. Once you've completed the signup process and acknowledged our terms, we'll provide a live client_id and secret via the Dashboard."
+   },
+   {
+    "field": "api",
+    "url": "https://plaid.com/docs/api/",
+    "quote": "The Plaid API is JSON over HTTP. Requests are POST requests, and responses are JSON, with errors indicated in response bodies as error_code and error_type"
+   },
+   {
+    "field": "mcp",
+    "url": "https://plaid.com/docs/resources/mcp/",
+    "quote": "Plaid offers two Model Context Protocol (MCP) servers: The Dashboard MCP server is a remote MCP server hosted by Plaid."
+   },
+   {
+    "field": "verdict",
+    "url": "https://plaid.com/docs/quickstart/",
+    "quote": "You'll need API keys, which you can receive by signing up in the Dashboard. The CLI Setup tab in Quickstart setup writes them into the Quickstart's .env for you."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Plaid API authentication developer documentation plaid.com/docs",
+  "Plaid API access pricing plan requirements",
+  "Plaid MCP server official"
+ ],
+ "picked": [
+  "https://plaid.com/docs/",
+  "https://plaid.com/docs/api/",
+  "https://plaid.com/docs/quickstart/",
+  "https://plaid.com/pricing/",
+  "https://plaid.com/docs/account/billing/",
+  "https://plaid.com/docs/resources/mcp/",
+  "https://github.com/plaid/ai-coding-toolkit"
+ ],
+ "read": [
+  "https://plaid.com/docs/",
+  "https://plaid.com/docs/api/",
+  "https://plaid.com/docs/quickstart/",
+  "https://plaid.com/pricing/",
+  "https://plaid.com/docs/account/billing/",
+  "https://plaid.com/docs/resources/mcp/",
+  "https://github.com/plaid/ai-coding-toolkit"
+ ]
+}

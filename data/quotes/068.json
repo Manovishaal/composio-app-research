@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2",
+   "quote": "The Atlas Administration API supports OAuth2 Service Accounts and HTTP Digest-based API keys.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.mongodb.com/pricing",
+   "quote": "Yes, MongoDB Atlas offers a free-forever tier, the M0. Atlas’s free tier includes 512 MB of storage, 32MB of sort memory, and up to 100 operations per second.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2",
+   "quote": "The MongoDB Atlas Administration API allows developers to manage all components in MongoDB Atlas.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://www.mongodb.com/products/tools/mcp-server",
+   "quote": "The MongoDB MCP Server gives AI agents the tools they need to explore, query, and manage MongoDB deployments.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

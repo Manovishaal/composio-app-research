@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 49,
+  "name": "Amazon Selling Partner",
+  "category": "Ecommerce",
+  "hint": "developer-docs.amazon.com/sp-api"
+ },
+ "finding": {
+  "one_liner": "Amazon Selling Partner API (SP-API) is a REST-based API that helps Amazon sellers and vendors programmatically access their business data.",
+  "auth_methods": [
+   "oauth2",
+   "other"
+  ],
+  "auth_note": "SP-API uses Login with Amazon (LWA) for OAuth2 authentication along with AWS Signature Version 4 for signing requests.",
+  "access": "self_serve_free",
+  "access_note": "Developers can register for a developer account via the Solution Provider Portal at no cost, though a Professional selling account is required.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The API covers a broad range of ecommerce functions including orders, inventory, catalog items, pricing, finances, reports, and Data Kiosk GraphQL queries.",
+  "mcp": "none_found",
+  "mcp_note": "No official MCP server was found documented in the main SP-API docs, although blog mentions reference separate tools like an Amazon Ads MCP Server.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "approval_or_review",
+  "verdict_note": "While developers can sign up for a developer account and test using sandbox endpoints, access to production requires identity verification and approval of developer profiles and roles.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.amazonservices.com/",
+    "quote": "The Amazon Selling Partner plugin connects your live Seller Central data, including sales, listings, pricing, inventory, fees, FBA, and orders, to AWS Quick or Anthropic’s Claude."
+   },
+   {
+    "field": "access",
+    "url": "https://developer.amazonservices.com/register",
+    "quote": "Step 1 Create an account on Solution Provider Portal Solution Provider Portal (SPP) is a dedicated developer platform for Third Party Developers and Service Providers to onboard and manage their business with Amazon."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.amazonservices.com/start/getting-started-for-private-developers",
+    "quote": "Selling Partner API (SP-API) is a REST-based API that helps Amazon Selling Partners programmatically access their data on orders, shipments, payments, and much more."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developer.amazonservices.com/amazon-selling-partner-plugin",
+    "quote": "Your advertising data comes from a separate tool, the Amazon Ads MCP Server."
+   },
+   {
+    "field": "verdict",
+    "url": "https://sell.amazon.com/developers",
+    "quote": "After you complete your developer profile, we’ll evaluate your information. In some cases, you may be asked to provide additional information or documentation."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Amazon Selling Partner API authentication developer documentation developer-docs.amazon.com/sp-api",
+  "Amazon Selling Partner API access pricing plan requirements",
+  "Amazon Selling Partner MCP server official"
+ ],
+ "picked": [
+  "https://developer.amazonservices.com/",
+  "https://developer.amazonservices.com/register",
+  "https://developer.amazonservices.com/start/getting-started-for-private-developers",
+  "https://developer.amazonservices.com/amazon-selling-partner-plugin",
+  "https://sell.amazon.com/developers",
+  "https://developer-docs.amazon/sp-api/docs/welcome",
+  "https://developer-docs.amazon/sp-api/docs/usage-plans-and-rate-limits"
+ ],
+ "read": [
+  "https://developer.amazonservices.com/",
+  "https://developer.amazonservices.com/register",
+  "https://developer.amazonservices.com/start/getting-started-for-private-developers",
+  "https://developer.amazonservices.com/amazon-selling-partner-plugin",
+  "https://sell.amazon.com/developers",
+  "https://developer-docs.amazon/sp-api/docs/welcome",
+  "https://developer-docs.amazon/sp-api/docs/usage-plans-and-rate-limits"
+ ]
+}

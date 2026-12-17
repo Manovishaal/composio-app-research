@@ -1,0 +1,76 @@
+{
+ "app": {
+  "id": 6,
+  "name": "Podio",
+  "category": "CRM and Sales",
+  "hint": "podio.com"
+ },
+ "finding": {
+  "one_liner": "Podio is a customizable work management platform with a complete programmable API and official MCP server integration.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "The Podio API uses the OAuth2 protocol for authentication, supporting server-side, client-side, username/password, and app authentication flows.",
+  "access": "self_serve_free",
+  "access_note": "You can sign up for a free Podio account and generate your own API key directly from your account settings page.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Podio API is a complete programmable interface to all Podio functionality, with client libraries available in PHP, .NET, Ruby, Java, Python, and Android.",
+  "mcp": "official",
+  "mcp_note": "An official Podio MCP Server is provided by Progress at https://mcp.podio.com, giving AI assistants tools to read and write Podio data.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Podio provides self-serve API access, comprehensive REST API docs, OAuth2 authentication, and an official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.podio.com/authentication",
+    "quote": "The Podio API uses the OAuth2 protocol for authentication. This allows external apps to request authorization to Podio without having direct access to the user's password."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.podio.com/",
+    "quote": "You'll need a Podio account, first of all. Then you should review our Terms of API use and then grab an API key for each app you want to build from your account settings page."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.podio.com/",
+    "quote": "The Podio API is a complete programmable interface to all Podio functionality. We currently provide wrappers for PHP, .NET, Ruby, Java, Python, Android and Objective-C"
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.progress.com/podio/documentation/using-podio/ai-and-mcp/podio-mcp-server-integration-guide",
+    "quote": "The Podio MCP Server is currently in beta and is intended for evaluation and testing. Features, limits, and behavior may change before general availability."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.podio.com/index/faq",
+    "quote": "The Podio API is available to use for both paid and free Podio accounts. Both have full access to the API and the same base rate Limit A and Limit B apply."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Podio API authentication developer documentation podio.com",
+  "Podio API access pricing plan requirements",
+  "Podio MCP server official"
+ ],
+ "picked": [
+  "https://developers.podio.com/",
+  "https://developers.podio.com/authentication",
+  "https://developers.podio.com/index/faq",
+  "https://www.progress.com/podio/documentation/using-podio/ai-and-mcp/podio-mcp-server-integration-guide",
+  "https://www.progress.com/podio/pricing"
+ ],
+ "read": [
+  "https://developers.podio.com/",
+  "https://developers.podio.com/authentication",
+  "https://developers.podio.com/index/faq",
+  "https://www.progress.com/podio/documentation/using-podio/ai-and-mcp/podio-mcp-server-integration-guide",
+  "https://www.progress.com/podio/pricing",
+  "https://podio.com"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+   "quote": "This page shows you how REST clients can authenticate themselves using basic authentication with an Atlassian account email address and API token.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.atlassian.com/software/jira/pricing",
+   "quote": "Free forever for 10 users $0 Get it now",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+   "quote": "The Jira REST API enables you to interact with Jira programmatically. Use this API to build apps, script interactions with Jira, or develop any other type of integration.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/atlassian/atlassian-mcp-server",
+   "quote": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

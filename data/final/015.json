@@ -1,0 +1,175 @@
+{
+ "app": {
+  "id": 15,
+  "name": "Pylon",
+  "category": "Support and Helpdesk",
+  "hint": "usepylon.com"
+ },
+ "finding": {
+  "one_liner": "An agentic B2B support and helpdesk platform that unifies omnichannel customer requests and AI tooling.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "The Pylon REST API uses Bearer authentication with static API tokens generated in the dashboard, while the Pylon MCP server supports OAuth 2.0 or an API token.",
+  "access": "paid_plan",
+  "access_note": "Pylon offers professional and advanced paid plans starting at $89/seat/month that include API and MCP access, but does not provide a permanent free self-serve tier.",
+  "api_types": [
+   "rest",
+   "sdk_only"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API is comprehensive, covering accounts, issues, contacts, custom fields, audit logs, and more, accompanied by official SDKs.",
+  "mcp": "official",
+  "mcp_note": "Pylon publishes an official remote Model Context Protocol (MCP) server supporting OAuth 2.0 or API tokens.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A toolkit can be built today using API tokens or OAuth, though a paid plan or trial setup through sales is required.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+    "quote": "The Pylon API uses Bearer authentication. This means you’ll need to pass your API token in the header of your request: Authorization: Bearer <token>"
+   },
+   {
+    "field": "auth",
+    "url": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+    "quote": "AI tools authenticate with OAuth or an API token and can read and update issues, accounts, contacts, knowledge base articles, tasks and projects, triggers, and more"
+   },
+   {
+    "field": "access",
+    "url": "https://www.usepylon.com/pricing",
+    "quote": "Professional $89/seat per month on an annual contract ... Includes: ... MCP ... API"
+   },
+   {
+    "field": "api",
+    "url": "https://docs.usepylon.com/pylon-docs/developer/api",
+    "quote": "Pylon’s API can be used to programmatically access and take action on data within Pylon. Only Admin users can create API tokens."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+    "quote": "Accounts, Attachments, Audit Logs, Broadcasts, Call Recordings, Contacts, Custom Fields, Custom Objects, Email, Issues, Feature Requests, Knowledge Base, Macros, Me, Messages, SLAs, Surveys, Tags, Tasks & Projects, Teams, Ticket Forms, Training Data, User roles, Users"
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+    "quote": "The Pylon MCP Server exposes Pylon data to AI tools that support the Model Context Protocol (e.g. Claude, ChatGPT, Cursor)."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+   "quote": "The Pylon API uses Bearer authentication. This means you’ll need to pass your API token in the header of your request: Authorization: Bearer <token>",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "auth",
+   "url": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+   "quote": "AI tools authenticate with OAuth or an API token and can read and update issues, accounts, contacts, knowledge base articles, tasks and projects, triggers, and more",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.usepylon.com/pricing",
+   "quote": "Professional $89/seat per month on an annual contract ... Includes: ... MCP ... API",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.usepylon.com/pylon-docs/developer/api",
+   "quote": "Pylon’s API can be used to programmatically access and take action on data within Pylon. Only Admin users can create API tokens.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+   "quote": "Accounts, Attachments, Audit Logs, Broadcasts, Call Recordings, Contacts, Custom Fields, Custom Objects, Email, Issues, Feature Requests, Knowledge Base, Macros, Me, Messages, SLAs, Surveys, Tags, Tasks & Projects, Teams, Ticket Forms, Training Data, User roles, Users",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+   "quote": "The Pylon MCP Server exposes Pylon data to AI tools that support the Model Context Protocol (e.g. Claude, ChatGPT, Cursor).",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://docs.usepylon.com/pylon-docs/developer/api/authentication : The Pylon API uses Bearer authentication. This means you’ll need to pass your API token in the header of your request: Authorization: Bearer <token>"
+    },
+    {
+     "field": "access",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://www.usepylon.com/pricing : Professional $89/seat per month on an annual contract... MCP, API, Integrations"
+    },
+    {
+     "field": "access",
+     "problem": "The researcher listed access as 'paid_plan', but Pylon includes the REST API, MCP server, and developer features on the Professional plan ($89/seat/month) and higher, making it a self-serve paid tier or 'paid_plan' only if trial-restricted, but Professional is a self-serve tier. However, more importantly, the pricing page shows that Pylon offers free trials for prospects upon request via sales ('Pylon offers free trials for prospects. Your sales representative will work with you on setting up the demo organization.'), which makes it 'self_serve_trial' or 'paid_plan' rather than standard self-serve free.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://docs.usepylon.com/pylon-docs/developer/api/authentication : The Pylon API uses Bearer authentication. This means you’ll need to pass your API token in the header of your request: Authorization: Bearer <token>"
+    },
+    {
+     "field": "auth",
+     "problem": "The researcher states that the Pylon MCP server supports an API token alongside OAuth 2.0. However, the Scalekit integration report notes that Pylon's MCP server runs on OAuth 2.0 exclusively ('Pylon's support documentation is direct about the consequence: API key authentication is not currently available').",
+     "by": "critic"
+    },
+    {
+     "field": "access",
+     "problem": "The researcher claims that access requires a Professional paid plan or a trial setup through sales. However, the pricing page and developer documentation show that a developer account or sandbox environment is not strictly required for free evaluation, but the pricing page lists the REST API, MCP, and Webhooks under the Professional plan, which is a paid plan gate. More importantly, Pylon's developer onboarding permits creating API tokens on valid organization accounts without noting a specific sandbox limitation, making 'paid_plan' the correct access gate rather than 'self_serve_trial'.",
+     "by": "critic"
+    },
+    {
+     "field": "api",
+     "problem": "The researcher includes 'cli_only' in the api_types list. The documentation for the Pylon CLI describes it as an experimental terminal tool that wraps the underlying REST API, and 'cli_only' is incorrect because the primary API interface is documented as a comprehensive REST API ('rest') alongside SDKs ('sdk_only').",
+     "by": "critic"
+    }
+   ]
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://docs.usepylon.com/pylon-docs/developer/api/authentication : The Pylon API uses Bearer authentication. This means you’ll need to pass your API token in the header of your request: Authorization: Bearer <token>"
+  },
+  {
+   "field": "access",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://www.usepylon.com/pricing : Professional $89/seat per month on an annual contract ... Includes: ... MCP ... API"
+  }
+ ],
+ "changed": [
+  "api_types"
+ ],
+ "critic_read": [
+  "https://docs.usepylon.com/pylon-docs/developer/api/api-reference/contacts",
+  "https://openai.com/business/plugins/pylon/",
+  "https://saastr.ai/apireport/pylon",
+  "https://www.scalekit.com/blog/pylon-mcp-vs-api"
+ ]
+}

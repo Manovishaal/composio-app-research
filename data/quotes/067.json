@@ -1,0 +1,39 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+   "quote": "When you send a request, the request must include authentication information using either of the following: Using key pair authentication Using OAuth Using a programmatic access token (PAT) Using workload identity federation",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.snowflake.com/en/",
+   "quote": "Getting a Trial Account Snowflake in 20 Minutes Key Concepts and Architecture Account identifiers",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api",
+   "quote": "The Snowflake REST APIs for resource management provide a set of endpoints that lets users programmatically interact with and control various resources within the Snowflake Data Cloud.",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
+   "quote": "The Snowflake-managed MCP server lets AI agents securely retrieve data from Snowflake accounts without needing to deploy separate infrastructure.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "api",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api : The Snowflake REST APIs for resource management provide a set of endpoints that lets users programmatically interact with and control various resources within the Snowflake Data Cloud."
+  }
+ ]
+}

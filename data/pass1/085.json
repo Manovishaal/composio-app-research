@@ -1,0 +1,59 @@
+{
+ "app": {
+  "id": 85,
+  "name": "iPayX",
+  "category": "Finance and Fintech",
+  "hint": "ipayx.ai/docs"
+ },
+ "finding": {
+  "one_liner": "iPayX FX Audit is a forensic FX audit tool that detects hidden bank markups in real time.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "Available without an API key within a shared allowance, or with valid Bearer API keys.",
+  "access": "self_serve_free",
+  "access_note": "The MCP server is publicly available with a free tier of 3 audits per IP per calendar month without an API key.",
+  "api_types": [],
+  "api_breadth": "none",
+  "api_note": "No standard REST or GraphQL API documentation was found in the provided sources, only an MCP server connector.",
+  "mcp": "community",
+  "mcp_note": "An independent MCP server (iPayX FX Audit) is available via the MCP registry and Glama.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using the public MCP server endpoint without requiring an upfront paid plan or approval.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://glama.ai/mcp/connectors/io.github.iPAYX-Technologies/mcp-fx-audit/tools/full_forensic_fx_report",
+    "quote": "Available without an API key within the shared allowance of 3 audits per IP per calendar month; valid Bearer API keys retain existing access."
+   },
+   {
+    "field": "access",
+    "url": "https://glama.ai/mcp/connectors/io.github.iPAYX-Technologies/mcp-fx-audit/tools/full_forensic_fx_report",
+    "quote": "Available without an API key within the shared allowance of 3 audits per IP per calendar month; valid Bearer API keys retain existing access."
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.claudemcp.org/mcp/registry/io-github-ipayx-stellar-fx-audit-917c1f29f0fe.html",
+    "quote": "iPayX FX Audit io.github.Ipayx-stellar/fx-audit Forensic FX audit. Detects hidden bank markups in real time."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "iPayX API authentication developer documentation ipayx.ai/docs",
+  "iPayX API access pricing plan requirements",
+  "iPayX MCP server official"
+ ],
+ "picked": [
+  "https://www.claudemcp.org/mcp/registry/io-github-ipayx-stellar-fx-audit-917c1f29f0fe.html",
+  "https://www.reddit.com/r/mcp/comments/1x7iih0/ipayx_fx_audit_worlds_first_independent_fx_audit/",
+  "https://glama.ai/mcp/connectors/io.github.iPAYX-Technologies/mcp-fx-audit/tools/full_forensic_fx_report"
+ ],
+ "read": [
+  "https://www.claudemcp.org/mcp/registry/io-github-ipayx-stellar-fx-audit-917c1f29f0fe.html",
+  "https://www.reddit.com/r/mcp/comments/1x7iih0/ipayx_fx_audit_worlds_first_independent_fx_audit/?solution=fdc52d11e97baf56fdc52d11e97baf56&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c3315eba054dbd6456205092baf7aeda2c80&jsc_orig_r=",
+  "https://glama.ai/mcp/connectors/io.github.iPAYX-Technologies/mcp-fx-audit/tools/full_forensic_fx_report"
+ ]
+}

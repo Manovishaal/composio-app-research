@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developer.brex.com/guides/authentication",
+   "quote": "To start making calls to Brex APIs, generate a user token from your Brex dashboard and pass it along in your API call headers.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.brex.com/pricing",
+   "quote": "Essentials For startups and growing companies $0 user/month Try Brex for free ... Brex API access",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://developer.brex.com/",
+   "quote": "Brex REST APIs are defined using the OpenAPI specification and use standard HTTP response codes and verbs.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developer.brex.com/docs/mcp",
+   "quote": "The Brex MCP server lets AI assistants interact directly with your Brex account: manage expenses, look up users, check cards, review banking transactions, track bills, and more through natural language.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developer.brex.com/docs/mcp",
+   "quote": "The server is hosted at https://api.brex.com/mcp and supports any MCP-compatible client. Most clients handle authentication automatically with discovery.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "access",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://www.brex.com/pricing : Essentials For startups and growing companies $0 user/month Try Brex for free ... Brex API access"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 95,
+  "name": "Reducto",
+  "category": "AI, Research and Media-native",
+  "hint": "reducto.ai (document parsing)"
+ },
+ "finding": {
+  "one_liner": "Reducto is an agentic document processing and extraction platform for AI teams.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "API keys are created in Studio and sent via the Authorization Bearer header or managed automatically by the SDK.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account and obtain an API key directly without approval.",
+  "api_types": [
+   "rest",
+   "sdk_only"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API and official SDKs cover parse, extract, split, classify, and edit functions.",
+  "mcp": "official",
+  "mcp_note": "An official hosted Model Context Protocol server is available for agent integrations.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up, get a key, and use the APIs or official MCP server immediately.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.api.reducto.ai/quickstart",
+    "quote": "curl -X POST \"https://platform.reducto.ai/parse\" \\\n-H \"Authorization: Bearer $REDUCTO_API_KEY\" \\\n-H \"Content-Type: application/json\" \\\n-d '{\"input\":\"https://cdn.reducto.ai/samples/fidelity-example.pdf\",\"settings\":{\"model\":\"r-1\"}}'"
+   },
+   {
+    "field": "access",
+    "url": "https://docs.api.reducto.ai/quickstart",
+    "quote": "Create a Reducto account\nSign up for a free account without leaving the docs."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.api.reducto.ai/",
+    "quote": "Reducto API\nFor developers building automated pipelines. Available in Python, Node.js, Go, and REST, with Studio for visual pipeline building.\n/parse\n/extract\n/split\n/classify\n/edit"
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.api.reducto.ai/mcp-server",
+    "quote": "The Reducto MCP server gives AI agents Reducto as tools: Parse, Extract, Split, Classify, and Edit on documents, search over these docs, and Workflows and Evaluations when your organization has them. Reducto hosts the server, and you sign in once with your Reducto account."
+   },
+   {
+    "field": "verdict",
+    "url": "https://reducto.ai/",
+    "quote": "Try for free\nMake your first API call in minutes."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Reducto API authentication developer documentation reducto.ai (document parsing)",
+  "Reducto API access pricing plan requirements",
+  "Reducto MCP server official"
+ ],
+ "picked": [
+  "https://docs.reducto.ai/",
+  "https://docs.reducto.ai/quickstart",
+  "https://reducto.ai/pricing",
+  "https://reducto.ai/",
+  "https://docs.reducto.ai/studio-account",
+  "https://docs.reducto.ai/mcp-server",
+  "https://docs.reducto.ai/reference/credit-usage"
+ ],
+ "read": [
+  "https://docs.reducto.ai/",
+  "https://docs.reducto.ai/quickstart",
+  "https://reducto.ai/pricing",
+  "https://reducto.ai/",
+  "https://docs.reducto.ai/studio-account",
+  "https://docs.reducto.ai/mcp-server",
+  "https://docs.reducto.ai/reference/credit-usage"
+ ]
+}

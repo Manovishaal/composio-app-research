@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+   "quote": "After creating a token, you can authenticate your request by sending the token in the Authorization header of your request.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.github.com/en/get-started/learning-about-github/githubs-plans",
+   "quote": "With GitHub Free for personal accounts, you can work with unlimited collaborators on unlimited public repositories with a full feature set",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.github.com/en/rest",
+   "quote": "Create integrations, retrieve data, and automate your workflows with the GitHub REST API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server",
+   "quote": "The GitHub MCP server is a Model Context Protocol (MCP) server provided and maintained by GitHub.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+   "quote": "If you want to use the GitHub REST API for personal use, you can create a personal access token.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

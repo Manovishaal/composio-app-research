@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://github.com/neo4j/mcp",
+   "quote": "\"NEO4J_MCP_USERNAME\": \"neo4j\",\n\"NEO4J_MCP_PASSWORD\": \"password\",",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://neo4j.com/docs/query-api/current/",
+   "quote": "A running instance of Neo4j — If you don’t have one, install Neo4j locally or sign up for an Aura cloud instance.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://neo4j.com/docs/query-api/current/",
+   "quote": "The Query API allows to execute Cypher statements against a Neo4j server through HTTP requests.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://neo4j.com/developer/genai-ecosystem/model-context-protocol-mcp/",
+   "quote": "The official MCP Server for Neo4j, is a local MCP server that is downloadable as a binary and works with all types of Neo4j Deployments",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://github.com/neo4j/mcp",
+   "quote": "Neo4j MCP gives AI assistants and LLM-powered tools direct, structured access to your Neo4j graph database.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "by": "composio catalog",
+   "problem": "Composio's toolkit 'neo4j' also lists ['oauth2']. Confirm in the vendor docs."
+  }
+ ]
+}

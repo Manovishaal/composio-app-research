@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 57,
+  "name": "Bright Data",
+  "category": "Data, SEO and Scraping",
+  "hint": "brightdata.com"
+ },
+ "finding": {
+  "one_liner": "An all-in-one public web data, search, scraping, and browser automation platform with an official Model Context Protocol server.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "Bright Data authenticates API and MCP requests using a Bearer token or API key in the Authorization header or environment variables.",
+  "access": "self_serve_free",
+  "access_note": "Every new account automatically receives 5,000 free monthly credits with no credit card required.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers web search, web scraping, datasets, unlocking, and browser automation.",
+  "mcp": "official",
+  "mcp_note": "Bright Data maintains an official Model Context Protocol server supporting remote and local deployment.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A fully functional AI toolkit can be built immediately using self-serve free credentials and the official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.brightdata.com/api-reference/authentication",
+    "quote": "An API key is a secure hashed token used to authenticate with Bright Data API. We create a default key for you upon account creation automatically."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.brightdata.com/general/account/billing-and-pricing/free-tier",
+    "quote": "Every new account gets 5,000 free credits per month (~$7.50 value), usable across the Web Unlocker API, SERP API, Web Scraper API, Scraper Studio and Browser API. No promo code, no commitment."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.brightdata.com/introduction",
+    "quote": "Guides, quickstarts and API references for Bright Data Scraper API, Scraper Studio, Web Unlocker API, SERP API, proxies, datasets and Bright Data MCP."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/brightdata/brightdata-mcp",
+    "quote": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access."
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.brightdata.com/products/mcp-server/overview",
+    "quote": "Use the Bright Data MCP server to give AI agents real-time access to public web data with 5,000 free requests per month and zero infrastructure setup."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Bright Data API authentication developer documentation brightdata.com",
+  "Bright Data API access pricing plan requirements",
+  "Bright Data MCP server official"
+ ],
+ "picked": [
+  "https://docs.brightdata.com/introduction",
+  "https://docs.brightdata.com/api-reference/authentication",
+  "https://docs.brightdata.com/api-reference/rest-api/serp/serp-api",
+  "https://brightdata.com/pricing/web-scraper",
+  "https://docs.brightdata.com/general/account/billing-and-pricing/free-tier",
+  "https://github.com/brightdata/brightdata-mcp",
+  "https://docs.brightdata.com/products/mcp-server/overview"
+ ],
+ "read": [
+  "https://docs.brightdata.com/introduction",
+  "https://docs.brightdata.com/api-reference/authentication",
+  "https://docs.brightdata.com/api-reference/rest-api/serp/serp-api",
+  "https://brightdata.com/pricing/web-scraper",
+  "https://docs.brightdata.com/general/account/billing-and-pricing/free-tier",
+  "https://github.com/brightdata/brightdata-mcp",
+  "https://docs.brightdata.com/products/mcp-server/overview"
+ ]
+}

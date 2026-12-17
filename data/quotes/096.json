@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.devin.ai/api-reference/authentication",
+   "quote": "Include your token in the Authorization header of every request: curl -X GET \"https://api.devin.ai/v3/organizations/$DEVIN_ORG_ID/sessions\" -H \"Authorization: Bearer cog_your_token_here\"",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.devin.ai/api-reference/authentication",
+   "quote": "Provision a service user in Settings > Devin API (Service users tab) for an organization",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.devin.ai/api-reference/overview",
+   "quote": "Learn how to programmatically interact with Devin using our REST APIs",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.devin.ai/work-with-devin/devin-mcp",
+   "quote": "Set up the official Devin MCP server so external AI tools can manage sessions, playbooks, knowledge, and repository docs.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

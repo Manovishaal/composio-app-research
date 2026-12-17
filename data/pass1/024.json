@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 24,
+  "name": "Lark (Larksuite)",
+  "category": "Communications and Messaging",
+  "hint": "open.larksuite.com"
+ },
+ "finding": {
+  "one_liner": "An enterprise collaboration suite offering extensive APIs for messaging, documents, calendar, and task management.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Lark uses app credentials (App ID and App Secret) to obtain tenant access tokens or app access tokens, and supports user OAuth 2.0 flows to obtain user access tokens.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up and create custom applications for free in the Lark Developer Console.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers over 2,500 endpoints across contacts, messenger, docs, calendar, base, and more.",
+  "mcp": "official",
+  "mcp_note": "Lark provides an official open-source OpenAPI MCP tool for integrating AI agents with Lark capabilities.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can immediately create an app, obtain credentials, and build a toolkit using the official REST API and MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/app-access-token-development-guide",
+    "quote": "On the Credentials & Basic Info page, obtain the App ID and App Secret of the app."
+   },
+   {
+    "field": "access",
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/app-access-token-development-guide",
+    "quote": "Log in to the Developer Console and select the specified app."
+   },
+   {
+    "field": "api",
+    "url": "https://open.larksuite.com/",
+    "quote": "Unlock Lark's full potential with  2500+  APIs Contacts Messenger Doc Base Sheet Wiki Approval Calendar Video Conferencing More APIs"
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/larksuite/lark-openapi-mcp",
+    "quote": "This is the Feishu/Lark official OpenAPI MCP (Model Context Protocol) tool designed to help users quickly connect to the Feishu/Lark platform"
+   },
+   {
+    "field": "verdict",
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction",
+    "quote": "The MCP Tool uses the MCP (Model Context Protocol) protocol to connect with the Lark Open Platform, providing a rich set of OpenAPI tools that cover Lark's core functions"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Lark (Larksuite) API authentication developer documentation open.larksuite.com",
+  "Lark (Larksuite) API access pricing plan requirements",
+  "Lark (Larksuite) MCP server official"
+ ],
+ "picked": [
+  "https://open.larksuite.com/",
+  "https://open.larksuite.com/document",
+  "https://open.larksuite.com/document/ukTMukTMukTM/uMTNz4yM1MjLzUzM",
+  "https://www.larksuite.com/en_us/plans",
+  "https://open.larksuite.com/document/server-docs/getting-started/server-api-list?from=home",
+  "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction",
+  "https://github.com/larksuite/lark-openapi-mcp"
+ ],
+ "read": [
+  "https://open.larksuite.com/",
+  "https://open.larksuite.com/document/home/index",
+  "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/app-access-token-development-guide",
+  "https://www.larksuite.com/en_us/plans",
+  "https://open.larksuite.com/document/server-docs/getting-started/server-api-list?from=home",
+  "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction",
+  "https://github.com/larksuite/lark-openapi-mcp"
+ ]
+}

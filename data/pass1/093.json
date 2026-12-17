@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 93,
+  "name": "Fathom",
+  "category": "AI, Research and Media-native",
+  "hint": "fathom.video"
+ },
+ "finding": {
+  "one_liner": "Fathom API provides developer-friendly access to meeting summaries, transcripts, and action items.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "API keys are generated via the Fathom website's settings area and sent via X-Api-Key headers, while public OAuth apps use Bearer tokens.",
+  "access": "self_serve_free",
+  "access_note": "Anyone can browse the API docs and generate an API key from user settings at no cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers meetings, recordings, teams, team members, users, and webhooks.",
+  "mcp": "official",
+  "mcp_note": "Fathom offers an official Model Context Protocol server allowing connection of meeting data to AI assistants like ChatGPT and Claude.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using self-serve API keys.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.fathom.ai/api-overview",
+    "quote": "All REST API resources are authenticated with API keys generated via the Fathom website’s settings area."
+   },
+   {
+    "field": "access",
+    "url": "https://help.fathom.video/en/articles/8368641",
+    "quote": "Anyone can browse the API docs and start building!"
+   },
+   {
+    "field": "api",
+    "url": "https://developers.fathom.ai/api-overview",
+    "quote": "This documentation describes Fathom’s REST API."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.fathom.ai/mcp-docs",
+    "quote": "Fathom now offers an official MCP (Model Context Protocol) server, allowing you to connect your Fathom meeting data to AI assistants like ChatGPT, Claude, and more."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.fathom.ai/faq",
+    "quote": "API access—keys and webhooks— are included on all plans. Generate a key in User Settings → API Access."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Fathom API authentication developer documentation fathom.video",
+  "Fathom API access pricing plan requirements",
+  "Fathom MCP server official"
+ ],
+ "picked": [
+  "https://developers.fathom.ai/",
+  "https://developers.fathom.ai/api-overview",
+  "https://developers.fathom.ai/quickstart",
+  "https://developers.fathom.ai/faq",
+  "https://developers.fathom.ai/mcp-docs",
+  "https://help.fathom.video/en/articles/8368641",
+  "https://help.fathom.video/en/articles/11497793"
+ ],
+ "read": [
+  "https://developers.fathom.ai/",
+  "https://developers.fathom.ai/api-overview",
+  "https://developers.fathom.ai/quickstart",
+  "https://developers.fathom.ai/faq",
+  "https://developers.fathom.ai/mcp-docs",
+  "https://help.fathom.video/en/articles/8368641",
+  "https://help.fathom.video/en/articles/11497793"
+ ]
+}

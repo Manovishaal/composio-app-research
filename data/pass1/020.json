@@ -1,0 +1,74 @@
+{
+ "app": {
+  "id": 20,
+  "name": "Gladly",
+  "category": "Support and Helpdesk",
+  "hint": "gladly.com"
+ },
+ "finding": {
+  "one_liner": "Customer service and helpdesk platform providing a REST API and MCP capabilities for agent and customer workflows.",
+  "auth_methods": [
+   "basic"
+  ],
+  "auth_note": "Gladly API uses token-based Basic Authentication where the username is the agent email and the password is the API token.",
+  "access": "self_serve_free",
+  "access_note": "API tokens can be created directly within the Gladly UI for users with the API User role.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers agents, customer profiles, conversations, tasks, teams, answers, and webhooks.",
+  "mcp": "official",
+  "mcp_note": "Gladly provides official MCP servers for connecting AI assistants to Gladly data and configuration tools.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can log in, generate an API token, and immediately begin integrating with the REST API.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.gladly.com/rest/",
+    "quote": "Gladly API uses token-based Basic Authentication. API tokens are associated with designated Gladly users."
+   },
+   {
+    "field": "access",
+    "url": "https://help.gladly.com/implementation/docs/get-your-api-tokens",
+    "quote": "API tokens are required to use the Gladly APIs for security and authentication purposes. These can be created within the Gladly UI, for users who have the API User role."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.gladly.com/rest/",
+    "quote": "You can integrate easily with Gladly by calling Gladly's REST API and implementing the Lookup API to provide data from your own services."
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.gladly.ai/innovation-lab/gladly-mcp/",
+    "quote": "Gladly is building two MCP servers: one to set up and test Gladly AI by talking to Claude, and one to work with your Gladly data."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Gladly API authentication developer documentation gladly.com",
+  "Gladly API access pricing plan requirements",
+  "Gladly MCP server official"
+ ],
+ "picked": [
+  "https://developer.gladly.com/rest/",
+  "https://developer.gladly.com/",
+  "https://help.gladly.com/developer-tutorials/docs/setup-and-testing",
+  "https://help.gladly.com/implementation/docs/get-your-api-tokens",
+  "https://help.gladly.com/docs/api-export-tool",
+  "https://www.gladly.ai/innovation-lab/gladly-mcp/",
+  "https://help.gladly.com/docs/what-are-mcp-connections"
+ ],
+ "read": [
+  "https://developer.gladly.com/rest/",
+  "https://developer.gladly.com/",
+  "https://help.gladly.com/developer-tutorials/docs/setup-and-testing",
+  "https://help.gladly.com/implementation/docs/get-your-api-tokens",
+  "https://help.gladly.com/docs/api-export-tool",
+  "https://www.gladly.ai/innovation-lab/gladly-mcp/",
+  "https://help.gladly.com/docs/what-are-mcp-connections"
+ ]
+}

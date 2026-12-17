@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://commasdocs.com/",
+   "quote": "x-api-key\nSeller API key.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://commasdocs.com/",
+   "quote": "Copy your live key from your Commas dashboard → Account → API Keys, or your sandbox key from the same menu in the sandbox dashboard.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://commasdocs.com/",
+   "quote": "Products, customers, transactions, subscribers, discount codes, checkout sessions, webhooks and proration — queryable instantly, plus write actions like charges, refunds, discount management and subscription changes.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://commasdocs.com/",
+   "quote": "Connect your AI directly to your Commas account using the Model Context Protocol (MCP). This gives the AI real-time access to query your data and execute actions through 44 built-in tools.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "verdict",
+   "url": "https://commasdocs.com/",
+   "quote": "Connect your AI directly to your Commas account using the Model Context Protocol (MCP). This gives the AI real-time access to query your data and execute actions through 44 built-in tools.",
+   "status": "found",
+   "via": "browser"
+  }
+ ],
+ "open_problems": []
+}

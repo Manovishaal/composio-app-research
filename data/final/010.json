@@ -1,0 +1,125 @@
+{
+ "app": {
+  "id": 10,
+  "name": "DealCloud",
+  "category": "CRM and Sales",
+  "hint": "api.docs.dealcloud.com"
+ },
+ "finding": {
+  "one_liner": "DealCloud provides a CRM and sales API for managing structured data, schema, users, backups, and publications.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "DealCloud uses the OAuth 2.0 Client Credentials flow using client ID, API key, and scopes to generate a bearer token for API requests.",
+  "access": "paid_plan",
+  "access_note": "A DealCloud with Celeste license is required for features like MCP, and API access requires specific user group permissions.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers core data, schema, user management, backups, publications, and relationship intelligence.",
+  "mcp": "official",
+  "mcp_note": "DealCloud provides an official MCP Server out-of-the-box.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "API access and features like the default MCP server require specific licenses and permissions, such as a DealCloud with Celeste license.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://api.docs.dealcloud.com/docs/token",
+    "quote": "DealCloud uses the OAuth2 Client Credentials flow to generate a bearer token, which is then used in the HTTP Authentication header for API requests."
+   },
+   {
+    "field": "access",
+    "url": "https://api.docs.dealcloud.com/mcp/getting-started",
+    "quote": "DealCloud with Celeste license."
+   },
+   {
+    "field": "api",
+    "url": "https://api.docs.dealcloud.com/docs",
+    "quote": "Our APIs are organized into functional areas. Each area includes multiple endpoints designed to help you perform specific tasks related to that category. Authentication – Provides tokens for use with all other APIs. User Management – Endpoints for managing users. Schema – Endpoints to help you understand your site's structure. Data – Endpoints for manipulating site data. Backups – Endpoints for generating backup exports. Publications – Endpoints for working with real-time event APIs. Relationship Intelligence – Import data points for Relationship Intelligence."
+   },
+   {
+    "field": "mcp",
+    "url": "https://api.docs.dealcloud.com/mcp/getting-started",
+    "quote": "DealCloud provides a default MCP Server out-of-the-box without any configuration required."
+   },
+   {
+    "field": "verdict",
+    "url": "https://api.docs.dealcloud.com/mcp/getting-started",
+    "quote": "DealCloud with Celeste license."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://api.docs.dealcloud.com/docs/token",
+   "quote": "DealCloud uses the OAuth2 Client Credentials flow to generate a bearer token, which is then used in the HTTP Authentication header for API requests.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://api.docs.dealcloud.com/mcp/getting-started",
+   "quote": "DealCloud with Celeste license.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://api.docs.dealcloud.com/docs",
+   "quote": "Our APIs are organized into functional areas. Each area includes multiple endpoints designed to help you perform specific tasks related to that category. Authentication – Provides tokens for use with all other APIs. User Management – Endpoints for managing users. Schema – Endpoints to help you understand your site's structure. Data – Endpoints for manipulating site data. Backups – Endpoints for generating backup exports. Publications – Endpoints for working with real-time event APIs. Relationship Intelligence – Import data points for Relationship Intelligence.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://api.docs.dealcloud.com/mcp/getting-started",
+   "quote": "DealCloud provides a default MCP Server out-of-the-box without any configuration required.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://api.docs.dealcloud.com/mcp/getting-started",
+   "quote": "DealCloud with Celeste license.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "auth",
+     "problem": "The answers missed the OAuth 2.0 Client Credentials flow, which is documented under 'Requesting an OAuth2 Bearer Token' on the API docs. The API supports oauth2 alongside api_key.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "oauth check",
+     "problem": "Lists ['api_key', 'token'], but the notes or quotes describe getting a token with client credentials. If the key is only used to obtain an OAuth access token, the method is 'oauth2' alone. Keep the others only if API calls accept them directly."
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [
+  "auth_methods"
+ ],
+ "critic_read": [
+  "https://api.docs.dealcloud.com/sdk/python-1.X/publications/overview",
+  "https://api.docs.dealcloud.com/docs/data/rows/view",
+  "https://api.docs.dealcloud.com/sdk/python-1.X/data/read/references",
+  "https://api.docs.dealcloud.com/docs/token"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.stripe.com/api/authentication",
+   "quote": "The Stripe API authenticates requests using HTTP Basic Auth. Provide your API key as the basic auth username value.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.stripe.com/api",
+   "quote": "You can use the Stripe API in sandboxes without affecting your live data or interacting with banking networks. The API key that you use to authenticate the request determines whether the request runs in live mode or in a sandbox.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.stripe.com/api",
+   "quote": "The Stripe API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.stripe.com/mcp",
+   "quote": "The Stripe Model Context Protocol (MCP) server provides tools that AI agents can use to interact with the Stripe API and search the Stripe knowledge base",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

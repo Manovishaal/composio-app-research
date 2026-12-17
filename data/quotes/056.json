@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.firecrawl.dev/api-reference/introduction",
+   "quote": "For authentication, include an Authorization header on every request except the keyless endpoints described below. The header should contain Bearer fc-123456789, where fc-123456789 represents your API Key.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.firecrawl.dev/pricing",
+   "quote": "Free Plan A lightweight way to get started. No cost, no card, no hassle. 1,000 credits / month $0 / month Get started",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.firecrawl.dev/api-reference/introduction",
+   "quote": "All requests contain the following base URL: https://api.firecrawl.dev",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+   "quote": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://docs.firecrawl.dev/introduction",
+   "quote": "Create a free account for direct API access and higher limits",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "problem": "auth_methods is empty or mixes 'none' with real methods.",
+   "by": "rules"
+  }
+ ]
+}

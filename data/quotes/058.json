@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://apify.com/misceres/sherlock",
+   "quote": "'--header' 'Authorization: Bearer YOUR_API_TOKEN'",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://apify.com/misceres/sherlock",
+   "quote": "Try for free",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://github.com/sherlock-project/sherlock",
+   "quote": "sherlock [-h] [--version] [--verbose] [--folderoutput FOLDEROUTPUT] [--output OUTPUT] [--csv] [--xlsx] [--site SITE_NAME]",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/Burnsedia/sherlock-mcp",
+   "quote": "FastMCP server integration for the Sherlock OSINT tool – Seamlessly search social media accounts across 400+ platforms using the Model Context Protocol.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://github.com/sherlock-project/sherlock",
+   "quote": "Hunt down social media accounts by username across 400+ social networks",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

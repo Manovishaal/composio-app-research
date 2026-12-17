@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 77,
+  "name": "ClickUp",
+  "category": "Productivity and Project Management",
+  "hint": "clickup.com/api"
+ },
+ "finding": {
+  "one_liner": "ClickUp is a productivity and project management platform with a public API and an official MCP server for AI workflows.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Authenticate to the ClickUp API using a personal token or OAuth.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account and generate a personal API token directly from their user settings.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The API covers tasks, lists, folders, spaces, docs, comments, chat, time tracking, views, and webhooks.",
+  "mcp": "official",
+  "mcp_note": "ClickUp provides an official MCP server hosted at https://mcp.clickup.com/mcp.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using self-serve personal tokens or OAuth credentials, as well as the official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.clickup.com/docs/authentication",
+    "quote": "Authenticate to the ClickUp API using a personal token or OAuth."
+   },
+   {
+    "field": "access",
+    "url": "https://developer.clickup.com/docs/authentication",
+    "quote": "Under API Token, click Generate or Regenerate."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.clickup.com/",
+    "quote": "Develop innovative solutions with the ClickUp API Build integrations and apps with our Public API."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+    "quote": "Our MCP server URL is https://mcp.clickup.com/mcp."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+    "quote": "ClickUp's MCP Server is available on all plans."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "ClickUp API authentication developer documentation clickup.com/api",
+  "ClickUp API access pricing plan requirements",
+  "ClickUp MCP server official"
+ ],
+ "picked": [
+  "https://developer.clickup.com/docs/authentication",
+  "https://developer.clickup.com/reference/getaccesstoken",
+  "https://developer.clickup.com/docs/Getting%20Started",
+  "https://developer.clickup.com/docs/rate-limits",
+  "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+  "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP",
+  "https://help.clickup.com/hc/en-us/articles/6303422883095-Create-your-own-app-with-the-ClickUp-API"
+ ],
+ "read": [
+  "https://developer.clickup.com/docs/authentication",
+  "https://developer.clickup.com/reference/getaccesstoken",
+  "https://developer.clickup.com/docs/Getting%20Started",
+  "https://developer.clickup.com/docs/rate-limits",
+  "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+  "https://developer.clickup.com/"
+ ]
+}

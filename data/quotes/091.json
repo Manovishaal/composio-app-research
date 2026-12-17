@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.google.com/notebook/docs",
+   "quote": "\"Authorization\" : f \"Bearer {ACCESS_TOKEN}\"",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.google.com/notebook/docs",
+   "quote": "During the preview, the API is available for personal Google Accounts. Google Workspace accounts are not yet supported.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.google.com/notebook/docs",
+   "quote": "The Gemini Notebook API is a REST interface for programmatically creating and managing notebooks and sources in Gemini Notebook.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.google.com/notebook/docs/mcp",
+   "quote": "The Gemini Notebook API provides a remote Model Context Protocol (MCP) server at https://notebook.googleapis.com/mcp.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.google.com/notebook/docs/mcp",
+   "quote": "Connecting an MCP-compatible agent or IDE to this endpoint exposes tools for creating notebooks and ingesting sources over Streamable HTTP (JSON-RPC 2.0).",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

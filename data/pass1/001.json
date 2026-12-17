@@ -1,0 +1,76 @@
+{
+ "app": {
+  "id": 1,
+  "name": "Salesforce",
+  "category": "CRM and Sales",
+  "hint": "salesforce.com"
+ },
+ "finding": {
+  "one_liner": "Salesforce is a leading AI CRM and cloud platform offering extensive enterprise tools and APIs.",
+  "auth_methods": [
+   "oauth2",
+   "other"
+  ],
+  "auth_note": "Salesforce requires an access token obtained via OAuth 2.0 authorization flows or Salesforce CLI, optionally supporting DPoP headers.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free Developer Edition org or development sandbox to access credentials and APIs.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Salesforce provides robust REST and GraphQL APIs covering the vast breadth of platform and CRM objects.",
+  "mcp": "official",
+  "mcp_note": "Salesforce provides official Model Context Protocol (MCP) servers such as the Salesforce DX MCP Server and hosted MCP servers.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "APIs and official MCP servers are available and can be tested using free developer orgs today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.salesforce.com/docs/platform/api-rest/guide/quickstart-oauth.html",
+    "quote": "To successfully send requests, REST API requires an access token obtained by authentication."
+   },
+   {
+    "field": "access",
+    "url": "https://developer.salesforce.com/docs/platform/api-rest/guide/quickstart-oauth.html",
+    "quote": "Complete these steps in your Developer Edition org or development sandbox."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/servers-reference.html",
+    "quote": "Salesforce - Access the full breadth of Salesforce through a library of skills and tools like Discover, Describe, and Dispatch"
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/salesforcecli/mcp",
+    "quote": "The Salesforce DX MCP Server is a specialized Model Context Protocol (MCP) implementation designed to facilitate seamless interaction between large language models (LLMs) and Salesforce orgs."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Salesforce API authentication developer documentation salesforce.com",
+  "Salesforce API access pricing plan requirements",
+  "Salesforce MCP server official"
+ ],
+ "picked": [
+  "https://developer.salesforce.com/docs/platform/api-rest/guide/quickstart-oauth.html",
+  "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-oauth-and-connected-apps.html",
+  "https://developer.salesforce.com/docs/apis",
+  "https://c1.sfdcstatic.com/content/dam/web/en_us/www/documents/pricing/all-add-ons.pdf",
+  "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/servers-reference.html",
+  "https://developer.salesforce.com/blogs/2025/06/introducing-mcp-support-across-salesforce",
+  "https://github.com/salesforcecli/mcp"
+ ],
+ "read": [
+  "https://developer.salesforce.com/docs/platform/api-rest/guide/quickstart-oauth.html",
+  "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-oauth-and-connected-apps.html",
+  "https://developer.salesforce.com/docs/apis",
+  "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/servers-reference.html",
+  "https://developer.salesforce.com/blogs/2025/06/introducing-mcp-support-across-salesforce",
+  "https://github.com/salesforcecli/mcp",
+  "https://www.salesforce.com/in/?ir=1"
+ ]
+}

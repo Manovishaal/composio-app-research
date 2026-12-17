@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://shopify.dev/docs/api/usage/authentication",
+   "quote": "GraphQL Admin API | Your app, on behalf of a merchant | OAuth, usually token exchange | X-Shopify-Access-Token",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://shopify.dev/docs/api",
+   "quote": "The Dev Dashboard is where you create and manage apps, set up dev stores, and see how your app performs for merchants.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://shopify.dev/docs/api/admin-graphql/latest",
+   "quote": "The Admin API lets you build apps and integrations that extend and enhance the Shopify admin.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://shopify.dev/docs/api/ai-toolkit",
+   "quote": "If you prefer MCP, you can connect to Shopify's developer resources through the Dev MCP server.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

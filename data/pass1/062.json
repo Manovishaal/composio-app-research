@@ -1,0 +1,75 @@
+{
+ "app": {
+  "id": 62,
+  "name": "Vercel",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "vercel.com/docs/rest-api"
+ },
+ "finding": {
+  "one_liner": "Vercel provides a REST API and MCP server for building, deploying, observing, and managing applications and cloud resources.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Vercel supports personal/project-scoped access tokens (API keys) sent in the Authorization header as Bearer tokens, as well as OAuth2 flows for building integrations.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free Vercel account instantly and create personal access tokens directly from the dashboard at no cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers projects, deployments, domains, security, storage, billing, and team management.",
+  "mcp": "official",
+  "mcp_note": "Vercel provides an official remote MCP server at https://mcp.vercel.com that gives AI tools secure access to Vercel projects, documentation, and logs.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A fully functional toolkit can be built immediately using self-serve access tokens and the official remote MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://vercel.com/docs/accounts/access-tokens",
+    "quote": "Pass the token as a Bearer token in the Authorization header of your request. curl \"https://api.vercel.com/v9/projects\" -H \"Authorization: Bearer vcp_xxxxxxxxxxxxxxxxxxxxxxxx\""
+   },
+   {
+    "field": "access",
+    "url": "https://vercel.com/docs/accounts/access-tokens",
+    "quote": "Create a Vercel API access token from your personal account's Account Tokens page: 1. Enter a descriptive token name."
+   },
+   {
+    "field": "api",
+    "url": "https://vercel.com/docs/rest-api",
+    "quote": "The Vercel REST API provides programmatic access to build, deploy, observe, and manage applications and resources on Vercel."
+   },
+   {
+    "field": "mcp",
+    "url": "https://vercel.com/docs/agent-resources/vercel-mcp",
+    "quote": "Vercel MCP is Vercel's official MCP server. It's a remote MCP with OAuth that gives AI tools secure access to your Vercel projects available at: https://mcp.vercel.com"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Vercel API authentication developer documentation vercel.com/docs/rest-api",
+  "Vercel API access pricing plan requirements",
+  "Vercel MCP server official"
+ ],
+ "picked": [
+  "https://vercel.com/docs/rest-api",
+  "https://vercel.com/docs/integrations/create-integration/vercel-api-integrations",
+  "https://vercel.com/docs/accounts/access-tokens",
+  "https://vercel.com/pricing",
+  "https://vercel.com/docs/agent-resources/vercel-mcp",
+  "https://vercel.com/docs/mcp",
+  "https://github.com/vercel/vercel-mcp-overview"
+ ],
+ "read": [
+  "https://vercel.com/docs/rest-api",
+  "https://vercel.com/docs/integrations/create-integration/vercel-api-integrations",
+  "https://vercel.com/docs/accounts/access-tokens",
+  "https://vercel.com/pricing",
+  "https://vercel.com/docs/agent-resources/vercel-mcp",
+  "https://vercel.com/docs/mcp",
+  "https://github.com/vercel/vercel-mcp-overview"
+ ]
+}

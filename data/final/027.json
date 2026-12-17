@@ -1,0 +1,126 @@
+{
+ "app": {
+  "id": 27,
+  "name": "Telegram",
+  "category": "Communications and Messaging",
+  "hint": "core.telegram.org"
+ },
+ "finding": {
+  "one_liner": "Telegram offers robust messaging, bot, gateway, and MTProto APIs to build clients, bots, and integrations.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Authentication is handled via static Bot tokens or Gateway access tokens issued in a dashboard, or standard OIDC/OAuth2 flows.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for Telegram and obtain API credentials or create bots free of charge.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The APIs cover bot management, gateways, MTProto client features, user authorization, and login services.",
+  "mcp": "community",
+  "mcp_note": "A community-built MCP server bridges Telegram via MTProto to AI assistants.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Toolkits can be built today using self-serve credentials and community or official API documentation.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://core.telegram.org/gateway/api",
+    "quote": "The token must be passed in every request in one of two ways: in the HTTP header: Authorization: Bearer <token>"
+   },
+   {
+    "field": "access",
+    "url": "https://core.telegram.org/",
+    "quote": "We offer three kinds of APIs for developers. The Bot API allows you to easily create programs that use Telegram messages for an interface. The Telegram API and TDLib allow you to build your own customized Telegram clients. You are welcome to use both APIs free of charge."
+   },
+   {
+    "field": "api",
+    "url": "https://core.telegram.org/",
+    "quote": "To use this, you don't need to know anything about how our MTProto encryption protocol works — our intermediary server will handle all encryption and communication with the Telegram API for you. You communicate with this server via a simple HTTPS interface that offers a simplified version of the Telegram API."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/sparfenyuk/mcp-telegram",
+    "quote": "MCP server to work with Telegram through MTProto"
+   },
+   {
+    "field": "verdict",
+    "url": "https://core.telegram.org/api/obtaining_api_id",
+    "quote": "We welcome all developers to use our API and source code to create Telegram-like messaging applications on our platform free of charge."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://core.telegram.org/gateway/api",
+   "quote": "The token must be passed in every request in one of two ways: in the HTTP header: Authorization: Bearer <token>",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://core.telegram.org/",
+   "quote": "We offer three kinds of APIs for developers. The Bot API allows you to easily create programs that use Telegram messages for an interface. The Telegram API and TDLib allow you to build your own customized Telegram clients. You are welcome to use both APIs free of charge.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://core.telegram.org/",
+   "quote": "To use this, you don't need to know anything about how our MTProto encryption protocol works — our intermediary server will handle all encryption and communication with the Telegram API for you. You communicate with this server via a simple HTTPS interface that offers a simplified version of the Telegram API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/sparfenyuk/mcp-telegram",
+   "quote": "MCP server to work with Telegram through MTProto",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://core.telegram.org/api/obtaining_api_id",
+   "quote": "We welcome all developers to use our API and source code to create Telegram-like messaging applications on our platform free of charge.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "api",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://core.telegram.org/ : We communicate with this server via a simple HTTPS interface that offers a simplified version of the Telegram API."
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "auth",
+     "problem": "The answers list 'token' and 'api_key' separately as distinct auth methods, but Telegram's Bot tokens and Gateway access tokens are static keys issued in a dashboard. According to the definitions, a static key issued in a dashboard is 'api_key' even when sent as a Bearer or Basic header, and personal/bot tokens fall under 'api_key' or 'oauth2' (in this case, static bot tokens and gateway tokens sent as Bearer tokens are 'api_key'). Furthermore, the OIDC login flow uses standard 'oauth2'. There is no separate 'token' auth method distinct from api_key.",
+     "by": "critic"
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [
+  "auth_methods"
+ ],
+ "critic_read": [
+  "https://core.telegram.org/mtproto/auth_key",
+  "https://www.unipile.com/is-the-telegram-api-free/",
+  "https://sleekflow.io/blog/telegram-api",
+  "https://posteverywhere.ai/blog/post-to-telegram-api"
+ ]
+}

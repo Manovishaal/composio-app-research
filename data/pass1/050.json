@@ -1,0 +1,77 @@
+{
+ "app": {
+  "id": 50,
+  "name": "fanbasis",
+  "category": "Ecommerce",
+  "hint": "fanbasis.com"
+ },
+ "finding": {
+  "one_liner": "An ecommerce and community monetization platform (formerly FanBasis, now Commas) providing APIs and SDKs for checkout, subscriptions, products, and customer management.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "APIs authenticate via an x-api-key header containing the seller API key.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up and copy their live or sandbox API keys directly from the Commas dashboard.",
+  "api_types": [
+   "rest",
+   "sdk_only"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The public API and SDK cover checkout sessions, products, subscriptions, customers, discount codes, invoices, and webhooks.",
+  "mcp": "official",
+  "mcp_note": "An official Model Context Protocol (MCP) server provides 44 built-in tools for AI assistants like Claude Desktop and Cursor.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "The API and official MCP server are fully accessible with self-serve keys.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://commasdocs.com/",
+    "quote": "x-api-key\nSeller API key."
+   },
+   {
+    "field": "access",
+    "url": "https://commasdocs.com/",
+    "quote": "Copy your live key from your Commas dashboard → Account → API Keys, or your sandbox key from the same menu in the sandbox dashboard."
+   },
+   {
+    "field": "api",
+    "url": "https://commasdocs.com/",
+    "quote": "Products, customers, transactions, subscribers, discount codes, checkout sessions, webhooks and proration — queryable instantly, plus write actions like charges, refunds, discount management and subscription changes."
+   },
+   {
+    "field": "mcp",
+    "url": "https://commasdocs.com/",
+    "quote": "Connect your AI directly to your Commas account using the Model Context Protocol (MCP). This gives the AI real-time access to query your data and execute actions through 44 built-in tools."
+   },
+   {
+    "field": "verdict",
+    "url": "https://commasdocs.com/",
+    "quote": "Connect your AI directly to your Commas account using the Model Context Protocol (MCP). This gives the AI real-time access to query your data and execute actions through 44 built-in tools."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "fanbasis API authentication developer documentation fanbasis.com",
+  "fanbasis API access pricing plan requirements",
+  "fanbasis MCP server official"
+ ],
+ "picked": [
+  "https://dev-docs.fanbasis.com/",
+  "https://commasdocs.com/",
+  "https://demo.embedded.fanbasis.io/docs/api-reference",
+  "https://themochi.app/docs/api/reference/fanbasis",
+  "https://commas.com/",
+  "https://commas.com/terms"
+ ],
+ "read": [
+  "https://commasdocs.com/",
+  "https://demo.embedded.fanbasis.io/docs/api-reference",
+  "https://themochi.app/docs/api/reference/fanbasis",
+  "https://commas.com/",
+  "https://commas.com/terms"
+ ]
+}

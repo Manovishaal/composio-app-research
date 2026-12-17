@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 12,
+  "name": "Intercom",
+  "category": "Support and Helpdesk",
+  "hint": "intercom.com"
+ },
+ "finding": {
+  "one_liner": "A customer service and helpdesk platform providing an extensive REST API and an official Model Context Protocol (MCP) server for AI tool integrations.",
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "Intercom supports Access Tokens for private workspace apps and OAuth for public integrations, both passed via the Authorization: Bearer header.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up and create a free development workspace to test and build apps at no cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers nearly all core customer service operations including admins, articles, companies, contacts, conversations, and tickets.",
+  "mcp": "official",
+  "mcp_note": "Intercom publishes an official remote MCP server supporting up to 19 tools for search, conversation management, and Fin Operator actions.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for a free workspace, get credentials instantly, and build a toolkit using either the REST API or the official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+    "quote": "To access the Intercom API, you have two authentication options depending on whether you app is public or private. An Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.intercom.com/",
+    "quote": "Build an app that helps solve business problems, from AI to reporting. Get started by setting up a free development workspace to test and publish your app."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.intercom.com/docs/references/rest-api/api.intercom.io",
+    "quote": "Admins AI Content Articles Audiences Auth Tokens Away Status Reasons Banners Brands Brands Calls Companies Contacts Content Content Snippets Conversations Conversations Custom Object Instances Data Attributes Data Connectors Data Events Data Export Ecommerce Connectors Dynamic Content Emails Fin Agent Folders Help Center Internal Articles IP Allowlist Jobs Macros Messages News Notes Office Hours Reporting Data Export Roles Segments Subscription Types Switch Tags Teams Ticket States Ticket Type Attributes Ticket Types Tickets Visitors WhatsApp Workflows"
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.intercom.com/docs/guides/mcp",
+    "quote": "The Intercom MCP Server provides 19 tools for interacting with the Intercom API. OAuth connections can also get the Fin Operator tools."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.intercom.com/",
+    "quote": "Build an app that helps solve business problems, from AI to reporting. Get started by setting up a free development workspace to test and publish your app."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Intercom API authentication developer documentation intercom.com",
+  "Intercom API access pricing plan requirements",
+  "Intercom MCP server official"
+ ],
+ "picked": [
+  "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+  "https://developers.intercom.com/docs/references/rest-api/api.intercom.io",
+  "https://developers.intercom.com/",
+  "https://www.intercom.com/pricing",
+  "https://developers.intercom.com/docs/guides/mcp",
+  "https://github.com/intercom/intercom-mcp-server",
+  "https://www.intercom.com/integrations/connectors/intercom-mcp-server"
+ ],
+ "read": [
+  "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+  "https://developers.intercom.com/docs/references/rest-api/api.intercom.io",
+  "https://developers.intercom.com/",
+  "https://www.intercom.com/pricing",
+  "https://developers.intercom.com/docs/guides/mcp",
+  "https://github.com/intercom/intercom-mcp-server",
+  "https://www.intercom.com/integrations/connectors/intercom-mcp-server"
+ ]
+}

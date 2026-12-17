@@ -1,0 +1,97 @@
+{
+ "app": {
+  "id": 5,
+  "name": "Twenty",
+  "category": "CRM and Sales",
+  "hint": "twenty.com (open-source CRM)"
+ },
+ "finding": {
+  "one_liner": "Twenty is an open-source, extensible CRM platform with REST and GraphQL APIs and available community MCP servers.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "The API authenticates using static API keys sent as Bearer tokens or via OAuth 2.0 flows.",
+  "access": "self_serve_free",
+  "access_note": "API access is included on every plan, including free self-hosted setups and cloud sign-ups.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Both Core (CRUD records) and Metadata (schema management) APIs are available as REST and GraphQL.",
+  "mcp": "community",
+  "mcp_note": "Community-built MCP servers exist (such as twenty-mcp and twenty-crm-mcp-server), providing toolkits for AI assistants like Claude.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "The platform is open source, offers self-serve API credentials on all plans, and has community MCP servers ready for deployment.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.twenty.com/developers/extend/api",
+    "quote": "Authorization: Bearer YOUR_API_KEY\nFor OAuth-based access (external apps acting on behalf of users), see OAuth."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.twenty.com/developers/extend/api",
+    "quote": "API access is included on every plan, Cloud and self-hosted."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.twenty.com/developers/extend/api",
+    "quote": "Core API — /rest/ and /graphql/\nCRUD on records: People, Companies, Opportunities, your custom objects. Query, filter, traverse relations.\nMetadata API — /rest/metadata/ and /metadata/\nSchema management: create/modify/delete objects, fields, and relations."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/mhenry3164/twenty-crm-mcp-server",
+    "quote": "A Model Context Protocol server that connects Twenty CRM with Claude and other AI assistants, enabling natural language interactions with your customer data."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.twenty.com/developers/extend/api",
+   "quote": "Authorization: Bearer YOUR_API_KEY\nFor OAuth-based access (external apps acting on behalf of users), see OAuth.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.twenty.com/developers/extend/api",
+   "quote": "API access is included on every plan, Cloud and self-hosted.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.twenty.com/developers/extend/api",
+   "quote": "Core API — /rest/ and /graphql/\nCRUD on records: People, Companies, Opportunities, your custom objects. Query, filter, traverse relations.\nMetadata API — /rest/metadata/ and /metadata/\nSchema management: create/modify/delete objects, fields, and relations.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/mhenry3164/twenty-crm-mcp-server",
+   "quote": "A Model Context Protocol server that connects Twenty CRM with Claude and other AI assistants, enabling natural language interactions with your customer data.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://docs.twenty.com/developers/extend/oauth",
+  "https://github.com/jezweb/twenty-mcp/blob/main/OAUTH.md",
+  "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+  "https://docs.x.com/x-api/getting-started/pricing"
+ ]
+}

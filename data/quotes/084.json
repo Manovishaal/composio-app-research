@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.paygent.to/reference/api-reference/",
+   "quote": "Authentication: Bearer token in Authorization: Bearer pg_live_... header.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.paygent.to/reference/api-reference/",
+   "quote": "POST /products Create a new product (tenant). Returns the API key — exactly once. No authentication required.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.paygent.to/reference/api-reference/",
+   "quote": "The Paygent backend exposes a small REST API. The SDK uses it. You also call it directly to manage plans, users, and subscriptions.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.paygent.to/reference/api-reference/",
+   "quote": "Backend API Reference The Paygent backend exposes a small REST API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://docs.paygent.to/reference/api-reference/",
+   "quote": "POST /products Create a new product (tenant). Returns the API key — exactly once. No authentication required.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

@@ -1,0 +1,83 @@
+{
+ "app": {
+  "id": 61,
+  "name": "GitHub",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "docs.github.com/rest"
+ },
+ "finding": {
+  "one_liner": "Developer and code hosting platform with comprehensive REST APIs and an official MCP server.",
+  "auth_methods": [
+   "oauth2",
+   "api_key",
+   "basic",
+   "token"
+  ],
+  "auth_note": "You can authenticate requests using personal access tokens, GitHub Apps, or OAuth tokens passed in the Authorization header.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account and generate personal access tokens at no cost.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The GitHub REST API covers repositories, issues, pull requests, actions, security, and enterprise administration.",
+  "mcp": "official",
+  "mcp_note": "GitHub publishes an official MCP server supporting both OAuth and PAT authentication.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Toolkits can be built immediately using self-serve free credentials and official MCP support.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+    "quote": "After creating a token, you can authenticate your request by sending the token in the Authorization header of your request."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.github.com/en/get-started/learning-about-github/githubs-plans",
+    "quote": "With GitHub Free for personal accounts, you can work with unlimited collaborators on unlimited public repositories with a full feature set"
+   },
+   {
+    "field": "api",
+    "url": "https://docs.github.com/en/rest",
+    "quote": "Create integrations, retrieve data, and automate your workflows with the GitHub REST API."
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server",
+    "quote": "The GitHub MCP server is a Model Context Protocol (MCP) server provided and maintained by GitHub."
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+    "quote": "If you want to use the GitHub REST API for personal use, you can create a personal access token."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "GitHub API authentication developer documentation docs.github.com/rest",
+  "GitHub API access pricing plan requirements",
+  "GitHub MCP server official"
+ ],
+ "picked": [
+  "https://docs.github.com/rest",
+  "https://docs.github.com/rest/authentication/authenticating-to-the-rest-api",
+  "https://docs.github.com/rest/guides/getting-started-with-the-rest-api",
+  "https://github.com/pricing",
+  "https://docs.github.com/get-started/learning-about-github/githubs-products",
+  "https://github.com/github/github-mcp-server",
+  "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server"
+ ],
+ "read": [
+  "https://docs.github.com/en/rest",
+  "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+  "https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api",
+  "https://github.com/pricing",
+  "https://docs.github.com/en/get-started/learning-about-github/githubs-plans",
+  "https://github.com/github/github-mcp-server",
+  "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server"
+ ]
+}

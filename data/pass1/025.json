@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 25,
+  "name": "Pumble",
+  "category": "Communications and Messaging",
+  "hint": "pumble.com"
+ },
+ "finding": {
+  "one_liner": "Pumble is a team communication and collaboration app providing REST APIs and an official MCP server for AI agent integrations.",
+  "auth_methods": [
+   "api_key",
+   "token"
+  ],
+  "auth_note": "The API uses an API key or token headers depending on the integration type, such as the ApiKey header for the API addon or token and x-app-token for the MCP server.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free plan and generate API keys or create custom apps directly within their workspace settings at no cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "moderate",
+  "api_note": "The API covers core communication features including messaging, user management, channels, scheduled messages, and reactions.",
+  "mcp": "official",
+  "mcp_note": "Pumble provides an official Model Context Protocol (MCP) server allowing direct connection of third-party AI agents like Claude, Gemini, and Codex.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can immediately build a toolkit or connect AI agents using the self-serve free plan, API keys, and official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://pumble-api-keys.addons.marketplace.cake.com/api-docs/#description/introduction",
+    "quote": "curl https://pumble-api-keys.addons.marketplace.cake.com/listUsers  --header 'ApiKey: YOUR_SECRET_TOKEN'"
+   },
+   {
+    "field": "access",
+    "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+    "quote": "Available on all plans By using the Pumble API addon, you can interact with Pumble’s API documentation without using any complex authentication processes."
+   },
+   {
+    "field": "api",
+    "url": "https://pumble-api-keys.addons.marketplace.cake.com/api-docs/#description/introduction",
+    "quote": "Documentation of the endpoints available in Pumble API addon"
+   },
+   {
+    "field": "mcp",
+    "url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+    "quote": "With the Pumble Model Context Protocol (MCP) server, you can connect third-party AI agents (e.g., Claude, Gemini, Codex) to Pumble and let them access content so they can search messages, find information, and take actions on your behalf."
+   },
+   {
+    "field": "verdict",
+    "url": "https://pumble.com/pricing",
+    "quote": "Start using Pumble for free, and upgrade when you need more features."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": "none"
+ },
+ "searches": [
+  "Pumble API authentication developer documentation pumble.com",
+  "Pumble API access pricing plan requirements",
+  "Pumble MCP server official"
+ ],
+ "picked": [
+  "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+  "https://pumble-api-keys.addons.marketplace.cake.com/api-docs/",
+  "https://pumble.com/integrations",
+  "https://pumble.com/help/integrations/add-pumble-apps/incoming-webhooks-for-pumble/",
+  "https://pumble.com/pricing",
+  "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+  "https://pumble.com/mcp"
+ ],
+ "read": [
+  "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+  "https://pumble-api-keys.addons.marketplace.cake.com/api-docs/#description/introduction",
+  "https://pumble.com/integrations",
+  "https://pumble.com/help/integrations/add-pumble-apps/incoming-webhooks-for-pumble/",
+  "https://pumble.com/pricing",
+  "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+  "https://pumble.com/mcp"
+ ]
+}

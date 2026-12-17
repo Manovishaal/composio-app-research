@@ -1,0 +1,75 @@
+{
+ "app": {
+  "id": 8,
+  "name": "Close",
+  "category": "CRM and Sales",
+  "hint": "close.com"
+ },
+ "finding": {
+  "one_liner": "Close is a CRM for sales teams with a REST API, webhooks, event logs, and an official MCP server for AI agents.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "API keys use HTTP Basic Auth (key as username, blank password). OAuth 2.0 is supported for user-facing applications.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free trial or account and generate API keys or create OAuth apps directly in the settings.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers leads, contacts, opportunities, tasks, activities, webhooks, reporting, custom fields, and configuration.",
+  "mcp": "official",
+  "mcp_note": "Close publishes an official remote MCP server at https://mcp.close.com/mcp with HTTP Streamable transport and OAuth or API key auth.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit or integration can be built today using self-serve API keys or OAuth and the official REST API or MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.close.com/api/overview",
+    "quote": "Two methods are supported: API Keys — Best for scripts, internal tools, and server-side integrations. Use HTTP Basic Auth with your API key as the username and an empty password. OAuth 2.0 — Best for user-facing integrations."
+   },
+   {
+    "field": "access",
+    "url": "https://developer.close.com/api/overview/api-key-authentication",
+    "quote": "API keys can be created and managed in your Close account under Settings → Developer → API Keys."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.close.com/api/overview",
+    "quote": "Close uses industry-standard REST conventions with predictable URL structures, standard HTTP methods, and JSON request/response bodies."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developer.close.com/mcp",
+    "quote": "Model Context Protocol (MCP) servers provide a standardized interface that allows any compatible AI model or agent to access your Close data in a simple and secure way."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Close API authentication developer documentation close.com",
+  "Close API access pricing plan requirements",
+  "Close MCP server official"
+ ],
+ "picked": [
+  "https://developer.close.com/",
+  "https://developer.close.com/api/overview",
+  "https://developer.close.com/api/overview/api-key-authentication",
+  "https://developer.close.com/api/overview/oauth-authentication",
+  "https://close.com/api",
+  "https://help.close.com/integrations/close-mcp-server",
+  "https://developer.close.com/mcp"
+ ],
+ "read": [
+  "https://developer.close.com/",
+  "https://developer.close.com/api/overview",
+  "https://developer.close.com/api/overview/api-key-authentication",
+  "https://developer.close.com/api/overview/oauth-authentication",
+  "https://close.com/api",
+  "https://help.close.com/integrations/close-mcp-server",
+  "https://developer.close.com/mcp"
+ ]
+}

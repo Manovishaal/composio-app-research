@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 14,
+  "name": "Front",
+  "category": "Support and Helpdesk",
+  "hint": "front.com"
+ },
+ "finding": {
+  "one_liner": "An all-in-one customer communication and helpdesk platform with APIs and an official MCP server for AI agents.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "The Core API uses Bearer tokens (either via OAuth or manually generated API tokens), while the MCP server uses OAuth 2.1 with PKCE.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free developer account providing a free developer environment to build and test APIs.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Core API covers a wide range of backend resources from Contacts and Comments to Conversations and Inboxes.",
+  "mcp": "official",
+  "mcp_note": "Front provides an official MCP server at https://mcp.frontapp.com/mcp for AI assistants.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can immediately sign up for a free account, obtain API credentials or configure OAuth, and build a toolkit today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://dev.frontapp.com/docs/authentication",
+    "quote": "The Core API uses Bearer tokens to authenticate its user. You MUST send the token for each request in the Authorization header."
+   },
+   {
+    "field": "access",
+    "url": "https://dev.frontapp.com/docs/welcome",
+    "quote": "You can create a developer account by signing up here. You’ll get access to a free developer environment that will provide everything you need to begin building with our APIs."
+   },
+   {
+    "field": "api",
+    "url": "https://dev.frontapp.com/reference/introduction",
+    "quote": "Here is Front's Core API, a backend API that gives comprehensive control over all entities in Front from Contacts to Comments."
+   },
+   {
+    "field": "mcp",
+    "url": "https://dev.frontapp.com/docs/mcp-server",
+    "quote": "Front's MCP server (mcp.frontapp.com/mcp) lets AI agents act on Front conversation data using a single OAuth-authenticated endpoint."
+   },
+   {
+    "field": "verdict",
+    "url": "https://dev.frontapp.com/docs/welcome",
+    "quote": "You can create a developer account by signing up here. You’ll get access to a free developer environment that will provide everything you need to begin building with our APIs."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Front API authentication developer documentation front.com",
+  "Front API access pricing plan requirements",
+  "Front MCP server official"
+ ],
+ "picked": [
+  "https://dev.frontapp.com/docs/welcome",
+  "https://dev.frontapp.com/reference/introduction",
+  "https://dev.frontapp.com/docs/authentication",
+  "https://dev.frontapp.com/docs/create-and-revoke-api-tokens",
+  "https://front.com/pricing",
+  "https://dev.frontapp.com/docs/mcp-server",
+  "https://help.front.com/en/articles/4883136"
+ ],
+ "read": [
+  "https://dev.frontapp.com/docs/welcome",
+  "https://dev.frontapp.com/reference/introduction",
+  "https://dev.frontapp.com/docs/authentication",
+  "https://dev.frontapp.com/docs/create-and-revoke-api-tokens",
+  "https://front.com/pricing",
+  "https://dev.frontapp.com/docs/mcp-server",
+  "https://help.front.com/en/articles/4883136"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "app": {
+  "id": 26,
+  "name": "Discord",
+  "category": "Communications and Messaging",
+  "hint": "discord.com"
+ },
+ "finding": {
+  "one_liner": "Discord is a communications and messaging platform providing an extensive REST and WebSocket API for building automated bots, applications, and integrations.",
+  "auth_methods": [
+   "oauth2",
+   "token",
+   "basic"
+  ],
+  "auth_note": "Discord supports bot tokens, OAuth2 bearer tokens, and basic authentication using client ID and client secret.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for free on the Discord Developer Portal and create applications and bots without cost.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Discord offers a comprehensive HTTP REST API alongside a persistent real-time WebSocket Gateway API.",
+  "mcp": "community",
+  "mcp_note": "A popular third-party Model Context Protocol server exists on GitHub (discord-mcp) enabling AI assistants to interact with Discord.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Discord is fully ready for building AI toolkits today via its public API and available community MCP servers.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.discord.com/developers/reference",
+    "quote": "Authenticating with the Discord API can be done in one of three ways: Using a bot token found on the Bot page within your app's settings."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.discord.com/developers/bots/overview",
+    "quote": "Create an application in the Discord Developer Portal. This is where your bot token, OAuth2 credentials, and configuration live."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.discord.com/developers/reference",
+    "quote": "The Discord API is a REST API that allows you to interact with Discord data from your own applications."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/SaseQ/discord-mcp",
+    "quote": "A Model Context Protocol (MCP) server for the Discord API using (JDA), designed to integrate Discord bots with MCP-compatible applications such as Claude, ChatGPT etc."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Discord API authentication developer documentation discord.com",
+  "Discord API access pricing plan requirements",
+  "Discord MCP server official"
+ ],
+ "picked": [
+  "https://docs.discord.com/developers/reference",
+  "https://docs.discord.com/developers/intro",
+  "https://docs.discord.com/developers/topics/oauth2",
+  "https://discord.com/developers/home",
+  "https://docs.discord.com/developers/events/gateway",
+  "https://docs.discord.com/developers/bots/overview",
+  "https://github.com/SaseQ/discord-mcp"
+ ],
+ "read": [
+  "https://docs.discord.com/developers/reference",
+  "https://docs.discord.com/developers/intro",
+  "https://docs.discord.com/developers/topics/oauth2",
+  "https://discord.com/developers/home",
+  "https://docs.discord.com/developers/events/gateway",
+  "https://docs.discord.com/developers/bots/overview",
+  "https://github.com/SaseQ/discord-mcp"
+ ]
+}

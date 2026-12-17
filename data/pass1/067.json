@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 67,
+  "name": "Snowflake",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "docs.snowflake.com"
+ },
+ "finding": {
+  "one_liner": "Snowflake is a cloud-based data warehousing and analytics platform offering REST and SQL APIs, plus an official managed MCP server for AI integrations.",
+  "auth_methods": [
+   "oauth2",
+   "api_key",
+   "basic",
+   "token",
+   "other"
+  ],
+  "auth_note": "Snowflake supports multiple authentication mechanisms including OAuth, key pair authentication (JWT), programmatic access tokens (PAT), workload identity federation, and basic username/password credentials.",
+  "access": "self_serve_trial",
+  "access_note": "Developers can sign up for a trial account to get working credentials for the platform and its APIs.",
+  "api_types": [
+   "rest",
+   "graphql",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Snowflake offers comprehensive REST APIs and SQL APIs for managing accounts, users, warehouses, databases, tables, security, and AI features like Cortex.",
+  "mcp": "official",
+  "mcp_note": "Snowflake provides an official Snowflake-managed MCP server to let AI agents securely retrieve data and call Cortex services without custom infrastructure.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A toolkit can be built today via Snowflake's public REST/SQL APIs and official MCP server, but access eventually requires moving beyond a time-limited trial to a paid plan.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+    "quote": "When you send a request, the request must include authentication information using either of the following: Using key pair authentication Using OAuth Using a programmatic access token (PAT) Using workload identity federation"
+   },
+   {
+    "field": "access",
+    "url": "https://docs.snowflake.com/en/",
+    "quote": "Getting a Trial Account Snowflake in 20 Minutes Key Concepts and Architecture Account identifiers"
+   },
+   {
+    "field": "api",
+    "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api",
+    "quote": "The Snowflake REST APIs for resource management provide a set of endpoints that lets users programmatically interact with and control various resources within the Snowflake Data Cloud."
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
+    "quote": "The Snowflake-managed MCP server lets AI agents securely retrieve data from Snowflake accounts without needing to deploy separate infrastructure."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Snowflake API authentication developer documentation docs.snowflake.com",
+  "Snowflake API access pricing plan requirements",
+  "Snowflake MCP server official"
+ ],
+ "picked": [
+  "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api",
+  "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+  "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+  "https://www.snowflake.com/en/pricing-options/",
+  "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
+  "https://github.com/Snowflake-Labs/mcp",
+  "https://www.snowflake.com/en/developers/guides/getting-started-with-snowflake-mcp-server/"
+ ],
+ "read": [
+  "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api",
+  "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+  "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+  "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
+  "https://github.com/Snowflake-Labs/mcp",
+  "https://docs.snowflake.com/en/"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "app": {
+  "id": 98,
+  "name": "Mermaid CLI",
+  "category": "AI, Research and Media-native",
+  "hint": "github.com/mermaid-js/mermaid-cli"
+ },
+ "finding": {
+  "one_liner": "Mermaid CLI is a command line tool for the Mermaid library that takes a mermaid definition file as input and generates an SVG/PNG/PDF file as output, and Mermaid provides an official MCP server for AI integrations.",
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "Authenticate automatically via OAuth 2.1 with Dynamic Client Registration or manually by pasting a Mermaid token into your client configuration.",
+  "access": "self_serve_free",
+  "access_note": "Authentication is free — you can sign up for a free Mermaid account (the Basic tier) to get started.",
+  "api_types": [
+   "rest",
+   "sdk_only"
+  ],
+  "api_breadth": "moderate",
+  "api_note": "Mermaid provides a Node.JS API and MCP server capabilities alongside cloud services.",
+  "mcp": "official",
+  "mcp_note": "The Mermaid MCP Server enables AI assistants to create, validate, and render Mermaid diagrams seamlessly.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit or MCP integration can be built today using self-serve free accounts.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://mermaid.ai/docs/ai/mcp-server",
+    "quote": "Authenticate automatically via OAuth 2.1 with Dynamic Client Registration (for clients that support OAuth discovery, such as VS Code, Cursor, and Antigravity via mcp-remote), or manually by pasting a Mermaid token into your client configuration."
+   },
+   {
+    "field": "access",
+    "url": "https://mermaid.ai/docs/ai/mcp-server",
+    "quote": "Authentication is free — you can sign up for a free Mermaid account (the Basic tier) to get started."
+   },
+   {
+    "field": "api",
+    "url": "https://github.com/mermaid-js/mermaid-cli",
+    "quote": "It's possible to call mermaid-cli via a Node.JS API."
+   },
+   {
+    "field": "mcp",
+    "url": "https://mermaid.ai/docs/ai/mcp-server",
+    "quote": "The Mermaid MCP Server enables AI assistants to create, validate, and render Mermaid diagrams seamlessly, plus full integration with your Mermaid account for advanced diagram management."
+   },
+   {
+    "field": "verdict",
+    "url": "https://mermaid.ai/docs/ai/mcp-server",
+    "quote": "Authentication is free: a Basic Mermaid account works, no paid plan required."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Mermaid CLI API authentication developer documentation github.com/mermaid-js/mermaid-cli",
+  "Mermaid CLI API access pricing plan requirements",
+  "Mermaid CLI MCP server official"
+ ],
+ "picked": [
+  "https://github.com/mermaid-js/mermaid-cli",
+  "https://mermaid.ai/pricing/",
+  "https://mermaid.js.org/config/mermaidCLI.html",
+  "https://mermaid.ai/docs/ai/mcp-server"
+ ],
+ "read": [
+  "https://github.com/mermaid-js/mermaid-cli",
+  "https://mermaid.ai/pricing/",
+  "https://mermaid.js.org/config/mermaidCLI.html",
+  "https://mermaid.ai/docs/ai/mcp-server"
+ ]
+}

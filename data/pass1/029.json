@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 29,
+  "name": "Aircall",
+  "category": "Communications and Messaging",
+  "hint": "aircall.io"
+ },
+ "finding": {
+  "one_liner": "Aircall is a communication and intelligence platform offering APIs, webhooks, and an MCP server for voice, call data, and conversation AI.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Aircall supports OAuth for public partner apps and HTTP Basic Authentication (using an API ID and token) for private customer apps.",
+  "access": "self_serve_free",
+  "access_note": "Aircall customers can generate API keys directly in their dashboard for free, while technology partners can sign up for developer access to obtain OAuth credentials.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The public API is a classic REST API covering calls, users, teams, contacts, webhooks, and conversation intelligence.",
+  "mcp": "official",
+  "mcp_note": "Aircall provides an official MCP server giving AI assistants like Claude and ChatGPT read-only access to calls and conversation intelligence data.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can immediately get API credentials or use the official MCP server to build toolkits and integrations.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.aircall.io/api-references",
+    "quote": "With Aircall Public API, Authentication can be done through OAuth or Basic Auth."
+   },
+   {
+    "field": "access",
+    "url": "https://developer.aircall.io/docs/basic-authentication",
+    "quote": "Open your Aircall Dashboard > Integrations > API keys. In the top right corner, click Generate API key."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.aircall.io/api-references",
+    "quote": "Aircall Public API is a classic REST API. It can be used with any programming languages and offers a fast, reliable and secure access to an Aircall account information."
+   },
+   {
+    "field": "mcp",
+    "url": "https://support.aircall.io/en-gb/articles/39677926959517",
+    "quote": "The Aircall MCP server gives AI assistants like Claude and ChatGPT read-only access to your company's calls and conversation intelligence data."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developer.aircall.io/",
+    "quote": "Connect your own agents and AI clients to Aircall call data through our MCP server."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Aircall API authentication developer documentation aircall.io",
+  "Aircall API access pricing plan requirements",
+  "Aircall MCP server official"
+ ],
+ "picked": [
+  "https://developer.aircall.io/",
+  "https://developers.aircall.io/api-references",
+  "https://developer.aircall.io/docs/basic-authentication",
+  "https://developer.aircall.io/docs/oauth",
+  "https://developer.aircall.io/docs/plan-your-integration",
+  "https://support.aircall.io/en-gb/articles/39677926959517",
+  "https://developer.aircall.io/docs/mcp-faqs"
+ ],
+ "read": [
+  "https://developer.aircall.io/",
+  "https://developers.aircall.io/api-references",
+  "https://developer.aircall.io/docs/basic-authentication",
+  "https://developer.aircall.io/docs/oauth",
+  "https://developer.aircall.io/docs/plan-your-integration",
+  "https://support.aircall.io/en-gb/articles/39677926959517",
+  "https://developer.aircall.io/docs/mcp-faqs"
+ ]
+}

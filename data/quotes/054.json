@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.mrscraper.com/docs/api/authentication",
+   "quote": "The MrScraper API uses API token authentication to secure all endpoints. Every request must include a valid API token in the HTTP request headers.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.mrscraper.com/docs/api/authentication",
+   "quote": "API tokens are managed directly from your MrScraper dashboard. Sign in to your MrScraper Dashboard. Click your profile icon in the top-right corner and select API Tokens",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.mrscraper.com/docs/api/overview",
+   "quote": "The MrScraper API provides a powerful and flexible way to programmatically scrape web pages and retrieve structured data. Built on REST principles",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.mrscraper.com/docs/getting-started/mcp-server",
+   "quote": "MrScraper MCP is the official Model Context Protocol server for MrScraper. It connects AI clients to web page retrieval, web search, and your account usage.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://mrscraper.com/pricing",
+   "quote": "New accounts start with a 7-day free trial and 1,000 tokens. A card is required to start. Your plan is charged when the 1,000 trial tokens run out or on day 7, whichever comes first",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

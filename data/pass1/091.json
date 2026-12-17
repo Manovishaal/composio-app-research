@@ -1,0 +1,76 @@
+{
+ "app": {
+  "id": 91,
+  "name": "NotebookLM",
+  "category": "AI, Research and Media-native",
+  "hint": "cloud.google.com/gemini (Enterprise API)"
+ },
+ "finding": {
+  "one_liner": "An AI-powered research and notebook management API for creating notebooks and ingesting sources.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "Requests require an OAuth 2.0 Bearer access token with the notebook scope, passed via the Authorization header.",
+  "access": "self_serve_free",
+  "access_note": "Available for personal Google Accounts during Public Preview, with API usage enabled in Google Cloud.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Covers notebook creation, retrieval, listing, deletion, sharing, and source management.",
+  "mcp": "official",
+  "mcp_note": "An official remote Model Context Protocol (MCP) server is available over Streamable HTTP at https://notebook.googleapis.com/mcp.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "The API and official MCP server are accessible during Public Preview via self-serve Google Cloud setup.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.google.com/notebook/docs",
+    "quote": "\"Authorization\" : f \"Bearer {ACCESS_TOKEN}\""
+   },
+   {
+    "field": "access",
+    "url": "https://developers.google.com/notebook/docs",
+    "quote": "During the preview, the API is available for personal Google Accounts. Google Workspace accounts are not yet supported."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.google.com/notebook/docs",
+    "quote": "The Gemini Notebook API is a REST interface for programmatically creating and managing notebooks and sources in Gemini Notebook."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.google.com/notebook/docs/mcp",
+    "quote": "The Gemini Notebook API provides a remote Model Context Protocol (MCP) server at https://notebook.googleapis.com/mcp."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.google.com/notebook/docs/mcp",
+    "quote": "Connecting an MCP-compatible agent or IDE to this endpoint exposes tools for creating notebooks and ingesting sources over Streamable HTTP (JSON-RPC 2.0)."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "NotebookLM API authentication developer documentation cloud.google.com/gemini (Enterprise API)",
+  "NotebookLM API access pricing plan requirements",
+  "NotebookLM MCP server official"
+ ],
+ "picked": [
+  "https://developers.google.com/notebook/docs",
+  "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+  "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+  "https://cloud.google.com/gemini-enterprise/gemini-notebook",
+  "https://developers.google.com/notebook/docs/mcp"
+ ],
+ "read": [
+  "https://developers.google.com/notebook/docs",
+  "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+  "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+  "https://cloud.google.com/gemini-enterprise/gemini-notebook",
+  "https://developers.google.com/notebook/docs/mcp",
+  "https://cloud.google.com/gemini"
+ ]
+}

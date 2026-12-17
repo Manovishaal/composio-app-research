@@ -1,0 +1,77 @@
+{
+ "app": {
+  "id": 74,
+  "name": "Jira",
+  "category": "Productivity and Project Management",
+  "hint": "developer.atlassian.com"
+ },
+ "finding": {
+  "one_liner": "Jira is a project and issue tracking platform offering robust REST APIs and an official MCP server for AI agent integrations.",
+  "auth_methods": [
+   "oauth2",
+   "api_key",
+   "token"
+  ],
+  "auth_note": "Jira supports OAuth 2.0 (3LO) and OAuth 2.1, along with basic authentication using an Atlassian account email address and API token.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free Atlassian account and a Free tier to obtain API credentials and test the platform at no cost.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Jira REST and GraphQL APIs cover the vast majority of core objects including issues, projects, workflows, users, and agile boards.",
+  "mcp": "official",
+  "mcp_note": "Atlassian provides an official remote MCP server at mcp.atlassian.com for connecting Jira and other Atlassian products to AI tools.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Jira is fully ready for building toolkits today using self-serve free accounts, public REST/GraphQL APIs, and an official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+    "quote": "This page shows you how REST clients can authenticate themselves using basic authentication with an Atlassian account email address and API token."
+   },
+   {
+    "field": "access",
+    "url": "https://www.atlassian.com/software/jira/pricing",
+    "quote": "Free forever for 10 users $0 Get it now"
+   },
+   {
+    "field": "api",
+    "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+    "quote": "The Jira REST API enables you to interact with Jira programmatically. Use this API to build apps, script interactions with Jira, or develop any other type of integration."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/atlassian/atlassian-mcp-server",
+    "quote": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Jira API authentication developer documentation developer.atlassian.com",
+  "Jira API access pricing plan requirements",
+  "Jira MCP server official"
+ ],
+ "picked": [
+  "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+  "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+  "https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/",
+  "https://www.atlassian.com/software/jira/pricing",
+  "https://developer.atlassian.com/cloud/jira/platform/rate-limiting/",
+  "https://github.com/atlassian/atlassian-mcp-server",
+  "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/"
+ ],
+ "read": [
+  "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+  "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+  "https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/",
+  "https://www.atlassian.com/software/jira/pricing",
+  "https://developer.atlassian.com/cloud/jira/platform/rate-limiting/",
+  "https://github.com/atlassian/atlassian-mcp-server",
+  "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/"
+ ]
+}

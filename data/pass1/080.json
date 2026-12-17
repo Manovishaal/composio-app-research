@@ -1,0 +1,75 @@
+{
+ "app": {
+  "id": 80,
+  "name": "Harvest",
+  "category": "Productivity and Project Management",
+  "hint": "harvestapp.com (help.getharvest.com/api-v2)"
+ },
+ "finding": {
+  "one_liner": "Harvest is a time tracking and project management software providing APIs for managing time entries, projects, clients, and invoices.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "The API requires an access token, which can be a Personal Access Token or obtained via a full OAuth2 Authentication flow.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free trial or account and generate Personal Access Tokens or create OAuth2 applications directly from the Harvest ID developers section.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The API covers virtually all core objects including clients, projects, tasks, time entries, invoices, estimates, expenses, and user management.",
+  "mcp": "community",
+  "mcp_note": "A community MCP server exists (taiste/harvest-mcp-server) which integrates the Harvest API with AI assistants.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using self-serve credentials and existing community MCP servers or REST APIs.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+    "quote": "The V2 API requires an access token to authenticate requests. There are two options available to you: A Personal Access Token which is tied directly to you and is the quickest way to start playing around with the API. Implementing a full OAuth2 Authentication flow which allows other people to use your Harvest integrations."
+   },
+   {
+    "field": "access",
+    "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+    "quote": "Personal access tokens\nThe API can be accessed by creating a Personal Access Token from the Developers section of Harvest ID."
+   },
+   {
+    "field": "api",
+    "url": "https://help.getharvest.com/api-v2/",
+    "quote": "Clients API\nCompany Settings\nInvoices API\nEstimates API\nExpenses API\nTasks API\nTimesheets API\nProjects API\nRoles API\nUsers API\nReports API"
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/taiste/harvest-mcp-server",
+    "quote": "This MCP (Model Context Protocol) server provides integration with the Harvest time tracking and project management API."
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.getharvest.com",
+    "quote": "Free 30-day trial\nNo credit card\nCancel anytime"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Harvest API authentication developer documentation harvestapp.com (help.getharvest.com/api-v2)",
+  "Harvest API access pricing plan requirements",
+  "Harvest MCP server official"
+ ],
+ "picked": [
+  "https://help.getharvest.com/api-v2/",
+  "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+  "https://support.getharvest.com/hc/en-us/articles/360048180732-The-Harvest-API",
+  "https://support.getharvest.com/hc/en-us/articles/46293697226381-Harvest-MCP",
+  "https://github.com/taiste/harvest-mcp-server"
+ ],
+ "read": [
+  "https://help.getharvest.com/api-v2/",
+  "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+  "https://github.com/taiste/harvest-mcp-server",
+  "https://www.getharvest.com"
+ ]
+}

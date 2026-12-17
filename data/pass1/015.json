@@ -1,0 +1,91 @@
+{
+ "app": {
+  "id": 15,
+  "name": "Pylon",
+  "category": "Support and Helpdesk",
+  "hint": "usepylon.com"
+ },
+ "finding": {
+  "one_liner": "An agentic B2B support and helpdesk platform that unifies omnichannel customer requests and AI tooling.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "The Pylon API uses Bearer authentication with API tokens generated in the dashboard, and the Pylon MCP server supports OAuth 2.0 or an API token.",
+  "access": "paid_plan",
+  "access_note": "Pylon offers free trials for prospects upon request, but production API and MCP access require a paid plan such as Professional or Advanced.",
+  "api_types": [
+   "rest",
+   "sdk_only",
+   "cli_only"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API is comprehensive, covering accounts, issues, contacts, custom fields, audit logs, and more, with dedicated SDKs and an experimental CLI.",
+  "mcp": "official",
+  "mcp_note": "Pylon publishes an official remote Model Context Protocol (MCP) server supporting OAuth 2.0 or API tokens.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A toolkit can be built today using API tokens or OAuth, though a paid plan is required.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+    "quote": "The Pylon API uses Bearer authentication. This means you’ll need to pass your API token in the header of your request: Authorization: Bearer <token>"
+   },
+   {
+    "field": "auth",
+    "url": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+    "quote": "AI tools authenticate with OAuth or an API token and can read and update issues, accounts, contacts, knowledge base articles, tasks and projects, triggers, and more"
+   },
+   {
+    "field": "access",
+    "url": "https://www.usepylon.com/pricing",
+    "quote": "Professional $89/seat per month on an annual contract... MCP, API, Integrations"
+   },
+   {
+    "field": "access",
+    "url": "https://www.usepylon.com/pricing",
+    "quote": "Pylon offers free trials for prospects. Your sales representative will work with you on setting up the demo organization."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.usepylon.com/pylon-docs/developer/api",
+    "quote": "Pylon’s API can be used to programmatically access and take action on data within Pylon. Only Admin users can create API tokens."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+    "quote": "Accounts, Attachments, Audit Logs, Broadcasts, Call Recordings, Contacts, Custom Fields, Custom Objects, Email, Issues, Feature Requests, Knowledge Base, Macros, Me, Messages, SLAs, Surveys, Tags, Tasks & Projects, Teams, Ticket Forms, Training Data, User roles, Users"
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+    "quote": "The Pylon MCP Server exposes Pylon data to AI tools that support the Model Context Protocol (e.g. Claude, ChatGPT, Cursor)."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Pylon API authentication developer documentation usepylon.com",
+  "Pylon API access pricing plan requirements",
+  "Pylon MCP server official"
+ ],
+ "picked": [
+  "https://docs.usepylon.com/pylon-docs/developer/api",
+  "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+  "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+  "https://www.usepylon.com/pricing",
+  "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+  "https://www.usepylon.com/integrations/mcp"
+ ],
+ "read": [
+  "https://docs.usepylon.com/pylon-docs/developer/api",
+  "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+  "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+  "https://www.usepylon.com/pricing",
+  "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+  "https://www.usepylon.com/integrations/mcp",
+  "https://www.usepylon.com/"
+ ]
+}

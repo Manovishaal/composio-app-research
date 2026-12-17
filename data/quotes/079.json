@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.smartsheet.com/api/smartsheet/openapi",
+   "quote": "The Smartsheet API utilizes OAuth 2.0 for authentication and authorization. An Authorization HTTP header containing an access token is required to authenticate all API requests",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+   "quote": "Required plan:\n Business, Enterprise, or Advanced Work Management",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+   "quote": "The Smartsheet API enables you to programmatically access and manage your organization's Smartsheet resources. The \nAPI Reference\n includes object schemas, operation specifications, and code snippets for \nSheets\n, \nFolders\n, \nUsers\n, and more.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+   "quote": "Interact with your project data in Smartsheet using the Smartsheet MCP server connected to Claude, ChatGPT, and other AI clients.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+   "quote": "Required plan:\n Business, Enterprise, or Advanced Work Management",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

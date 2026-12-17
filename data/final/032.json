@@ -1,0 +1,145 @@
+{
+ "app": {
+  "id": 32,
+  "name": "Meta Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "developers.facebook.com/docs/marketing-apis"
+ },
+ "finding": {
+  "one_liner": "Meta Ads Marketing API and official MCP server for managing ad campaigns, sets, creatives, and performance analytics.",
+  "auth_methods": [
+   "token",
+   "oauth2"
+  ],
+  "auth_note": "The Marketing API uses access tokens and OAuth for programmatic calls, while the MCP server allows authentication via signing in with Facebook.",
+  "access": "self_serve_free",
+  "access_note": "A Meta Developer account and active ad account are required to set up an app and access the Marketing API or MCP server.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Marketing API covers comprehensive ad creation, management, audiences, and insights.",
+  "mcp": "official",
+  "mcp_note": "Meta provides an official remote-hosted ads MCP server at https://mcp.facebook.com/ads.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "An official MCP server and broad public REST APIs are available today with self-serve developer and ad accounts.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started",
+    "quote": "See Authentication for more information on getting, extending, and renewing access tokens with the Marketing API."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started",
+    "quote": "To use the Marketing API, you must follow some key steps to set up your environment and gain access to the API's features."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview",
+    "quote": "Use the Marketing API to automate advertising across Meta technologies. The API provides functions for ad creation, management, and performance analysis."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview",
+    "quote": "The ads MCP server is a Meta-hosted Model Context Protocol server that lets you manage Meta ads directly from an AI agent."
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.facebook.com/business/tools/ads-mcp-server",
+    "quote": "The ads MCP server lets you manage your Meta ads from the AI tools you already use. It is a secure, official connection between your Meta ad account and supported AI tools."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started",
+   "quote": "See Authentication for more information on getting, extending, and renewing access tokens with the Marketing API.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started",
+   "quote": "To use the Marketing API, you must follow some key steps to set up your environment and gain access to the API's features.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview",
+   "quote": "Use the Marketing API to automate advertising across Meta technologies. The API provides functions for ad creation, management, and performance analysis.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview",
+   "quote": "The ads MCP server is a Meta-hosted Model Context Protocol server that lets you manage Meta ads directly from an AI agent.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "verdict",
+   "url": "https://www.facebook.com/business/tools/ads-mcp-server",
+   "quote": "The ads MCP server lets you manage your Meta ads from the AI tools you already use. It is a secure, official connection between your Meta ad account and supported AI tools.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started : Authentication See Authentication for more information on getting, extending, and renewing access tokens with the Marketing API."
+    },
+    {
+     "field": "api",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview : Use the Marketing API to automate advertising technologies. The API provides functions for ad creation, management, and performance analysis."
+    },
+    {
+     "field": "auth",
+     "by": "composio catalog",
+     "problem": "Composio's toolkit 'metaads' also lists ['api_key']. Confirm in the vendor docs."
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started : Authentication See Authentication for more information on getting, extending, and renewing access tokens with the Marketing API."
+    },
+    {
+     "field": "auth",
+     "by": "composio catalog",
+     "problem": "Composio's toolkit 'metaads' also lists ['api_key']. Confirm in the vendor docs."
+    }
+   ]
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "by": "composio catalog",
+   "problem": "Composio's toolkit 'metaads' also lists ['api_key']. Confirm in the vendor docs."
+  }
+ ],
+ "changed": [],
+ "critic_read": [
+  "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authorization",
+  "https://developers.meta.com/blog/updates-to-ads-management-standard-access-feature/",
+  "https://www.reddit.com/r/DigitalMarketing/comments/1luwubz/meta_ads_data_via_api/?solution=cf3db3f298fa32e7cf3db3f298fa32e7&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331923aa88f259e39de75deacdaecd68342&jsc_orig_r=",
+  "https://www.reddit.com/r/DigitalMarketing/comments/1luwubz/meta_ads_data_via_api/n2hss08/?solution=5844cc52566a14445844cc52566a1444&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331779110dd3fec9fd5d3a8b0c000f07ac8&jsc_orig_r="
+ ]
+}

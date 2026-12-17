@@ -1,0 +1,114 @@
+{
+ "8": {
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "access": "self_serve_trial",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready_with_friction",
+  "main_blocker": "Developers can create API keys during a free trial. Continued access requires a subscription or a free development organization requested from Close support. Public OAuth applications require vendor approval.",
+  "sources": [
+   "https://developer.close.com/api/overview/",
+   "https://developer.close.com/integrations",
+   "https://developer.close.com/mcp",
+   "https://close.com/pricing"
+  ],
+  "unsure": []
+ },
+ "13": {
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "access": "self_serve_trial",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready_with_friction",
+  "main_blocker": "API access is available during the free trial with a limit of 50 requests per minute. The Free plan has zero API allowance. Continued API access requires a paid plan or an approved sponsored developer subscription. OAuth support is documented for Freshworks platform applications.",
+  "sources": [
+   "https://developers.freshdesk.com/api/",
+   "https://developers.freshworks.com/docs/app-sdk/v3.0/support_ticket/oauth-implementation-in-apps/",
+   "https://www.freshworks.com/freshdesk/pricing/free/",
+   "https://partnersupport.freshworks.com/support/solutions/articles/225439-what-are-the-rate-limits-for-the-api-calls-to-freshdesk-",
+   "https://crmsupport.freshworks.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk"
+  ],
+  "unsure": []
+ },
+ "29": {
+  "auth_methods": [
+   "basic",
+   "oauth2"
+  ],
+  "access": "self_serve_trial",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready_with_friction",
+  "main_blocker": "Private integrations authenticate using a dashboard-generated API ID and secret token pair. Aircall offers time-limited trial access, but continued access requires a subscription or developer account arrangement. Public OAuth integrations require review. API credential availability during the standard customer trial was not conclusively verified.",
+  "sources": [
+   "https://developer.aircall.io/docs/authentication",
+   "https://developers.aircall.io/",
+   "https://developer.aircall.io/docs/connect-to-aircall-mcp-server"
+  ],
+  "unsure": [
+   "access"
+  ]
+ },
+ "31": {
+  "auth_methods": [
+   "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "sources": [
+   "https://developers.google.com/google-ads/api/docs/api-policy/developer-token",
+   "https://developers.google.com/google-ads/api/docs/oauth/cloud-project",
+   "https://developers.google.com/google-ads/api/docs/best-practices/test-accounts",
+   "https://developers.google.com/google-ads/api/rest/try-it",
+   "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+  ],
+  "unsure": []
+ },
+ "42": {
+  "auth_methods": [
+   "api_key",
+   "basic",
+   "other",
+   "none"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "sources": [
+   "https://developer.woocommerce.com/docs/apis/rest-api/authentication",
+   "https://developer.woocommerce.com/docs/apis/",
+   "https://developer.woocommerce.com/docs/apis/store-api/",
+   "https://developer.woocommerce.com/docs/features/mcp/",
+   "https://woocommerce.com/pricing/"
+  ],
+  "unsure": []
+ }
+}

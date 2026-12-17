@@ -1,0 +1,132 @@
+{
+ "app": {
+  "id": 13,
+  "name": "Freshdesk",
+  "category": "Support and Helpdesk",
+  "hint": "freshdesk.com"
+ },
+ "finding": {
+  "one_liner": "Freshdesk is a customer support helpdesk software providing ticketing, shared inbox, and multichannel support capabilities with extensive REST APIs and an official MCP server.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Authentication can be performed using an API key (passed via Basic auth as username with 'X' as password) or via OAuth 2.0 scopes. MCP integration authenticates via an API key.",
+  "access": "paid_plan",
+  "access_note": "API access requires a paid plan as the free tier rate limit is set to 0 calls per minute, and users must subscribe to a paid tier for API availability.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Freshdesk provides a comprehensive REST API covering tickets, contacts, agents, discussions, ticket fields, and more.",
+  "mcp": "official",
+  "mcp_note": "Freshworks provides an official Model Context Protocol (MCP) server that exposes capabilities such as creating and managing tickets.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A developer can build a toolkit, but API usage requires a paid plan due to the zero-call limit on free tiers.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://support.freshdesk.com/support/solutions/articles/215517-how-to-find-your-api-key",
+    "quote": "Log in to your account. Click on your profile picture on the top right and select Profile Settings. On the right pane, click on the View API key option and complete the captcha verification. Copy-paste this as required to authenticate third-party solutions."
+   },
+   {
+    "field": "access",
+    "url": "https://support.freshdesk.com/support/solutions/articles/225439-what-are-the-rate-limits-for-the-api-calls-to-freshdesk-",
+    "quote": "Call limits per minute Plan Calls per minute Maximum limit per endpoint Free 0 0"
+   },
+   {
+    "field": "api",
+    "url": "https://developers.freshdesk.com/api/",
+    "quote": "Freshdesk Api Reference Introduction Overview What are APIs What's New Rate Limit The number of API calls per hour Policies Changelog Getting Started Authentication How does it work? Who can access my helpdesk?"
+   },
+   {
+    "field": "mcp",
+    "url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+    "quote": "The Freshworks Model Context Protocol (MCP) server enables AI tools like Cursor and Claude to securely connect and interact with Freshdesk."
+   },
+   {
+    "field": "verdict",
+    "url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+    "quote": "Starting September 10, 2026, the Freshworks MCP integration is generally available. The rate limits and action allowances for each plan are outlined below."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://support.freshdesk.com/support/solutions/articles/215517-how-to-find-your-api-key",
+   "quote": "Log in to your account. Click on your profile picture on the top right and select Profile Settings. On the right pane, click on the View API key option and complete the captcha verification. Copy-paste this as required to authenticate third-party solutions.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://support.freshdesk.com/support/solutions/articles/225439-what-are-the-rate-limits-for-the-api-calls-to-freshdesk-",
+   "quote": "Call limits per minute Plan Calls per minute Maximum limit per endpoint Free 0 0",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.freshdesk.com/api/",
+   "quote": "Freshdesk Api Reference Introduction Overview What are APIs What's New Rate Limit The number of API calls per hour Policies Changelog Getting Started Authentication How does it work? Who can access my helpdesk?",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+   "quote": "The Freshworks Model Context Protocol (MCP) server enables AI tools like Cursor and Claude to securely connect and interact with Freshdesk.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+   "quote": "Starting September 10, 2026, the Freshworks MCP integration is generally available. The rate limits and action allowances for each plan are outlined below.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "access",
+     "by": "trial check",
+     "problem": "access is 'self_serve_free' but the notes or quotes mention a trial. Keep it only if a page shows a free plan, developer account or sandbox that includes API access after the trial ends. Otherwise it is 'self_serve_trial'."
+    },
+    {
+     "field": "access",
+     "problem": "The access level is listed as 'self_serve_free', but the rate limit documentation (`What are the rate limits for the API calls to Freshdesk?`) explicitly shows that the Free plan has 0 API calls per minute ('Free | 0 | 0'), and community sources confirm that the API is only available from paid plans onwards. Therefore, a purely free account does not include API access, making 'paid_plan' the correct access level.",
+     "by": "critic"
+    },
+    {
+     "field": "verdict",
+     "problem": "The verdict is listed as 'ready', but since the free tier has 0 API calls and API access requires a paid plan, a developer cannot build and run a toolkit entirely for free without hitting plan walls. It should be 'ready_with_friction' due to the paid plan requirement.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [
+  "access",
+  "verdict",
+  "main_blocker"
+ ],
+ "critic_read": [
+  "https://community.freshworks.com/api-webhooks-11406/freshdesk-api-for-free-users-available-35254",
+  "https://community.freshworks.com/api-webhooks-11406/freshdesk-api-for-free-users-available-35254?postid=88309#post88309",
+  "https://community.freshworks.com/api-webhooks-11406/freshdesk-api-for-free-users-available-35254?postid=87962#post87962",
+  "https://support.freshdesk.com/support/solutions/articles/50000010099-explore-freshdesk-free-program-freshdesk-only-"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 37,
+  "name": "systeme.io",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "systeme.io (funnel builder)"
+ },
+ "finding": {
+  "one_liner": "Systeme.io provides a platform for sales funnels, email marketing, courses, and digital products with a public API and an official MCP server.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "API keys are unique identifiers that authenticate requests to our public API.",
+  "access": "self_serve_free",
+  "access_note": "You can sign up for a free account and generate public API keys or MCP keys directly from your dashboard settings.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The public API covers contacts, newsletters, campaigns, funnels, price plans, courses, communities, automation rules, subscriptions, webhooks, and products.",
+  "mcp": "official",
+  "mcp_note": "Systeme.io provides an official native MCP server allowing AI assistants like ChatGPT and Claude to connect securely.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can create a free account, generate keys, and build a toolkit using the public API and official MCP server today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io",
+    "quote": "API keys are unique identifiers that authenticate requests to our public API. They enable you to programmatically access and manage various resources on our platform."
+   },
+   {
+    "field": "access",
+    "url": "https://systeme.io/",
+    "quote": "Start for free now\nEn\n\n  Your platform for \nsales funnels\nemail marketing\nonline courses\nselling online\nblogging"
+   },
+   {
+    "field": "api",
+    "url": "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io",
+    "quote": "Our API exposes a carefully selected set of features, enabling developers to interact with our platform transparently and efficiently."
+   },
+   {
+    "field": "mcp",
+    "url": "https://help.systeme.io/article/9489-how-to-use-systeme-ios-mcp",
+    "quote": "The new MCP server feature gives users, partners, and developers a powerful new way to interact with systeme.io using AI tools."
+   },
+   {
+    "field": "verdict",
+    "url": "https://help.systeme.io/article/9489-how-to-use-systeme-ios-mcp",
+    "quote": "How to use the systeme.io MCP server (Model Context Protocol)"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "systeme.io API authentication developer documentation systeme.io (funnel builder)",
+  "systeme.io API access pricing plan requirements",
+  "systeme.io MCP server official"
+ ],
+ "picked": [
+  "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io",
+  "https://systeme.io/",
+  "https://help.systeme.io/article/9489-how-to-use-systeme-ios-mcp",
+  "https://help.systeme.io/category/11216-model-context-protocol-mcp",
+  "https://help.systeme.io/article/11425-how-to-manage-your-digital-products-with-the-systeme-io-mcp-server",
+  "https://help.systeme.io/article/11331-how-to-manage-your-contacts-with-the-systeme-io-mcp-server",
+  "https://help.systeme.io/article/11229-how-to-connect-your-systemeio-account-with-chatgpt-using-mcp-keys"
+ ],
+ "read": [
+  "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io",
+  "https://systeme.io/",
+  "https://help.systeme.io/article/9489-how-to-use-systeme-ios-mcp",
+  "https://help.systeme.io/category/11216-model-context-protocol-mcp",
+  "https://help.systeme.io/article/11425-how-to-manage-your-digital-products-with-the-systeme-io-mcp-server",
+  "https://help.systeme.io/article/11331-how-to-manage-your-contacts-with-the-systeme-io-mcp-server",
+  "https://help.systeme.io/article/11229-how-to-connect-your-systemeio-account-with-chatgpt-using-mcp-keys"
+ ]
+}

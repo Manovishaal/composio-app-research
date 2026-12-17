@@ -1,0 +1,74 @@
+{
+ "app": {
+  "id": 40,
+  "name": "SendGrid",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "sendgrid.com"
+ },
+ "finding": {
+  "one_liner": "SendGrid is an email delivery and marketing platform that provides transactional email sending, contact management, and statistics via the v3 REST API.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "SendGrid supports API keys delivered via Bearer token or Basic authentication with 'apikey' as the username.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free trial account at no cost to obtain an API key.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The v3 API covers mail sending, contacts, templates, single sends, stats, and account settings.",
+  "mcp": "community",
+  "mcp_note": "A community MCP server exists for interacting with the SendGrid v3 API.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "An API key can be generated instantly via a self-serve free trial account to build integrations today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+    "quote": "Twilio SendGrid supports API keys delivered via Bearer token or Basic authentication, depending on the Twilio SendGrid functionality you are using."
+   },
+   {
+    "field": "access",
+    "url": "https://www.twilio.com/en-us/products/email-api/pricing",
+    "quote": "Sign up for a free trial—no credit card required."
+   },
+   {
+    "field": "api",
+    "url": "https://www.twilio.com/docs/sendgrid/api-reference",
+    "quote": "The SendGrid v3 Web API provides a REST interface to send email at scale and ensure your application can handle high volumes."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/Garoth/sendgrid-mcp",
+    "quote": "A Model Context Protocol (MCP) server that provides access to SendGrid's Marketing API for email marketing and contact management."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "SendGrid API authentication developer documentation sendgrid.com",
+  "SendGrid API access pricing plan requirements",
+  "SendGrid MCP server official"
+ ],
+ "picked": [
+  "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+  "https://www.twilio.com/docs/sendgrid/api-reference",
+  "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys",
+  "https://www.twilio.com/en-us/products/email-api/pricing",
+  "https://support.sendgrid.com/hc/en-us/articles/360041831393-How-to-Upgrade-or-Change-your-SendGrid-Pricing-Plan",
+  "https://www.twilio.com/en-us/blog/developers/community/build-a-sendgrid-mcp-server-for-ai-email-workflows",
+  "https://github.com/Garoth/sendgrid-mcp"
+ ],
+ "read": [
+  "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+  "https://www.twilio.com/docs/sendgrid/api-reference",
+  "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys",
+  "https://www.twilio.com/en-us/products/email-api/pricing",
+  "https://support.sendgrid.com/hc/en-us/articles/360041831393-How-to-Upgrade-or-Change-your-SendGrid-Pricing-Plan",
+  "https://www.twilio.com/en-us/blog/developers/community/build-a-sendgrid-mcp-server-for-ai-email-workflows",
+  "https://github.com/Garoth/sendgrid-mcp"
+ ]
+}

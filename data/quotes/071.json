@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.notion.com/reference/authentication",
+   "quote": "Requests use the HTTP Authorization header to both authenticate and authorize operations. The Notion API accepts bearer tokens in this header. Bearer tokens are provided when you create an internal connection, create a personal access token, or complete the OAuth flow for a public connection.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.com/pricing",
+   "quote": "Essentials for staying organized. Free $0 per seat / month For individuals to organize personal projects and life. Sign up",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.notion.com/guides/notion-api/quick-start",
+   "quote": "Make a POST request to the Create a page endpoint with markdown content. The API creates a private page in your workspace, using the # heading as the page title automatically.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+   "quote": "Notion MCP (https://mcp.notion.com/mcp) is our hosted, actively maintained server. It supports OAuth authorization and MCP tokens, and requires no infrastructure setup.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.notion.com/guides/notion-api/quick-start",
+   "quote": "Create a page in your Notion workspace with a personal access token and a single API request.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "access",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://www.com/pricing : Essentials for staying organized. Free $0 per seat / month For individuals to organize personal projects and life. Sign up"
+  }
+ ]
+}

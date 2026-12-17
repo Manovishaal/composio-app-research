@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 10,
+  "name": "DealCloud",
+  "category": "CRM and Sales",
+  "hint": "api.docs.dealcloud.com"
+ },
+ "finding": {
+  "one_liner": "DealCloud provides a CRM and sales API for managing structured data, schema, users, backups, and publications.",
+  "auth_methods": [
+   "api_key",
+   "token"
+  ],
+  "auth_note": "The API uses API keys and authorization tokens.",
+  "access": "paid_plan",
+  "access_note": "A DealCloud with Celeste license is required for certain advanced features like MCP, and API access requires specific user group permissions.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers core data, schema, user management, backups, publications, and relationship intelligence.",
+  "mcp": "official",
+  "mcp_note": "DealCloud provides an official MCP Server out-of-the-box.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "API access and features like the default MCP server require specific licenses and permissions, such as a DealCloud with Celeste license.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://api.docs.dealcloud.com/docs/apikeys",
+    "quote": "Once user permissions are set, click the User icon at the top-right of your DealCloud screen and select Profile. Scroll down to the API Key section and click Enable."
+   },
+   {
+    "field": "access",
+    "url": "https://api.docs.dealcloud.com/mcp/getting-started",
+    "quote": "DealCloud with Celeste license."
+   },
+   {
+    "field": "api",
+    "url": "https://api.docs.dealcloud.com/docs",
+    "quote": "Our APIs are organized into functional areas. Each area includes multiple endpoints designed to help you perform specific tasks related to that category. Authentication – Provides tokens for use with all other APIs. User Management – Endpoints for managing users. Schema – Endpoints to help you understand your site's structure. Data – Endpoints for manipulating site data. Backups – Endpoints for generating backup exports. Publications – Endpoints for working with real-time event APIs. Relationship Intelligence – Import data points for Relationship Intelligence."
+   },
+   {
+    "field": "mcp",
+    "url": "https://api.docs.dealcloud.com/mcp/getting-started",
+    "quote": "DealCloud provides a default MCP Server out-of-the-box without any configuration required."
+   },
+   {
+    "field": "verdict",
+    "url": "https://api.docs.dealcloud.com/mcp/getting-started",
+    "quote": "DealCloud with Celeste license."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "DealCloud API authentication developer documentation api.docs.dealcloud.com",
+  "DealCloud API access pricing plan requirements",
+  "DealCloud MCP server official"
+ ],
+ "picked": [
+  "https://api.docs.dealcloud.com/",
+  "https://api.docs.dealcloud.com/docs",
+  "https://api.docs.dealcloud.com/docs/apikeys",
+  "https://api.docs.dealcloud.com/docs/data",
+  "https://api.docs.dealcloud.com/guides/making_requests_on_behalf_of_users",
+  "https://api.docs.dealcloud.com/mcp",
+  "https://api.docs.dealcloud.com/mcp/getting-started"
+ ],
+ "read": [
+  "https://api.docs.dealcloud.com/",
+  "https://api.docs.dealcloud.com/docs",
+  "https://api.docs.dealcloud.com/docs/apikeys",
+  "https://api.docs.dealcloud.com/docs/data",
+  "https://api.docs.dealcloud.com/guides/making_requests_on_behalf_of_users",
+  "https://api.docs.dealcloud.com/mcp",
+  "https://api.docs.dealcloud.com/mcp/getting-started"
+ ]
+}

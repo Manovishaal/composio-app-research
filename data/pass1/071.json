@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 71,
+  "name": "Notion",
+  "category": "Productivity and Project Management",
+  "hint": "developers.notion.com"
+ },
+ "finding": {
+  "one_liner": "Notion API and MCP server for managing pages, databases, and workspace content programmatically.",
+  "auth_methods": [
+   "token",
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Notion uses bearer tokens in the Authorization header, which can be personal access tokens, internal connection tokens, or OAuth access tokens.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free Notion account and immediately generate personal access tokens or configure internal connections.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers pages, databases, comments, users, file uploads, search, and block content.",
+  "mcp": "official",
+  "mcp_note": "Notion publishes an official hosted Model Context Protocol server at https://mcp.notion.com/mcp.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "The API and official MCP server are freely accessible with self-serve credentials.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.notion.com/reference/authentication",
+    "quote": "Requests use the HTTP Authorization header to both authenticate and authorize operations. The Notion API accepts bearer tokens in this header. Bearer tokens are provided when you create an internal connection, create a personal access token, or complete the OAuth flow for a public connection."
+   },
+   {
+    "field": "access",
+    "url": "https://www.com/pricing",
+    "quote": "Essentials for staying organized. Free $0 per seat / month For individuals to organize personal projects and life. Sign up"
+   },
+   {
+    "field": "api",
+    "url": "https://developers.notion.com/guides/notion-api/quick-start",
+    "quote": "Make a POST request to the Create a page endpoint with markdown content. The API creates a private page in your workspace, using the # heading as the page title automatically."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+    "quote": "Notion MCP (https://mcp.notion.com/mcp) is our hosted, actively maintained server. It supports OAuth authorization and MCP tokens, and requires no infrastructure setup."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.notion.com/guides/notion-api/quick-start",
+    "quote": "Create a page in your Notion workspace with a personal access token and a single API request."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Notion API authentication developer documentation developers.notion.com",
+  "Notion API access pricing plan requirements",
+  "Notion MCP server official"
+ ],
+ "picked": [
+  "https://developers.notion.com/guides/notion-api/quick-start",
+  "https://developers.notion.com/guides/connections-and-tokens/overview",
+  "https://developers.notion.com/reference/authentication",
+  "https://developers.notion.com/reference/request-limits",
+  "https://developers.notion.com/guides/mcp/overview",
+  "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+  "https://www.notion.com/pricing"
+ ],
+ "read": [
+  "https://developers.notion.com/guides/notion-api/quick-start",
+  "https://developers.notion.com/guides/connections-and-tokens/overview",
+  "https://developers.notion.com/reference/authentication",
+  "https://developers.notion.com/reference/request-limits",
+  "https://developers.notion.com/guides/mcp/overview",
+  "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+  "https://www.notion.com/pricing"
+ ]
+}

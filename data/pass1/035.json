@@ -1,0 +1,75 @@
+{
+ "app": {
+  "id": 35,
+  "name": "Mailchimp",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "mailchimp.com/developer"
+ },
+ "finding": {
+  "one_liner": "Mailchimp provides marketing and transactional email APIs for campaigns, automations, and subscriber management.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Mailchimp supports both static API keys generated in account settings and OAuth 2.0 for user authentication.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account and generate API keys or set up OAuth applications without cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Marketing API generally follows REST conventions and uses OpenAPI specifications for endpoints.",
+  "mcp": "official",
+  "mcp_note": "Mailchimp publishes official Model Context Protocol (MCP) servers for documentation search and transactional messaging.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Toolkits can be built today using self-serve free developer access and official MCP support.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://mailchimp.com/developer/marketing/api-concepts/api-structure",
+    "quote": "Authentication API keys OAuth 2"
+   },
+   {
+    "field": "access",
+    "url": "https://mailchimp.com/help/about-api-keys/",
+    "quote": "Users with Manager permissions can generate their own API keys. Users with Admin permissions can also see the API keys other account users have generated."
+   },
+   {
+    "field": "api",
+    "url": "https://mailchimp.com/developer/marketing/api-concepts/api-structure",
+    "quote": "The Marketing API generally follows REST conventions, with some deviations. Resources are typically nouns like subscribers or campaigns."
+   },
+   {
+    "field": "mcp",
+    "url": "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp",
+    "quote": "Our MCP specifically allows you to interact with the Transactional Messaging API, give onboarding help regarding Transactional Messaging, and submit feedback."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": "none"
+ },
+ "searches": [
+  "Mailchimp API authentication developer documentation mailchimp.com/developer",
+  "Mailchimp API access pricing plan requirements",
+  "Mailchimp MCP server official"
+ ],
+ "picked": [
+  "https://mailchimp.com/developer",
+  "https://mailchimp.com/developer/marketing/api-concepts/api-structure",
+  "https://mailchimp.com/developer/marketing/build/start-developing/set-up-an-oauth-app",
+  "https://mailchimp.com/help/about-api-keys/",
+  "https://mailchimp.com/pricing/marketing/",
+  "https://mailchimp.com/developer/marketing/build/ai-tools/mcp-server",
+  "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp"
+ ],
+ "read": [
+  "https://mailchimp.com/developer",
+  "https://mailchimp.com/developer/marketing/api-concepts/api-structure",
+  "https://mailchimp.com/developer/marketing/build/start-developing/set-up-an-oauth-app",
+  "https://mailchimp.com/help/about-api-keys/",
+  "https://mailchimp.com/pricing/marketing/",
+  "https://mailchimp.com/developer/marketing/build/ai-tools/mcp-server",
+  "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp"
+ ]
+}

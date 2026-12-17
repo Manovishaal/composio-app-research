@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 79,
+  "name": "Smartsheet",
+  "category": "Productivity and Project Management",
+  "hint": "smartsheet.com/developers"
+ },
+ "finding": {
+  "one_liner": "Programmatically access and manage Smartsheet resources and project data through a comprehensive REST API and official MCP server.",
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "The Smartsheet API utilizes OAuth 2.0 and API access tokens generated in personal settings to authenticate requests via an Authorization header.",
+  "access": "paid_plan",
+  "access_note": "Access to the Smartsheet API and MCP server requires a Business, Enterprise, or Advanced Work Management plan.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers most core objects including sheets, rows, columns, reports, dashboards, folders, users, and webhooks.",
+  "mcp": "official",
+  "mcp_note": "Smartsheet provides an official MCP server with full support to manage projects and data using natural language.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A toolkit can be built today, but it requires a paid Smartsheet plan (Business, Enterprise, or Advanced Work Management) to obtain working credentials.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.smartsheet.com/api/smartsheet/openapi",
+    "quote": "The Smartsheet API utilizes OAuth 2.0 for authentication and authorization. An Authorization HTTP header containing an access token is required to authenticate all API requests"
+   },
+   {
+    "field": "access",
+    "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+    "quote": "Required plan:\n Business, Enterprise, or Advanced Work Management"
+   },
+   {
+    "field": "api",
+    "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+    "quote": "The Smartsheet API enables you to programmatically access and manage your organization's Smartsheet resources. The \nAPI Reference\n includes object schemas, operation specifications, and code snippets for \nSheets\n, \nFolders\n, \nUsers\n, and more."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+    "quote": "Interact with your project data in Smartsheet using the Smartsheet MCP server connected to Claude, ChatGPT, and other AI clients."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+    "quote": "Required plan:\n Business, Enterprise, or Advanced Work Management"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Smartsheet API authentication developer documentation smartsheet.com/developers",
+  "Smartsheet API access pricing plan requirements",
+  "Smartsheet MCP server official"
+ ],
+ "picked": [
+  "https://developers.smartsheet.com/",
+  "https://developers.smartsheet.com/api/smartsheet/introduction",
+  "https://developers.smartsheet.com/api/smartsheet/openapi",
+  "https://help.smartsheet.com/articles/2482389-generate-API-key",
+  "https://help.smartsheet.com/articles/2483670-smartsheet-mcp-server",
+  "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+  "https://github.com/smartsheet-platform/smar-mcp"
+ ],
+ "read": [
+  "https://developers.smartsheet.com/",
+  "https://developers.smartsheet.com/api/smartsheet/introduction",
+  "https://developers.smartsheet.com/api/smartsheet/openapi",
+  "https://help.smartsheet.com/articles/2482389-generate-API-key",
+  "https://help.smartsheet.com/articles/2483670-smartsheet-mcp-server",
+  "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+  "https://github.com/smartsheet-platform/smar-mcp"
+ ]
+}

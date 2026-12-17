@@ -1,0 +1,106 @@
+{
+ "52": {
+  "auth_methods": [
+   "api_key"
+  ],
+  "access": "self_serve_trial",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready_with_friction",
+  "main_blocker": "Self-service API key generation through the API Dashboard. The 14-day free trial includes 100,000 API credits. Continued usage requires purchasing credits or an API subscription.",
+  "sources": [
+   "https://seranking.com/api-pricing.html",
+   "https://help.seranking.com/hc/en-us/articles/22447958135068-Getting-Started-with-SE-Ranking-s-API"
+  ],
+  "unsure": []
+ },
+ "68": {
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "sources": [
+   "https://www.mongodb.com/docs/atlas/api/api-authentication/",
+   "https://www.mongodb.com/docs/atlas/reference/api-resources-spec/v2/",
+   "https://www.mongodb.com/pricing",
+   "https://www.mongodb.com/docs/mcp-server/"
+  ],
+  "unsure": []
+ },
+ "71": {
+  "auth_methods": [
+   "oauth2",
+   "api_key",
+   "token"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "sources": [
+   "https://developers.notion.com/guides/authorization/overview",
+   "https://developers.notion.com/guides/mcp/overview",
+   "https://www.notion.com/pricing"
+  ],
+  "unsure": []
+ },
+ "88": {
+  "auth_methods": [
+   "token",
+   "oauth2"
+  ],
+  "access": "admin_approval",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready_with_friction",
+  "main_blocker": "Brex must approve the business account before normal customer API access is available. An approved account administrator can generate user tokens under Settings > Developer. API access is included in the free Essentials plan. Partner OAuth integrations have additional onboarding requirements.",
+  "sources": [
+   "https://developer.brex.com/",
+   "https://developer.brex.com/guides/quickstart",
+   "https://developer.brex.com/guides/authentication",
+   "https://developer.brex.com/guides/partner_authentication",
+   "https://developer.brex.com/docs/mcp",
+   "https://www.brex.com/pricing"
+  ],
+  "unsure": []
+ },
+ "95": {
+  "auth_methods": [
+   "api_key"
+  ],
+  "access": "self_serve_trial",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "ready_with_friction",
+  "main_blocker": "Developers can register and generate API keys directly through Reducto Studio or the documentation quickstart. Standard accounts include $150 in free usage credits, after which usage-based charges apply. No sales approval is required for standard document-processing API access.",
+  "sources": [
+   "https://docs.reducto.ai/",
+   "https://docs.reducto.ai/quickstart",
+   "https://docs.reducto.ai/reference/credit-usage",
+   "https://docs.reducto.ai/mcp-server",
+   "https://reducto.ai/pricing"
+  ],
+  "unsure": []
+ }
+}

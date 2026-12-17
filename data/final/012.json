@@ -1,0 +1,136 @@
+{
+ "app": {
+  "id": 12,
+  "name": "Intercom",
+  "category": "Support and Helpdesk",
+  "hint": "intercom.com"
+ },
+ "finding": {
+  "one_liner": "A customer service and helpdesk platform providing an extensive REST API and an official Model Context Protocol (MCP) server for AI tool integrations.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Intercom supports static Access Tokens generated in the Developer Hub for private workspace apps and OAuth for public integrations, both passed via the Authorization: Bearer header.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up and create a free development workspace to test and build apps at no cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers nearly all core customer service operations including admins, articles, companies, contacts, conversations, and tickets.",
+  "mcp": "official",
+  "mcp_note": "Intercom publishes an official remote MCP server supporting 6 core tools for search, conversation management, and contact/company operations.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for a free workspace, get credentials instantly, and build a toolkit using either the REST API or the official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+    "quote": "To access the Intercom API, you have two authentication options depending on whether you app is public or private. An Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.intercom.com/",
+    "quote": "Build an app that helps solve business problems, from AI to reporting. Get started by setting up a free development workspace to test and publish your app."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.intercom.com/docs/references/rest-api/api.intercom.io",
+    "quote": "The production API server https://api.intercom.io"
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/intercom/intercom-mcp-server",
+    "quote": "The Intercom MCP Server provides 6 tools for interacting with the Intercom API:"
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.intercom.com/",
+    "quote": "Build an app that helps solve business problems, from AI to reporting. Get started by setting up a free development workspace to test and publish your app."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+   "quote": "To access the Intercom API, you have two authentication options depending on whether you app is public or private. An Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.intercom.com/",
+   "quote": "Build an app that helps solve business problems, from AI to reporting. Get started by setting up a free development workspace to test and publish your app.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.intercom.com/docs/references/rest-api/api.intercom.io",
+   "quote": "The production API server https://api.intercom.io",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/intercom/intercom-mcp-server",
+   "quote": "The Intercom MCP Server provides 6 tools for interacting with the Intercom API:",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.intercom.com/",
+   "quote": "Build an app that helps solve business problems, from AI to reporting. Get started by setting up a free development workspace to test and publish your app.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "api",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://developers.intercom.com/docs/references/rest-api/api.intercom.io : Admins AI Content Articles Audiences Auth Tokens Away Status Reasons Banners Brands Brands Calls Companies Contacts Content Content Snippets Conversations Conversations Custom Object Instances Data Attributes Data Connectors Data Events Data Export Ecommerce Connectors Dynamic Content Emails Fin Agent Folders Help Center Internal Articles IP Allowlist Jobs Macros Messages News Notes Office Hours Reporting Data Export Roles Segments Subscription Types Switch Tags Teams Ticket States Ticket Type Attributes Ticket Types Tickets Visitors WhatsApp Workflows"
+    },
+    {
+     "field": "auth",
+     "problem": "The answers list 'token' as an authentication method alongside 'oauth2', but Intercom's documentation explains that 'Access Tokens' are static API keys issued in the Developer Hub for private apps and workspace scripts, which must be classified under 'api_key', not 'token' (which is reserved for user-created personal access or bot tokens).",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "access",
+     "problem": "The researcher listed 'self_serve_free', but Intercom requires a paid plan or a trial (such as the 14-day free trial shown on https://www.intercom.com/pricing) to access live workspace environments and APIs fully, and data connectors cannot be tested in test workspaces as documented on https://www.intercom.com/integrations/connectors/rest-api.",
+     "by": "critic"
+    },
+    {
+     "field": "mcp",
+     "problem": "The researcher stated the MCP server provides 19 tools, but the official repository documentation on https://github.com/intercom/intercom-mcp-server specifies it provides 6 tools.",
+     "by": "critic"
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [
+  "auth_methods"
+ ],
+ "critic_read": [
+  "https://www.intercom.com/blog/introducing-the-fin-api-platform",
+  "https://developers.intercom.com/docs/references/rest-api/api.intercom.io/contacts/attachcontacttoacompany",
+  "https://www.intercom.com/integrations/connectors/rest-api",
+  "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth"
+ ]
+}

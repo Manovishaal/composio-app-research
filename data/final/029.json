@@ -1,0 +1,154 @@
+{
+ "app": {
+  "id": 29,
+  "name": "Aircall",
+  "category": "Communications and Messaging",
+  "hint": "aircall.io"
+ },
+ "finding": {
+  "one_liner": "Aircall is a communication and intelligence platform offering APIs, webhooks, and an MCP server for voice, call data, and conversation AI.",
+  "auth_methods": [
+   "oauth2",
+   "basic",
+   "api_key"
+  ],
+  "auth_note": "Aircall supports OAuth for partner applications, HTTP Basic Authentication for customer apps using API ID and API token credentials, and static keys.",
+  "access": "paid_plan",
+  "access_note": "Aircall customers can generate API credentials directly in their dashboard on paid plans, while technology partners can sign up for developer access.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The public API is a REST API covering calls, users, teams, contacts, webhooks, and conversation intelligence.",
+  "mcp": "official",
+  "mcp_note": "Aircall provides an official MCP server giving AI assistants read-only access to calls and conversation intelligence data.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A developer can build using Aircall's APIs and official MCP server, but API and MCP access requires a paid plan or partner approval.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.aircall.io/api-references",
+    "quote": "With Aircall Public API, Authentication can be done through OAuth or Basic Auth."
+   },
+   {
+    "field": "auth",
+    "url": "https://developer.aircall.io/docs/basic-authentication",
+    "quote": "Public API requests must be authenticated using HTTP Basic Authentication. The api_id is the username and the api_token is the password for each Public API requests."
+   },
+   {
+    "field": "access",
+    "url": "https://aircall.io/pricing/",
+    "quote": "Full API & MCP access"
+   },
+   {
+    "field": "api",
+    "url": "https://developers.aircall.io/api-references",
+    "quote": "Aircall Public API is a classic REST API. It can be used with any programming languages and offers a fast, reliable and secure access to an Aircall account information."
+   },
+   {
+    "field": "mcp",
+    "url": "https://support.aircall.io/en-gb/articles/39677926959517",
+    "quote": "The Aircall MCP server gives AI assistants like Claude and ChatGPT read-only access to your company's calls and conversation intelligence data."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developer.aircall.io/",
+    "quote": "Connect your own agents and AI clients to Aircall call data through our MCP server."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.aircall.io/api-references",
+   "quote": "With Aircall Public API, Authentication can be done through OAuth or Basic Auth.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "auth",
+   "url": "https://developer.aircall.io/docs/basic-authentication",
+   "quote": "Public API requests must be authenticated using HTTP Basic Authentication. The api_id is the username and the api_token is the password for each Public API requests.",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://aircall.io/pricing/",
+   "quote": "Full API & MCP access",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.aircall.io/api-references",
+   "quote": "Aircall Public API is a classic REST API. It can be used with any programming languages and offers a fast, reliable and secure access to an Aircall account information.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://support.aircall.io/en-gb/articles/39677926959517",
+   "quote": "The Aircall MCP server gives AI assistants like Claude and ChatGPT read-only access to your company's calls and conversation intelligence data.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developer.aircall.io/",
+   "quote": "Connect your own agents and AI clients to Aircall call data through our MCP server.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "composio catalog",
+     "problem": "Composio's toolkit 'aircall' also lists ['basic']. Confirm in the vendor docs."
+    },
+    {
+     "field": "access",
+     "problem": "The access level is listed as 'self_serve_free', but Aircall's pricing page shows that API and MCP access require a paid plan starting at $30/user/month (Essentials plan or higher), and technology partners must apply for a developer account via the partner program ('paid_plan' or 'partner_gated').",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "composio catalog",
+     "problem": "Composio's toolkit 'aircall' also lists ['basic']. Confirm in the vendor docs."
+    }
+   ]
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://developer.aircall.io/docs/basic-authentication : Public API requests must be authenticated using HTTP Basic Authentication. The api_id is the username and the api_token is the password for each Public API requests."
+  }
+ ],
+ "changed": [
+  "auth_methods",
+  "access",
+  "verdict",
+  "main_blocker"
+ ],
+ "critic_read": [
+  "https://developers.aircall.io/api-references?__hstc=159041573.207a84244aaad8b6e5ffdf856eabd2ef.1789689601385.1789689601386.1789689601387.1&__hssc=159041573.1.1789689601388&__hsfp=cf30d21abce5233a653cc7c75aca6d95",
+  "https://aircall.io/pricing/",
+  "https://developer.aircall.io/docs/your-first-api-call",
+  "https://aircall.io/partners/technology/signup/"
+ ]
+}

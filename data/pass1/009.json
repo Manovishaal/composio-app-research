@@ -1,0 +1,72 @@
+{
+ "app": {
+  "id": 9,
+  "name": "Copper",
+  "category": "CRM and Sales",
+  "hint": "copper.com"
+ },
+ "finding": {
+  "one_liner": "Copper is a CRM for Google Workspace that offers a RESTful developer API for managing leads, people, companies, opportunities, projects, tasks, and activities.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "There are two ways to access the Copper Developer API: API keys and OAuth2.0.",
+  "access": "self_serve_trial",
+  "access_note": "Available on our trial, professional and business plan, with a 14-day free trial requiring no credit card.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Developer API provides a RESTful interface with JSON-formatted responses to access most Copper resources.",
+  "mcp": "none_found",
+  "mcp_note": "Copper is launching an official MCP server, built and hosted by Copper. The beta launches in November 2026.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A toolkit can be built today using API keys or OAuth2, but access requires a trial or paid plan.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.copper.com/introduction/authentication.html",
+    "quote": "There are two ways to access the Copper Developer API:\nAPI keys\n and \nOAuth2.0\n."
+   },
+   {
+    "field": "access",
+    "url": "https://support.copper.com/en/articles/8823462-api-docs-and-tips",
+    "quote": "Available on our trial, professional and business plan"
+   },
+   {
+    "field": "api",
+    "url": "https://developer.copper.com/",
+    "quote": "The Copper Developer API (\"Dev API\") provides a RESTful interface with JSON-formatted responses to access most Copper resources."
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.copper.com/mcp",
+    "quote": "Does Copper have an MCP server?\nYes. Copper is launching an official MCP server, built and hosted by Copper. The beta launches in November 2026."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Copper API authentication developer documentation copper.com",
+  "Copper API access pricing plan requirements",
+  "Copper MCP server official"
+ ],
+ "picked": [
+  "https://developer.copper.com/introduction/authentication.html",
+  "https://developer.copper.com/introduction/oauth/index.html",
+  "https://developer.copper.com/",
+  "https://support.copper.com/en/articles/8823462-api-docs-and-tips",
+  "https://www.copper.com/mcp"
+ ],
+ "read": [
+  "https://developer.copper.com/introduction/authentication.html",
+  "https://developer.copper.com/introduction/oauth/index.html",
+  "https://developer.copper.com/",
+  "https://support.copper.com/en/articles/8823462-api-docs-and-tips",
+  "https://www.copper.com/mcp",
+  "https://www.copper.com/"
+ ]
+}

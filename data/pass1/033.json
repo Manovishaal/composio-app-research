@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 33,
+  "name": "LinkedIn Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "learn.microsoft.com/linkedin/marketing"
+ },
+ "finding": {
+  "one_liner": "LinkedIn Marketing API allows businesses and developers to manage ad campaigns, report performance, synchronize leads, and engage with professional audiences at scale.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "The LinkedIn API uses OAuth 2.0 for user authorization and API authentication, supporting both Member Authentication Flow (3-legged) and Application Authentication Flow (2-legged).",
+  "access": "admin_approval",
+  "access_note": "Developers must create an application in the Developer Portal, apply for the Advertising API or other specific products, and undergo review and approval by LinkedIn.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST APIs cover a wide range of marketing functions including campaign management, advertising analytics, events, lead sync, and community management.",
+  "mcp": "community",
+  "mcp_note": "There is no official MCP server published by LinkedIn, but third-party community projects and managed services like Markifact provide MCP servers for LinkedIn Ads.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "approval_or_review",
+  "verdict_note": "A developer can build a toolkit, but it requires creating a developer app and obtaining explicit administrative approval from LinkedIn for marketing and advertising permissions.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+    "quote": "The LinkedIn API uses OAuth 2.0 for user authorization and API authentication. Applications must be authorized and authenticated before they can fetch data from LinkedIn or get access to member data."
+   },
+   {
+    "field": "access",
+    "url": "https://developer.linkedin.com/product-catalog/marketing/advertising-api",
+    "quote": "Create an app, add Advertising API, and complete the access form under My Apps > select your app > Products. 2. LinkedIn will review your application"
+   },
+   {
+    "field": "api",
+    "url": "https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11",
+    "quote": "The platform offers APIs to create LinkedIn marketing campaigns, to report campaign performance, to manage leads, and to grow a company Page."
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.markifact.com/linkedin-ads-mcp",
+    "quote": "As of July 13, 2026, LinkedIn has not published an official Ads MCP server. It provides Marketing APIs and an official client library, while community projects and managed services translate those APIs into MCP tools."
+   },
+   {
+    "field": "verdict",
+    "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+    "quote": "Developers seeking to build a marketing related integration using Advertising API permissions must be approved. You can apply for access through the Developer Portal."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "LinkedIn Ads API authentication developer documentation learn.microsoft.com/linkedin/marketing",
+  "LinkedIn Ads API access pricing plan requirements",
+  "LinkedIn Ads MCP server official"
+ ],
+ "picked": [
+  "https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11",
+  "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+  "https://learn.microsoft.com/en-us/linkedin/marketing/quick-start?view=li-lms-2026-10",
+  "https://learn.microsoft.com/en-us/linkedin/marketing/overview?view=li-lms-2026-10",
+  "https://developer.linkedin.com/product-catalog/marketing/advertising-api",
+  "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/marketing-tiers?view=li-lms-2026-04",
+  "https://www.markifact.com/linkedin-ads-mcp"
+ ],
+ "read": [
+  "https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11",
+  "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+  "https://learn.microsoft.com/en-us/linkedin/marketing/quick-start?view=li-lms-2026-10",
+  "https://learn.microsoft.com/en-us/linkedin/marketing/overview?view=li-lms-2026-10",
+  "https://developer.linkedin.com/product-catalog/marketing/advertising-api",
+  "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/marketing-tiers?view=li-lms-2026-04",
+  "https://www.markifact.com/linkedin-ads-mcp"
+ ]
+}

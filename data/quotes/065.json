@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://supabase.com/docs/reference/api/introduction",
+   "quote": "All API requests require an access token to be included in the Authorization header: Authorization Bearer <access_token>.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://supabase.com/pricing",
+   "quote": "Start building for free, collaborate with your team, then scale to millions of users",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://supabase.com/docs/guides/api",
+   "quote": "Supabase auto-generates an API directly from your database schema allowing you to connect to your database through a restful interface, directly from the browser.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+   "quote": "The Supabase MCP server provides tools organized into feature groups.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

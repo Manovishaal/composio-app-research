@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://seranking.com/api/project/getting-started/",
+   "quote": "The API key must be transferred via the token parameter for each invoked method or via the Authorization HTTP header.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://seranking.com/api-pricing.html",
+   "quote": "The 14-day free trial gives you 100K API credits across all six API endpoints, as well as  MCP server access. You also get access to the complete SEO and GEO suite by SE Ranking. No credit card required.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://seranking.com/api.html",
+   "quote": "The Data API covers keyword research, backlink analysis, domain performance, SERP data, site audits, and AI visibility research. The Project API lets you manage and automate SEO workflows within the platform",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://seranking.com/api/integrations/mcp/",
+   "quote": "The Model Context Protocol (MCP) server provides a standardized interface that allows any compatible AI model to access your SE Ranking and SE Visible data simply and securely.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://seranking.com/api-pricing.html",
+   "quote": "Start with 100K free credits... MCP included. 14-day trial to test every API endpoint. Full API & MCP access from day one",
+   "status": "not_found",
+   "via": "browser"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "verdict",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://seranking.com/api-pricing.html : Start with 100K free credits... MCP included. 14-day trial to test every API endpoint. Full API & MCP access from day one"
+  }
+ ]
+}

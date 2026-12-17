@@ -1,0 +1,109 @@
+{
+ "app": {
+  "id": 16,
+  "name": "LiveAgent",
+  "category": "Support and Helpdesk",
+  "hint": "liveagent.com"
+ },
+ "finding": {
+  "one_liner": "LiveAgent provides help desk and customer support software featuring ticketing, live chat, call center capabilities, and an API/MCP server for AI integration.",
+  "auth_methods": [
+   "api_key",
+   "token",
+   "oauth2"
+  ],
+  "auth_note": "API requests require an API key generated in the admin panel, while MCP connections can use generated access tokens or OAuth 2.1 sign-in.",
+  "access": "self_serve_trial",
+  "access_note": "Developers can sign up for a 30-day free trial without a credit card, though the external MCP server capability requires the Business plan or higher.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers tickets, contacts, companies, canned messages, chats, and various other helpdesk components.",
+  "mcp": "official",
+  "mcp_note": "LiveAgent provides a built-in MCP server supporting external AI tools like Claude and ChatGPT on Business and Enterprise plans.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "The API and MCP server are accessible during the free trial and on paid plans, but connecting external MCP tools requires the Business tier.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://support.liveagent.com/docs/api/v3/",
+    "quote": "To be able to make API requests you need to generate an API key in your admin panel first."
+   },
+   {
+    "field": "auth",
+    "url": "https://www.liveagent.com/features/mcp-server/",
+    "quote": "It uses an access token you generate in your own profile, or an OAuth 2.1 sign-in with a consent screen"
+   },
+   {
+    "field": "access",
+    "url": "https://www.liveagent.com/features/api/",
+    "quote": "30-day free trial, no credit card"
+   },
+   {
+    "field": "api",
+    "url": "https://support.liveagent.com/docs/api/v3/",
+    "quote": "LiveAgent API 3.0.0 [ Base URL: support.qualityunit.com/api/v3/ ]"
+   },
+   {
+    "field": "mcp",
+    "url": "https://support.liveagent.com/466386-AI-Agents-feature-overview",
+    "quote": "LiveAgent exposes a built-in MCP server (model context protocol) that your AI provider connects to when executing an AI agent."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://support.liveagent.com/docs/api/v3/",
+   "quote": "To be able to make API requests you need to generate an API key in your admin panel first.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "auth",
+   "url": "https://www.liveagent.com/features/mcp-server/",
+   "quote": "It uses an access token you generate in your own profile, or an OAuth 2.1 sign-in with a consent screen",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.liveagent.com/features/api/",
+   "quote": "30-day free trial, no credit card",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://support.liveagent.com/docs/api/v3/",
+   "quote": "LiveAgent API 3.0.0 [ Base URL: support.qualityunit.com/api/v3/ ]",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://support.liveagent.com/466386-AI-Agents-feature-overview",
+   "quote": "LiveAgent exposes a built-in MCP server (model context protocol) that your AI provider connects to when executing an AI agent.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://support.liveagent.com/741982-API-key",
+  "https://support.liveagent.com/840770-Complete-API-reference",
+  "https://faq.liveagent.com/978244-Customer-portal",
+  "https://support.liveagent.com/415713-How-to-setup-and-create-Contacts-in-LiveAgent"
+ ]
+}

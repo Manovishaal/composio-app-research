@@ -1,0 +1,77 @@
+{
+ "app": {
+  "id": 65,
+  "name": "Supabase",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "supabase.com/docs"
+ },
+ "finding": {
+  "one_liner": "Supabase is an open source Firebase alternative providing a Postgres database, authentication, instant REST/GraphQL APIs, edge functions, and an official Model Context Protocol (MCP) server.",
+  "auth_methods": [
+   "api_key",
+   "token",
+   "oauth2"
+  ],
+  "auth_note": "The Data API uses static API keys (publishable and secret keys), while the Management API authenticates via Personal Access Tokens (PATs) or OAuth 2.0.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free tier account at no cost with access to free projects and self-serve API keys.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Supabase exposes auto-generated REST and GraphQL data APIs from your database schema alongside a comprehensive Management API.",
+  "mcp": "official",
+  "mcp_note": "Supabase provides an official Model Context Protocol (MCP) server that connects AI assistants to Supabase projects.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit or agent integration can be built immediately using self-serve credentials and the official MCP server or APIs.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://supabase.com/docs/reference/api/introduction",
+    "quote": "All API requests require an access token to be included in the Authorization header: Authorization Bearer <access_token>."
+   },
+   {
+    "field": "access",
+    "url": "https://supabase.com/pricing",
+    "quote": "Start building for free, collaborate with your team, then scale to millions of users"
+   },
+   {
+    "field": "api",
+    "url": "https://supabase.com/docs/guides/api",
+    "quote": "Supabase auto-generates an API directly from your database schema allowing you to connect to your database through a restful interface, directly from the browser."
+   },
+   {
+    "field": "mcp",
+    "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+    "quote": "The Supabase MCP server provides tools organized into feature groups."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Supabase API authentication developer documentation supabase.com/docs",
+  "Supabase API access pricing plan requirements",
+  "Supabase MCP server official"
+ ],
+ "picked": [
+  "https://supabase.com/docs/guides/api",
+  "https://supabase.com/docs/guides/getting-started/api-keys",
+  "https://supabase.com/docs/reference/api/introduction",
+  "https://supabase.com/pricing",
+  "https://supabase.com/docs/guides/platform/billing-on-supabase",
+  "https://supabase.com/docs/guides/ai-tools/mcp",
+  "https://github.com/supabase/mcp"
+ ],
+ "read": [
+  "https://supabase.com/docs/guides/api",
+  "https://supabase.com/docs/guides/getting-started/api-keys",
+  "https://supabase.com/docs/reference/api/introduction",
+  "https://supabase.com/pricing",
+  "https://supabase.com/docs/guides/platform/billing-on-supabase",
+  "https://supabase.com/docs/guides/ai-tools/mcp",
+  "https://github.com/supabase/mcp"
+ ]
+}

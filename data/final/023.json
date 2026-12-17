@@ -1,0 +1,123 @@
+{
+ "app": {
+  "id": 23,
+  "name": "Zoho Cliq",
+  "category": "Communications and Messaging",
+  "hint": "zoho.com/cliq"
+ },
+ "finding": {
+  "one_liner": "Zoho Cliq is a team collaboration and messaging platform with a robust REST API and an official MCP server.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "Zoho Cliq API uses the OAuth 2.0 protocol for authentication.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account and register apps via the Zoho API console.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers chats, messages, threads, channels, reminders, bots, and slash commands.",
+  "mcp": "official",
+  "mcp_note": "Zoho provides an official MCP server that exposes Cliq capabilities as standardized tools.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using self-serve OAuth credentials and the official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+    "quote": "Zoho Cliq API uses the OAuth 2.0 protocol for authentication."
+   },
+   {
+    "field": "access",
+    "url": "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+    "quote": "The first step in using OAuth authentication is registering your app with the Zoho API console."
+   },
+   {
+    "field": "api",
+    "url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+    "quote": "Zoho Cliq's REST API is designed based on RESTful architecture principles, enabling seamless communication between your applications and Zoho Cliq."
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp.html",
+    "quote": "Any AI model or agent can use our official MCP server to access your Cliq data and do:"
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.zoho.com/cliq/help/platform/configure-zoho-cliq-mcp.html",
+    "quote": "Navigate to the Zoho MCP console. (mcp.zoho.com)"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+   "quote": "Zoho Cliq API uses the OAuth 2.0 protocol for authentication.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+   "quote": "The first step in using OAuth authentication is registering your app with the Zoho API console.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+   "quote": "Zoho Cliq's REST API is designed based on RESTful architecture principles, enabling seamless communication between your applications and Zoho Cliq.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp.html",
+   "quote": "Any AI model or agent can use our official MCP server to access your Cliq data and do:",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://www.zoho.com/cliq/help/platform/configure-zoho-cliq-mcp.html",
+   "quote": "Navigate to the Zoho MCP console. (mcp.zoho.com)",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "access",
+     "problem": "The pricing page at https://www.zoho.com/cliq/pricing.html shows that while there is a Free plan, it does not include Networks (which are an add-on or require paid tiers like Professional or Enterprise depending on the context), and some advanced API features like extensive audit history or custom roles are locked behind higher plans. However, more fundamentally, standard self-serve API access is tied to the general Zoho account which offers a free tier, but the answer misses that certain features require paid tiers.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "access",
+     "problem": "The pricing page at https://www.zoho.com/cliq/pricing.html shows that while there is a Free plan, it does not include Networks (which are an add-on or require paid tiers like Professional or Enterprise depending on the context), and some advanced API features like extensive audit history or custom roles are locked behind higher plans. However, more fundamentally, standard self-serve API access is tied to the general Zoho account which offers a free tier, but the answer misses that certain features require paid tiers.",
+     "by": "critic"
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://help.zoho.com/portal/en/community/topic/deprecation-of-authtokens-effective-for-zoho-cliq-apis-from-1st-march-2021",
+  "https://help.zoho.com/portal/en/community/topic/setting-up-the-api-key",
+  "https://accounts.zoho.com/signin?servicename=AaaServer&context=&serviceurl=https%3A%2F%2Fapi-console.zoho.com%2F",
+  "https://www.zoho.com/contracts/api/approval/submit-for-approval.html"
+ ]
+}

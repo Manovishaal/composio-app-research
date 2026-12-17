@@ -1,0 +1,25 @@
+{
+ "quotes": [
+  {
+   "field": "access",
+   "url": "https://github.com/binance/binance-spot-api-docs",
+   "quote": "Users can use the SPOT Testnet to practice SPOT trading. Currently, this is only available via the API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://github.com/binance/binance-spot-api-docs",
+   "quote": "Spot REST API (/api)",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "problem": "No evidence given for auth.",
+   "by": "rules"
+  }
+ ]
+}

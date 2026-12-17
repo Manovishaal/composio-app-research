@@ -1,0 +1,114 @@
+{
+ "app": {
+  "id": 26,
+  "name": "Discord",
+  "category": "Communications and Messaging",
+  "hint": "discord.com"
+ },
+ "finding": {
+  "one_liner": "Discord is a communications and messaging platform providing an extensive REST and WebSocket API for building automated bots, applications, and integrations.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Discord supports bot tokens (api_key) and OAuth2 bearer tokens, with client credentials accepted for OAuth2 token endpoints.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for free on the Discord Developer Portal and create applications and bots without cost.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Discord offers a comprehensive HTTP REST API alongside a persistent real-time WebSocket Gateway API.",
+  "mcp": "community",
+  "mcp_note": "A popular third-party Model Context Protocol server exists on GitHub (discord-mcp) enabling AI assistants to interact with Discord.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Discord is fully ready for building AI toolkits today via its public API and available community MCP servers.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.discord.com/developers/reference",
+    "quote": "Authenticating with the Discord API can be done in one of three ways: Using a bot token found on the Bot page within your app’s settings."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.discord.com/developers/bots/overview",
+    "quote": "Create an application in the Discord Developer Portal. This is where your bot token, OAuth2 credentials, and configuration live."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.discord.com/developers/reference",
+    "quote": "The Discord API is a REST API that allows you to interact with Discord data from your own applications."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/SaseQ/discord-mcp",
+    "quote": "A Model Context Protocol (MCP) server for the Discord API using (JDA), designed to integrate Discord bots with MCP-compatible applications such as Claude, ChatGPT etc."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.discord.com/developers/reference",
+   "quote": "Authenticating with the Discord API can be done in one of three ways: Using a bot token found on the Bot page within your app’s settings.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.discord.com/developers/bots/overview",
+   "quote": "Create an application in the Discord Developer Portal. This is where your bot token, OAuth2 credentials, and configuration live.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.discord.com/developers/reference",
+   "quote": "The Discord API is a REST API that allows you to interact with Discord data from your own applications.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/SaseQ/discord-mcp",
+   "quote": "A Model Context Protocol (MCP) server for the Discord API using (JDA), designed to integrate Discord bots with MCP-compatible applications such as Claude, ChatGPT etc.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "oauth check",
+     "problem": "Lists ['token'], but the notes or quotes describe getting a token with client credentials. If the key is only used to obtain an OAuth access token, the method is 'oauth2' alone. Keep the others only if API calls accept them directly."
+    },
+    {
+     "field": "auth",
+     "problem": "The researcher listed 'basic' and 'token' as authentication methods. According to the Discord documentation (https://docs.discord.com/developers/reference), authentication uses bot tokens, OAuth2 bearer tokens, or HTTP Basic authentication (only applicable for OAuth2 token endpoints with client ID and secret). The credential itself is an API key (bot token) or OAuth2, while basic auth is just a transport header encoding for the OAuth2 client credentials/exchange, and 'token' is not a separate documented credential type distinct from bot tokens or OAuth2.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [
+  "auth_methods"
+ ],
+ "critic_read": [
+  "https://discord.com/terms",
+  "https://github.com/discord/discord-api-docs/discussions/8016",
+  "https://github.com/discord/discord-api-docs/discussions/8131",
+  "https://www.activepieces.com/blog/discord-api-rate-limits-errors-and-auth-2026-guide"
+ ]
+}

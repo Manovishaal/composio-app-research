@@ -1,0 +1,76 @@
+{
+ "app": {
+  "id": 11,
+  "name": "Zendesk",
+  "category": "Support and Helpdesk",
+  "hint": "zendesk.com"
+ },
+ "finding": {
+  "one_liner": "Zendesk provides customer service software with extensive APIs and MCP client integration support.",
+  "auth_methods": [
+   "oauth2",
+   "api_key",
+   "basic"
+  ],
+  "auth_note": "Zendesk supports OAuth access tokens and basic authentication with API tokens.",
+  "access": "self_serve_trial",
+  "access_note": "Developers can sign up for a 14-day free trial to evaluate the product and APIs.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Zendesk provides robust REST APIs covering ticketing, help center, AI agents, chat, voice, and sales CRM.",
+  "mcp": "none_found",
+  "mcp_note": "Zendesk acts as an MCP client to connect to external MCP servers, but does not publish an official MCP server for its own API.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "The API is fully accessible via trials and paid accounts, but ongoing usage requires a paid plan.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+    "quote": "Zendesk supports using OAuth access tokens to authenticate API requests."
+   },
+   {
+    "field": "access",
+    "url": "https://www.zendesk.com/in/pricing/#georedirect",
+    "quote": "Zendesk offers a free trial so you can explore the product before committing to a paid plan. During the 14-day trial period: Default plan: you’ll have access to all features on the Zendesk Customer Service Suite Professional plan for 14 days."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.zendesk.com/api-reference/",
+    "quote": "Most of our APIs are organized by product capabilities. You'll find APIs for ticketing, help center, live chat, voice, sales CRM as well as some features that span capabilities, such as omnichannel routing and custom data."
+   },
+   {
+    "field": "mcp",
+    "url": "https://support.zendesk.com/hc/en-us/articles/10497779528730-Using-the-Zendesk-MCP-client-to-access-MCP-tools-in-action-flows-and-advanced-action-flows",
+    "quote": "The Model Context Protocol (MCP) lets admins connect Zendesk to external MCP servers, discover the tools those servers provide, and use those tools as steps inaction flowsandadvanced action flows."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": "none"
+ },
+ "searches": [
+  "Zendesk API authentication developer documentation zendesk.com",
+  "Zendesk API access pricing plan requirements",
+  "Zendesk MCP server official"
+ ],
+ "picked": [
+  "https://developer.zendesk.com/api-reference/",
+  "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+  "https://developer.zendesk.com/documentation/authentication/api-tokens-to-oauth/",
+  "https://www.zendesk.com/pricing/",
+  "https://support.zendesk.com/hc/en-us/articles/4408836402074-Managing-API-usage-in-your-Zendesk-account",
+  "https://support.zendesk.com/hc/en-us/articles/10497779528730-Using-the-Zendesk-MCP-client-to-access-MCP-tools-in-action-flows-and-advanced-action-flows",
+  "https://www.zendesk.com/blog/zendesk-insights/innovation/zendesk-ai-mcp-client/"
+ ],
+ "read": [
+  "https://developer.zendesk.com/api-reference/",
+  "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+  "https://developer.zendesk.com/documentation/authentication/api-tokens-to-oauth/",
+  "https://www.zendesk.com/in/pricing/#georedirect",
+  "https://support.zendesk.com/hc/en-us/articles/4408836402074-Managing-API-usage-in-your-Zendesk-account",
+  "https://support.zendesk.com/hc/en-us/articles/10497779528730-Using-the-Zendesk-MCP-client-to-access-MCP-tools-in-action-flows-and-advanced-action-flows",
+  "https://www.zendesk.com/blog/zendesk-insights/innovation/zendesk-ai-mcp-client/"
+ ]
+}

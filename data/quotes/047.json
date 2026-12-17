@@ -1,0 +1,26 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.ecwid.com/api-reference",
+   "quote": "We use OAuth 2.0 authorization simplified for single-store customizations, JSON-formatted data, and a clear structure.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.ecwid.com/get-started/set-up-your-dev-environment-in-ecwid",
+   "quote": "Only stores on paid plans can access API. If you don’t yet have a store, sign up with Ecwid.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.ecwid.com/api-reference",
+   "quote": "Ecwid REST API allows you to access and manage any store data, payment and shipping methods, and storefront settings.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

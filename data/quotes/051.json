@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.dataforseo.com/v3/auth/",
+   "quote": "DataForSEO is using the Basic Authentication, which makes it possible to call our APIs with almost any programming language, Postman app, REST API platforms, and all major frameworks.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://dataforseo.com/pricing",
+   "quote": "Yes. You can sign up for free and use your $1 trial credit available to new accounts for trying our APIs in the Playground section of your DataForSEO Dashboard",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.dataforseo.com/v3/",
+   "quote": "DataForSEO API is using the REST technology for interchanging data between your application and our service.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/dataforseo/mcp-server-typescript",
+   "quote": "DataForSEO API modelcontextprotocol server · GitHub ... npx dataforseo-mcp-server@latest",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "verdict",
+   "url": "https://dataforseo.com/help-center/setting-up-the-official-dataforseo-mcp-server-simple-guide",
+   "quote": "Before getting started, make sure: You installed the latest version of Node.js. You have a DataForSEO account with your API login and password.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "mcp",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://github.com/dataforseo/mcp-server-typescript : DataForSEO API modelcontextprotocol server · GitHub ... npx dataforseo-mcp-server@latest"
+  }
+ ]
+}

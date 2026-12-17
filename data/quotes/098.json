@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://mermaid.ai/docs/ai/mcp-server",
+   "quote": "Authenticate automatically via OAuth 2.1 with Dynamic Client Registration (for clients that support OAuth discovery, such as VS Code, Cursor, and Antigravity via mcp-remote), or manually by pasting a Mermaid token into your client configuration.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://mermaid.ai/docs/ai/mcp-server",
+   "quote": "Authentication is free — you can sign up for a free Mermaid account (the Basic tier) to get started.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://github.com/mermaid-js/mermaid-cli",
+   "quote": "It's possible to call mermaid-cli via a Node.JS API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://mermaid.ai/docs/ai/mcp-server",
+   "quote": "The Mermaid MCP Server enables AI assistants to create, validate, and render Mermaid diagrams seamlessly, plus full integration with your Mermaid account for advanced diagram management.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://mermaid.ai/docs/ai/mcp-server",
+   "quote": "Authentication is free: a Basic Mermaid account works, no paid plan required.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

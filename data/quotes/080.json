@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+   "quote": "The V2 API requires an access token to authenticate requests. There are two options available to you: A Personal Access Token which is tied directly to you and is the quickest way to start playing around with the API. Implementing a full OAuth2 Authentication flow which allows other people to use your Harvest integrations.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+   "quote": "Personal access tokens\nThe API can be accessed by creating a Personal Access Token from the Developers section of Harvest ID.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://help.getharvest.com/api-v2/",
+   "quote": "Clients API\nCompany Settings\nInvoices API\nEstimates API\nExpenses API\nTasks API\nTimesheets API\nProjects API\nRoles API\nUsers API\nReports API",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/taiste/harvest-mcp-server",
+   "quote": "This MCP (Model Context Protocol) server provides integration with the Harvest time tracking and project management API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://www.getharvest.com",
+   "quote": "Free 30-day trial\nNo credit card\nCancel anytime",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "api",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://help.getharvest.com/api-v2/ : Clients API\nCompany Settings\nInvoices API\nEstimates API\nExpenses API\nTasks API\nTimesheets API\nProjects API\nRoles API\nUsers API\nReports API"
+  }
+ ]
+}

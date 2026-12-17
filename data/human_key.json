@@ -1,0 +1,240 @@
+{
+ "graded_by": "Manovishaal D",
+ "drafted": true,
+ "apps": {
+  "2": {
+   "auth_methods": [
+    "oauth2",
+    "api_key"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "rest",
+    "graphql"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "6": {
+   "auth_methods": [
+    "oauth2"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "19": {
+   "auth_methods": [
+    "oauth2",
+    "api_key"
+   ],
+   "access": "self_serve_trial",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "20": {
+   "auth_methods": [
+    "token"
+   ],
+   "access": "partner_gated",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "community",
+   "verdict": "blocked"
+  },
+  "22": {
+   "auth_methods": [
+    "oauth2",
+    "api_key",
+    "basic"
+   ],
+   "access": "self_serve_trial",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "24": {
+   "auth_methods": [
+    "oauth2"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "39": {
+   "auth_methods": [
+    "oauth2"
+   ],
+   "access": "admin_approval",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "community",
+   "verdict": "ready_with_friction"
+  },
+  "40": {
+   "auth_methods": [
+    "api_key"
+   ],
+   "access": "self_serve_trial",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "community",
+   "verdict": "ready"
+  },
+  "47": {
+   "auth_methods": [
+    "oauth2",
+    "api_key"
+   ],
+   "access": "paid_plan",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "community",
+   "verdict": "ready_with_friction"
+  },
+  "49": {
+   "auth_methods": [
+    "oauth2"
+   ],
+   "access": "admin_approval",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "58": {
+   "auth_methods": [
+    "none"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "cli_only"
+   ],
+   "mcp": "community",
+   "verdict": "ready_with_friction"
+  },
+  "60": {
+   "auth_methods": [
+    "api_key"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "61": {
+   "auth_methods": [
+    "oauth2",
+    "token",
+    "other"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "rest",
+    "graphql"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "64": {
+   "auth_methods": [
+    "oauth2",
+    "api_key",
+    "token"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "rest",
+    "graphql"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "72": {
+   "auth_methods": [
+    "oauth2",
+    "token"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "80": {
+   "auth_methods": [
+    "oauth2",
+    "token"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "82": {
+   "auth_methods": [
+    "api_key"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready"
+  },
+  "85": {
+   "auth_methods": [
+    "api_key"
+   ],
+   "access": "paid_plan",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready_with_friction"
+  },
+  "92": {
+   "auth_methods": [
+    "api_key"
+   ],
+   "access": "paid_plan",
+   "api_types": [
+    "rest"
+   ],
+   "mcp": "official",
+   "verdict": "ready_with_friction"
+  },
+  "98": {
+   "auth_methods": [
+    "none"
+   ],
+   "access": "self_serve_free",
+   "api_types": [
+    "cli_only"
+   ],
+   "mcp": "community",
+   "verdict": "ready_with_friction"
+  }
+ }
+}

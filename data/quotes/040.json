@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+   "quote": "Twilio SendGrid supports API keys delivered via Bearer token or Basic authentication, depending on the Twilio SendGrid functionality you are using.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.twilio.com/en-us/products/email-api/pricing",
+   "quote": "Sign up for a free trial—no credit card required.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://www.twilio.com/docs/sendgrid/api-reference",
+   "quote": "The SendGrid v3 Web API provides a REST interface to send email at scale and ensure your application can handle high volumes.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/Garoth/sendgrid-mcp",
+   "quote": "A Model Context Protocol (MCP) server that provides access to SendGrid's Marketing API for email marketing and contact management.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

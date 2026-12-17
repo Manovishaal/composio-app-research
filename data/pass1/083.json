@@ -1,0 +1,60 @@
+{
+ "app": {
+  "id": 83,
+  "name": "Binance",
+  "category": "Finance and Fintech",
+  "hint": "binance-docs.github.io"
+ },
+ "finding": {
+  "one_liner": "Binance provides extensive REST and WebSocket APIs for spot, futures, and wallet operations.",
+  "auth_methods": [
+   "api_key",
+   "other"
+  ],
+  "auth_note": "Requests require API keys and often cryptographic signatures (e.g., HMAC SHA256) for authenticated endpoints.",
+  "access": "self_serve_free",
+  "access_note": "Users can register on Binance and create API keys for free, including access to testnets.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The API covers spot trading, margin, futures, wallet operations, and market data streams.",
+  "mcp": "none_found",
+  "mcp_note": "No official or community MCP servers were found in the provided documentation.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using self-serve API credentials and comprehensive documentation.",
+  "evidence": [
+   {
+    "field": "access",
+    "url": "https://github.com/binance/binance-spot-api-docs",
+    "quote": "Users can use the SPOT Testnet to practice SPOT trading. Currently, this is only available via the API."
+   },
+   {
+    "field": "api",
+    "url": "https://github.com/binance/binance-spot-api-docs",
+    "quote": "Spot REST API (/api)"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Binance API authentication developer documentation binance-docs.github.io",
+  "Binance API access pricing plan requirements",
+  "Binance MCP server official"
+ ],
+ "picked": [
+  "https://developers.binance.com/en/docs/",
+  "https://github.com/binance/binance-spot-api-docs",
+  "https://developers.binance.com/en/docs/agent-native/mcp-server",
+  "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic",
+  "https://www.binance.com/en/academy/articles/what-are-api-keys-and-security-types",
+  "https://www.binance.com/en/fee/trading",
+  "https://binance-docs.github.io/Brokerage-API/Brokerage_Operation_Endpoints/"
+ ],
+ "read": [
+  "https://github.com/binance/binance-spot-api-docs"
+ ]
+}

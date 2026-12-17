@@ -1,0 +1,76 @@
+{
+ "app": {
+  "id": 58,
+  "name": "Sherlock",
+  "category": "Data, SEO and Scraping",
+  "hint": "github.com/sherlock-project/sherlock"
+ },
+ "finding": {
+  "one_liner": "Sherlock hunts down social media accounts by username across hundreds of social networks via CLI or platform wrappers.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "Apify platform integration authenticates via a Bearer token API key.",
+  "access": "self_serve_free",
+  "access_note": "Sherlock itself is a free open-source tool, and Apify offers self-serve free accounts to run community wrappers.",
+  "api_types": [
+   "rest",
+   "cli_only"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Sherlock functions as a CLI tool locally, but can be accessed via platform REST APIs like Apify.",
+  "mcp": "community",
+  "mcp_note": "Community-built MCP servers exist, such as the Burnsedia sherlock-mcp integration and Apify-hosted options.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Sherlock is freely available as an open-source project and can be easily wrapped or accessed via community MCP servers.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://apify.com/misceres/sherlock",
+    "quote": "'--header' 'Authorization: Bearer YOUR_API_TOKEN'"
+   },
+   {
+    "field": "access",
+    "url": "https://apify.com/misceres/sherlock",
+    "quote": "Try for free"
+   },
+   {
+    "field": "api",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "quote": "sherlock [-h] [--version] [--verbose] [--folderoutput FOLDEROUTPUT] [--output OUTPUT] [--csv] [--xlsx] [--site SITE_NAME]"
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/Burnsedia/sherlock-mcp",
+    "quote": "FastMCP server integration for the Sherlock OSINT tool – Seamlessly search social media accounts across 400+ platforms using the Model Context Protocol."
+   },
+   {
+    "field": "verdict",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "quote": "Hunt down social media accounts by username across 400+ social networks"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Sherlock API authentication developer documentation github.com/sherlock-project/sherlock",
+  "Sherlock API access pricing plan requirements",
+  "Sherlock MCP server official"
+ ],
+ "picked": [
+  "https://github.com/sherlock-project/sherlock",
+  "https://sherlockproject.xyz/installation",
+  "https://apify.com/misceres/sherlock",
+  "https://apify.com/misceres/sherlock/api/mcp",
+  "https://github.com/Burnsedia/sherlock-mcp"
+ ],
+ "read": [
+  "https://github.com/sherlock-project/sherlock",
+  "https://sherlockproject.xyz/installation",
+  "https://apify.com/misceres/sherlock",
+  "https://apify.com/misceres/sherlock/api/mcp",
+  "https://github.com/Burnsedia/sherlock-mcp"
+ ]
+}

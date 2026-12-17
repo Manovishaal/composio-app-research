@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://open.higgsfield.ai/quick-start",
+   "quote": "Create and manage API keys at open.higgsfield.ai/api-keys. Use Connect API key for the initial connection action... Preserve the Key authorization scheme for server-side REST requests.",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://higgsfield.ai/blog/higgsfield-api",
+   "quote": "The Higgsfield API is a self-serve API for developers that provides direct access to more than 50 current video and image generation models with pay-as-you-go billing in US dollars.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://open.higgsfield.ai/quick-start",
+   "quote": "Higgsfield is a generative media API. It serves image and video models (Seedance, Kling, Soul, Flux, Wan and more) behind one REST interface.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent",
+   "quote": "Higgsfield connects to Claude, ChatGPT, Cursor, and other MCP-compatible agents, with no API key. In Claude, add a custom connector with the URL https://mcp.higgsfield.ai/mcp.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://higgsfield.ai/blog/higgsfield-api",
+   "quote": "Setting up access takes four steps: Create an account and choose between personal and company use. Add a payment method and top up your balance. Create your first API key.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://open.higgsfield.ai/quick-start : Create and manage API keys at open.higgsfield.ai/api-keys. Use Connect API key for the initial connection action... Preserve the Key authorization scheme for server-side REST requests."
+  }
+ ]
+}

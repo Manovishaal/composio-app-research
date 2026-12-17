@@ -1,0 +1,39 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.waterfall.io/v1/authentication",
+   "quote": "Get access to the Waterfall API, send your API key in the x-api-key header, and manage keys for separate workflows.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.waterfall.io/v1/authentication",
+   "quote": "Authenticate data and account API requests with your Waterfall API key in the x-api-key header. Contact the team for API access and pricing.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.waterfall.io/v1/introduction",
+   "quote": "The Waterfall API is available at https://api.waterfall.io. Send your API key in the x-api-key header.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.waterfall.io/v1/mcp-connect",
+   "quote": "Connect your Waterfall account to ChatGPT through Waterfall MCP to search, enrich, and verify data from a conversation.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "verdict",
+   "problem": "access is 'partner_gated' but verdict is 'ready_with_friction'.",
+   "by": "rules"
+  }
+ ]
+}

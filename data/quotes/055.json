@@ -1,0 +1,44 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.apify.com/api/v2",
+   "quote": "Add the token to your request's Authorization header as Bearer <token>. E.g., Authorization: Bearer xxxxxxx.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://apify.com/pricing",
+   "quote": "Start for free. No credit card required. The free plan includes Apify Proxy, which is limited to use within the platform and does not extend to external clients.",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.apify.com/integrations/api",
+   "quote": "All aspects of the platform can be controlled via a REST API, which is described in detail in the API Reference.",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.apify.com/mcp",
+   "quote": "The Apify's MCP server (mcp.apify.com) allows AI applications and agents to interact with the Apify platform using Model Context Protocol (MCP).",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "access",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://apify.com/pricing : Start for free. No credit card required. The free plan includes Apify Proxy, which is limited to use within the platform and does not extend to external clients."
+  },
+  {
+   "field": "api",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://docs.apify.com/integrations/api : All aspects of the platform can be controlled via a REST API, which is described in detail in the API Reference."
+  }
+ ]
+}

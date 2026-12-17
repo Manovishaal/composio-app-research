@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.fathom.ai/api-overview",
+   "quote": "All REST API resources are authenticated with API keys generated via the Fathom website’s settings area.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://help.fathom.video/en/articles/8368641",
+   "quote": "Anyone can browse the API docs and start building!",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.fathom.ai/api-overview",
+   "quote": "This documentation describes Fathom’s REST API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.fathom.ai/mcp-docs",
+   "quote": "Fathom now offers an official MCP (Model Context Protocol) server, allowing you to connect your Fathom meeting data to AI assistants like ChatGPT, Claude, and more.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.fathom.ai/faq",
+   "quote": "API access—keys and webhooks— are included on all plans. Generate a key in User Settings → API Access.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

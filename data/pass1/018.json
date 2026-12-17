@@ -1,0 +1,85 @@
+{
+ "app": {
+  "id": 18,
+  "name": "Help Scout",
+  "category": "Support and Helpdesk",
+  "hint": "helpscout.com"
+ },
+ "finding": {
+  "one_liner": "Help Scout is an AI-powered customer support platform with mailboxes, knowledge bases, and live chat, featuring REST APIs and an official MCP server.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "The Inbox API uses OAuth 2.0 (Authorization Code and Client Credentials flows), while the Docs API uses static API keys passed via HTTP Basic Authentication with a dummy password.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a Help Scout account and self-serve OAuth or API credentials, though API access requires a paid plan (Standard, Plus, or Pro).",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST APIs cover Inbox conversations, customers, custom fields, mailboxes, and Docs sites.",
+  "mcp": "official",
+  "mcp_note": "Help Scout provides an official read-only Model Context Protocol (MCP) server accessible at https://mcp.helpscout.net/mcp.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "Building a toolkit is ready today via the public REST APIs or the official MCP server, but API access requires a paid plan rather than a free tier.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+    "quote": "This is an HTTPS-only API and it uses OAuth 2.0 authorization, implementing Authorization Code and Client Credential flows."
+   },
+   {
+    "field": "auth",
+    "url": "https://developer.helpscout.com/docs-api/",
+    "quote": "Authentication is based on API keys. Each API key is associated with a Help Scout user. Results returned from various responses are based upon the role of the user to which the API key is tied. The API key is passed via HTTP Basic Authentication and goes in the username field. A dummy password, such as X, goes in the password field."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.helpscout.com/article/1140-mailbox-api",
+    "quote": "Each paid Help Scout plan has different levels of API access. ... The Free plan does not include access to the API or integrations."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.helpscout.com/mailbox-api/",
+    "quote": "Welcome to the second generation of our Inbox API. This is an HTTPS-only API, with OAuth 2 authentication and CORS support running at: https://api.helpscout.net/v2"
+   },
+   {
+    "field": "mcp",
+    "url": "https://articles.helpscout.com/blog/introducing-help-scout-mcp/",
+    "quote": "Today, we're bringing Help Scout's Model Context Protocol (MCP) server out of beta, making it generally available to all Help Scout customers."
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports",
+    "quote": "Help Scout MCP gives AI assistants secure, official access to Help Scout data. You can connect Claude, ChatGPT, Cursor, and your own internal AI tools directly to Help Scout to pull up conversations, customer details, mailbox data, and Docs content."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Help Scout API authentication developer documentation helpscout.com",
+  "Help Scout API access pricing plan requirements",
+  "Help Scout MCP server official"
+ ],
+ "picked": [
+  "https://developer.helpscout.com/",
+  "https://developer.helpscout.com/docs-api/",
+  "https://developer.helpscout.com/mailbox-api/overview/authentication",
+  "https://developer.helpscout.com/mailbox-api/",
+  "https://docs.helpscout.com/article/1140-mailbox-api",
+  "https://articles.helpscout.com/blog/introducing-help-scout-mcp/",
+  "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports"
+ ],
+ "read": [
+  "https://developer.helpscout.com/",
+  "https://developer.helpscout.com/docs-api/",
+  "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+  "https://developer.helpscout.com/mailbox-api/",
+  "https://docs.helpscout.com/article/1140-mailbox-api",
+  "https://articles.helpscout.com/blog/introducing-help-scout-mcp/",
+  "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports"
+ ]
+}

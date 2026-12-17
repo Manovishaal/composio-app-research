@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 4,
+  "name": "Attio",
+  "category": "CRM and Sales",
+  "hint": "attio.com"
+ },
+ "finding": {
+  "one_liner": "A customizable CRM platform providing a REST API, App SDK, and official MCP server for developer integrations and AI workflows.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Attio supports standard OAuth 2.0 and API keys for single workspaces, passing tokens via the Authorization Bearer header.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free plan and generate API keys or test apps instantly without cost.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers core CRM objects, standard objects, webhooks, and SQL querying, supported by an official Model Context Protocol (MCP) server.",
+  "mcp": "official",
+  "mcp_note": "Attio publishes an official hosted MCP server accessible at https://mcp.attio.com/mcp for AI tools.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Developers can sign up for a free account immediately, generate credentials or connect via MCP, and build integrations right away.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.attio.com/rest-api/guides/authentication",
+    "quote": "In order to make requests to the Attio REST API, you need to generate an access token. There are two ways to generate an access token: By implementing an OAuth 2.0 flow By generating an API key for your workspace"
+   },
+   {
+    "field": "access",
+    "url": "https://attio.com/pricing",
+    "quote": "Yes. The Free plan costs nothing for up to three users. It includes Ask Attio, automatic enrichment, workflows, and email and calendar sync, with up to 50,000 records and three objects."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.attio.com/rest-api/overview",
+    "quote": "Attio provides a public REST API which exchanges JSON over HTTPS. In this section, you will find guidance about working with the API."
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.attio.com/mcp/overview",
+    "quote": "Attio MCP is Attio’s hosted MCP server that gives AI tools secure access to your Attio workspace. It’s designed to work seamlessly with popular AI assistants like Claude, ChatGPT, Cursor, and more."
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.attio.com/docs/overview",
+    "quote": "The Attio Developer Platform consists of four parts: App SDK REST API MCP SQL"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Attio API authentication developer documentation attio.com",
+  "Attio API access pricing plan requirements",
+  "Attio MCP server official"
+ ],
+ "picked": [
+  "https://docs.attio.com/docs/overview",
+  "https://docs.attio.com/rest-api/overview",
+  "https://docs.attio.com/rest-api/guides/authentication",
+  "https://attio.com/platform/developers",
+  "https://attio.com/pricing",
+  "https://docs.attio.com/mcp/overview",
+  "https://attio.com/platform/mcp"
+ ],
+ "read": [
+  "https://docs.attio.com/docs/overview",
+  "https://docs.attio.com/rest-api/overview",
+  "https://docs.attio.com/rest-api/guides/authentication",
+  "https://attio.com/platform/developers",
+  "https://attio.com/pricing",
+  "https://docs.attio.com/mcp/overview",
+  "https://attio.com/platform/mcp"
+ ]
+}

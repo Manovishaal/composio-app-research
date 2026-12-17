@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 60,
+  "name": "Clay",
+  "category": "Data, SEO and Scraping",
+  "hint": "clay.com"
+ },
+ "finding": {
+  "one_liner": "Clay is a data enrichment and GTM automation platform that combines database searches, AI research agents, and custom workflows with developer APIs and MCP integrations.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "Every request to the Clay Public API must include a Clay API key in the clay-api-key header.",
+  "access": "self_serve_free",
+  "access_note": "Users can sign up for a free plan and create API keys directly from the dashboard or CLI.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The public API covers searching GTM data, running routines, reading table data, and working with audiences.",
+  "mcp": "official",
+  "mcp_note": "Clay provides an official MCP server enabling interaction with data providers, AI research agents, and user workflows.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for a free account, obtain an API key, and begin building immediately.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.clay.com/public-api/authentication",
+    "quote": "Every request to the Clay Public API must include a Clay API key in the clay-api-key header."
+   },
+   {
+    "field": "access",
+    "url": "https://www.clay.com/pricing",
+    "quote": "Start building in Clay for free. No strings attached."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.clay.com/",
+    "quote": "Use the developer platform to search Clay’s GTM data, run reusable Clay logic, read table data, and work with Audiences programmatically."
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.clay.com/guides/clay-mcp",
+    "quote": "Clay's MCP server uses it to expose 200+ data providers, AI research agents, and your team's prebuilt workflows inside ChatGPT, Claude, and Codex."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.clay.com/quickstart",
+    "quote": "Use the Public API to call Clay from your own applications and services — backend jobs, internal tools, queues, and product features."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Clay API authentication developer documentation clay.com",
+  "Clay API access pricing plan requirements",
+  "Clay MCP server official"
+ ],
+ "picked": [
+  "https://developers.clay.com/",
+  "https://developers.clay.com/public-api/authentication",
+  "https://developers.clay.com/quickstart",
+  "https://www.clay.com/pricing",
+  "https://www.clay.com/mcp",
+  "https://www.clay.com/guides/clay-mcp",
+  "https://university.clay.com/docs/http-api-integration-overview"
+ ],
+ "read": [
+  "https://developers.clay.com/",
+  "https://developers.clay.com/public-api/authentication",
+  "https://developers.clay.com/quickstart",
+  "https://www.clay.com/pricing",
+  "https://www.clay.com/mcp",
+  "https://www.clay.com/guides/clay-mcp",
+  "https://university.clay.com/docs/http-api-integration-overview"
+ ]
+}

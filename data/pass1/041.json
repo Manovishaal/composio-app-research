@@ -1,0 +1,76 @@
+{
+ "app": {
+  "id": 41,
+  "name": "Shopify",
+  "category": "Ecommerce",
+  "hint": "shopify.dev"
+ },
+ "finding": {
+  "one_liner": "Ecommerce platform providing GraphQL and REST APIs to manage store products, customers, and orders.",
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "APIs authenticate requests using tokens such as access tokens passed in the X-Shopify-Access-Token header.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up and create apps or development stores at no cost.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Shopify provides both the GraphQL Admin API and a legacy REST Admin API covering products, inventory, orders, and customers.",
+  "mcp": "official",
+  "mcp_note": "Shopify provides official developer resources and tools via MCP servers like the Dev MCP server.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "An AI toolkit can be built immediately using self-serve developer accounts and official GraphQL or REST APIs.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://shopify.dev/docs/api/usage/authentication",
+    "quote": "GraphQL Admin API | Your app, on behalf of a merchant | OAuth, usually token exchange | X-Shopify-Access-Token"
+   },
+   {
+    "field": "access",
+    "url": "https://shopify.dev/docs/api",
+    "quote": "The Dev Dashboard is where you create and manage apps, set up dev stores, and see how your app performs for merchants."
+   },
+   {
+    "field": "api",
+    "url": "https://shopify.dev/docs/api/admin-graphql/latest",
+    "quote": "The Admin API lets you build apps and integrations that extend and enhance the Shopify admin."
+   },
+   {
+    "field": "mcp",
+    "url": "https://shopify.dev/docs/api/ai-toolkit",
+    "quote": "If you prefer MCP, you can connect to Shopify's developer resources through the Dev MCP server."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Shopify API authentication developer documentation shopify.dev",
+  "Shopify API access pricing plan requirements",
+  "Shopify MCP server official"
+ ],
+ "picked": [
+  "https://shopify.dev/docs/api",
+  "https://shopify.dev/docs/api/usage/authentication",
+  "https://shopify.dev/docs/apps/build/authentication-authorization",
+  "https://shopify.dev/docs/api/admin-graphql/latest",
+  "https://shopify.dev/docs/api/admin-rest",
+  "https://shopify.dev/docs/api/ai-toolkit",
+  "https://shopify.dev/docs/apps/build/storefront-mcp"
+ ],
+ "read": [
+  "https://shopify.dev/docs/api",
+  "https://shopify.dev/docs/api/usage/authentication",
+  "https://shopify.dev/docs/apps/build/authentication-authorization",
+  "https://shopify.dev/docs/api/admin-graphql/latest",
+  "https://shopify.dev/docs/api/admin-rest",
+  "https://shopify.dev/docs/api/ai-toolkit",
+  "https://shopify.dev/docs/apps/build/storefront-mcp"
+ ]
+}

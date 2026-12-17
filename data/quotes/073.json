@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://linear.app/developers/graphql",
+   "quote": "The Linear API supports personal API keys and OAuth2 authentication.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://linear.app/pricing",
+   "quote": "Free $0 Free for everyone Unlimited members 2 teams 250 issues Agent platform Linear Agent Automations Get started Get started",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://linear.app/docs/api-and-webhooks",
+   "quote": "Linear’s public API is built using GraphQL. It’s the same API we use internally for developing our applications.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://linear.app/changelog/2025-05-01-mcp",
+   "quote": "Your AI models and agents can use our official MCP server to access your Linear data in a simple and secure way.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://linear.app/developers/graphql",
+   "quote": "Linear’s GraphQL endpoint is: https://api.linear.app/graphql",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 70,
+  "name": "Sentry",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "docs.sentry.io/api"
+ },
+ "finding": {
+  "one_liner": "Error tracking and application monitoring platform with a web API and official MCP server.",
+  "auth_methods": [
+   "oauth2",
+   "api_key",
+   "token",
+   "other"
+  ],
+  "auth_note": "Sentry supports auth tokens (internal integrations), user personal tokens, OAuth2 with authorization code and device flows, legacy API keys using HTTP Basic auth, and DSN authentication for specific endpoints.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free Developer plan with self-serve credentials and API access immediately.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Sentry web API provides broad programmatic access to manage account-level resources, organizations, teams, and data export.",
+  "mcp": "official",
+  "mcp_note": "Sentry provides an official MCP server hosted at mcp.sentry.dev and a local stdio option via the Sentry CLI.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Sentry provides a robust public REST API, self-serve free developer access, and an official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.sentry.io/api/auth/",
+    "quote": "Authentication tokens are passed using an auth header, and are used to authenticate as a user or organization account with the API."
+   },
+   {
+    "field": "auth",
+    "url": "https://docs.sentry.io/api/auth/",
+    "quote": "For third-party applications that need to access Sentry on behalf of users, Sentry supports OAuth2 with the authorization code grant type."
+   },
+   {
+    "field": "access",
+    "url": "https://sentry.io/pricing/",
+    "quote": "Developer\nFree\nFree\nFor solo devs working on small projects\nOne user\nError Monitoring and Tracing\nAlerts and notifications via email\n10 custom dashboards\nCLI and MCP access"
+   },
+   {
+    "field": "api",
+    "url": "https://docs.sentry.io/api/",
+    "quote": "The Sentry web API is used to access the Sentry platform programmatically. You can use the APIs to manage account-level resources, like organizations and teams, as well as manage and export data."
+   },
+   {
+    "field": "mcp",
+    "url": "https://mcp.sentry.dev/",
+    "quote": "Connects AI assistants to Sentry for searching errors, analyzing performance, triaging issues, reading documentation, and managing projects — all via the Model Context Protocol."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Sentry API authentication developer documentation docs.sentry.io/api",
+  "Sentry API access pricing plan requirements",
+  "Sentry MCP server official"
+ ],
+ "picked": [
+  "https://docs.sentry.io/api/",
+  "https://docs.sentry.io/api/auth/",
+  "https://docs.sentry.io/api/permissions/",
+  "https://docs.sentry.io/pricing/",
+  "https://sentry.io/pricing/",
+  "https://mcp.sentry.dev/",
+  "https://www.npmjs.com/package/@sentry/mcp-server"
+ ],
+ "read": [
+  "https://docs.sentry.io/api/",
+  "https://docs.sentry.io/api/auth/",
+  "https://docs.sentry.io/api/permissions/",
+  "https://docs.sentry.io/pricing/",
+  "https://sentry.io/pricing/",
+  "https://mcp.sentry.dev/"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 21,
+  "name": "Slack",
+  "category": "Communications and Messaging",
+  "hint": "slack.com"
+ },
+ "finding": {
+  "one_liner": "Slack provides messaging, collaboration, and agentic integrations through comprehensive Web, Events, and Model Context Protocol (MCP) APIs.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "Slack apps use OAuth 2.0 flows to obtain access tokens, which are then passed as Bearer tokens in the Authorization header.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a Slack account and create applications for free in the app management portal.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Web API supplies over 100 HTTP methods, complemented by Events, Admin, SCIM, and Model Context Protocol (MCP) servers.",
+  "mcp": "official",
+  "mcp_note": "Slack publishes an official MCP server supporting JSON-RPC 2.0 over Streamable HTTP.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can immediately sign up, register an app, and build toolkits using Slack's extensive APIs and official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.slack.dev/authentication/installing-with-oauth/",
+    "quote": "Slack apps are installed with a v2 OAuth 2.0 flow. Your app can act with its own identity instead of acting on behalf of users"
+   },
+   {
+    "field": "access",
+    "url": "https://api.slack.com/apps",
+    "quote": "You'll need to sign in to your Slack account to create an application."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.slack.dev/apis/",
+    "quote": "The Web API supplies a collection of HTTP methods that underpin the majority of Slack app functionality. With over 100 methods available"
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.slack.dev/ai/slack-mcp-server/",
+    "quote": "Transport protocol and endpoint Slack supports JSON-RPC 2.0 over Streamable HTTP. All requests should be sent to: https://mcp.slack.com/mcp"
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.slack.dev/ai/slack-mcp-server/",
+    "quote": "With the Slack MCP server, your integrated apps can search channels, send messages, and perform other Slack actions through MCP clients."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Slack API authentication developer documentation slack.com",
+  "Slack API access pricing plan requirements",
+  "Slack MCP server official"
+ ],
+ "picked": [
+  "https://docs.slack.dev/apis/",
+  "https://docs.slack.dev/authentication/",
+  "https://docs.slack.dev/authentication/installing-with-oauth/",
+  "https://api.slack.com/apps",
+  "https://docs.slack.dev/ai/slack-mcp-server/",
+  "https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack",
+  "https://slack.com/blog/news/mcp-real-time-search-api-now-available"
+ ],
+ "read": [
+  "https://docs.slack.dev/apis/",
+  "https://docs.slack.dev/authentication/",
+  "https://docs.slack.dev/authentication/installing-with-oauth/",
+  "https://api.slack.com/apps",
+  "https://docs.slack.dev/ai/slack-mcp-server/",
+  "https://slack.com/intl/en-in/help/articles/48855576908307-Guide-to-MCP-in-Slack",
+  "https://slack.com/intl/en-in/blog/news/mcp-real-time-search-api-now-available"
+ ]
+}

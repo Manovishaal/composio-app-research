@@ -1,0 +1,121 @@
+{
+ "app": {
+  "id": 17,
+  "name": "Plain",
+  "category": "Support and Helpdesk",
+  "hint": "plain.com"
+ },
+ "finding": {
+  "one_liner": "Plain is a B2B customer support platform and helpdesk with a GraphQL API and Model Context Protocol (MCP) server for AI agents.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "API calls use static API keys generated for machine users passed as a Bearer token. The MCP server authenticates via OAuth using your existing Plain account.",
+  "access": "self_serve_trial",
+  "access_note": "Every plan starts with a free trial lasting 7 days, and viewer seats are free.",
+  "api_types": [
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Plain itself is built on this same GraphQL API. This means that there are no limitations in what can be done via the API vs the UI.",
+  "mcp": "official",
+  "mcp_note": "The official Plain MCP server connects Claude, Cursor, ChatGPT, and other MCP clients to your Plain workspace with 400+ tools.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Developers can sign up for a free trial, create API keys or connect via the official MCP server, and use the broad GraphQL API immediately.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://plain.com/docs/graphql/introduction",
+    "quote": "Authorization: Bearer YOUR_TOKEN where the token is your API key."
+   },
+   {
+    "field": "access",
+    "url": "https://help.plain.com/article/pricing",
+    "quote": "Every plan starts with a free trial lasting 7 days, and the trial doesn't need a credit card."
+   },
+   {
+    "field": "api",
+    "url": "https://plain.com/docs/graphql/introduction",
+    "quote": "Plain itself is built on this same GraphQL API. This means that there are no limitations in what can be done via the API vs the UI."
+   },
+   {
+    "field": "mcp",
+    "url": "https://plain.com/docs/integrations/mcp-server",
+    "quote": "The Plain MCP server at https://mcp.plain.com/mcp lets tools like Claude, ChatGPT, and Cursor work with your support data directly."
+   },
+   {
+    "field": "verdict",
+    "url": "https://plain.com/docs/graphql/authentication",
+    "quote": "Go to Settings → Machine users & agents and click Add machine user. Pick API User and click Continue."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": "none"
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://plain.com/docs/graphql/introduction",
+   "quote": "Authorization: Bearer YOUR_TOKEN where the token is your API key.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://help.plain.com/article/pricing",
+   "quote": "Every plan starts with a free trial lasting 7 days, and the trial doesn't need a credit card.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://plain.com/docs/graphql/introduction",
+   "quote": "Plain itself is built on this same GraphQL API. This means that there are no limitations in what can be done via the API vs the UI.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://plain.com/docs/integrations/mcp-server",
+   "quote": "The Plain MCP server at https://mcp.plain.com/mcp lets tools like Claude, ChatGPT, and Cursor work with your support data directly.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://plain.com/docs/graphql/authentication",
+   "quote": "Go to Settings → Machine users & agents and click Add machine user. Pick API User and click Continue.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "access",
+     "by": "trial check",
+     "problem": "access is 'self_serve_free' but the notes or quotes mention a trial. Keep it only if a page shows a free plan, developer account or sandbox that includes API access after the trial ends. Otherwise it is 'self_serve_trial'."
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [
+  "access",
+  "api_types"
+ ],
+ "critic_read": [
+  "https://plain.com/blog/api-first-support-platforms",
+  "https://apis.io/providers/plain/",
+  "https://shopify.dev/docs/apps/launch/protected-customer-data",
+  "https://support.splose.com/en/articles/15095945-how-can-i-access-and-use-the-splose-api-and-what-are-the-restrictions-during-the-trial-period"
+ ]
+}

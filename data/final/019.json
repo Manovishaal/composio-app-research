@@ -1,0 +1,144 @@
+{
+ "app": {
+  "id": 19,
+  "name": "Gorgias",
+  "category": "Support and Helpdesk",
+  "hint": "gorgias.com"
+ },
+ "finding": {
+  "one_liner": "Gorgias is an ecommerce helpdesk and customer support platform featuring a REST API and an official MCP server.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Gorgias uses static API keys sent as the password in HTTP Basic Authentication for direct calls, and OAuth2 for public apps.",
+  "access": "self_serve_free",
+  "access_note": "API access is included on every plan and credentials can be generated directly from the Gorgias helpdesk settings.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers core helpdesk objects including tickets, customers, events, macros, rules, statistics, and users.",
+  "mcp": "official",
+  "mcp_note": "Gorgias provides an official Model Context Protocol (MCP) server that connects your helpdesk to AI assistants like Claude and ChatGPT.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using self-serve API keys or OAuth2 without requiring any reviews or paid plan upgrades.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.gorgias.com/en-US/rest-api-208286",
+    "quote": "To authenticate API requests, Gorgias uses HTTP Basic Authentication with three pieces of information: your base API URL, your email address, and an API key."
+   },
+   {
+    "field": "access",
+    "url": "https://help.gladly.com/docs/set-up-the-gladly-ai-gorgias-integration",
+    "quote": "Gorgias requires any paid plan (Starter or above) to enable this integration. API access is included on every plan."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.gorgias.com/en-US/rest-api-208286",
+    "quote": "The Gorgias REST API lets you read and write data in your helpdesk programmatically."
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546",
+    "quote": "The Gorgias MCP lets you work with your Gorgias helpdesk using an AI assistant, like Claude or ChatGPT."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.gorgias.com/",
+    "quote": "Building a private app? Skip to step 2."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.gorgias.com/en-US/rest-api-208286",
+   "quote": "To authenticate API requests, Gorgias uses HTTP Basic Authentication with three pieces of information: your base API URL, your email address, and an API key.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://help.gladly.com/docs/set-up-the-gladly-ai-gorgias-integration",
+   "quote": "Gorgias requires any paid plan (Starter or above) to enable this integration. API access is included on every plan.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.gorgias.com/en-US/rest-api-208286",
+   "quote": "The Gorgias REST API lets you read and write data in your helpdesk programmatically.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546",
+   "quote": "The Gorgias MCP lets you work with your Gorgias helpdesk using an AI assistant, like Claude or ChatGPT.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.gorgias.com/",
+   "quote": "Building a private app? Skip to step 2.",
+   "status": "found",
+   "via": "browser"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "api",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://developers.gorgias.com/reference/limitations : The Gorgias REST API lets you read and write data in your helpdesk programmatically."
+    },
+    {
+     "field": "auth",
+     "problem": "The researcher missed 'oauth2' as a direct credential authentication method for apps calling the API, and incorrectly stated HTTP Basic uses an email and API key (the API key is sent as the password in a Basic auth header, but the auth method itself is static 'api_key' / Basic is not a separate credential type per definitions).",
+     "by": "critic"
+    },
+    {
+     "field": "access",
+     "problem": "The researcher listed 'self_serve_free', but Gorgias requires a paid helpdesk plan to use the helpdesk and access API features (as documented on https://docs.gorgias.com/en-US/rest-api-208286: 'Available on all Helpdesk plans' and https://www.gorgias.com/pricing which shows paid plans). Therefore, the correct access gate is 'paid_plan'.",
+     "by": "critic"
+    },
+    {
+     "field": "verdict",
+     "problem": "The verdict should be 'ready_with_friction' because API access requires a paid Gorgias plan, and public apps require admin/partner review ('admin_approval').",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "access",
+     "problem": "The help page 'Access your Gorgias REST API credentials' states that API access is available on all Helpdesk plans, including free or trial states if applicable, and the Gladly documentation confirms 'API access is included on every plan', meaning the access level is self_serve_free rather than paid_plan.",
+     "by": "critic"
+    },
+    {
+     "field": "verdict",
+     "problem": "The verdict should be ready rather than ready_with_friction because private integrations and direct REST API usage via self-serve API keys require no review or paid plan gates to begin building.",
+     "by": "critic"
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://developers.gorgias.com/docs/building-a-high-quality-gorgias-app",
+  "https://help.gladly.com/docs/set-up-the-gladly-ai-gorgias-integration",
+  "https://www.ringly.io/blog/gorgias-developer",
+  "https://nexplora.ai/integrations/gorgias"
+ ]
+}

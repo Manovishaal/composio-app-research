@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+   "quote": "Our implementation of grant types and access tokens follows OAuth 2.0 specifications. To learn more about OAuth and grant types, see the OAuth 2.0 Authorization Framework RFC.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.pinterest.com/docs/key-concepts/access-tiers/",
+   "quote": "If approved for API use, your app receives Trial access, which is best for exploring our API features.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.pinterest.com/docs/api/v5/introduction/",
+   "quote": "The Pinterest API significantly increases the scope of what is possible for you to create as a site or application developer.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.pinterest.com/about-pinterest-mcp/",
+   "quote": "Model Context Protocol (MCP) is an open standard that enables AI assistants to connect directly with external services. The Pinterest MCP Server brings Pinterest data into the AI tools you already use",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

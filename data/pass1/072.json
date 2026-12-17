@@ -1,0 +1,85 @@
+{
+ "app": {
+  "id": 72,
+  "name": "Airtable",
+  "category": "Productivity and Project Management",
+  "hint": "airtable.com/developers"
+ },
+ "finding": {
+  "one_liner": "Airtable is a cloud collaboration and spreadsheet-database hybrid platform that provides a robust REST API and an official MCP server for AI tools.",
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "Airtable supports both OAuth 2.0 flows and static personal access tokens passed via the Authorization: Bearer header.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free Airtable account and instantly create personal access tokens or register OAuth apps without cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers bases, tables, records, fields, comments, webhooks, and enterprise administration endpoints.",
+  "mcp": "official",
+  "mcp_note": "Airtable provides an official MCP server supporting tools for record manipulation, base creation, schema updates, and automations.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using self-serve credentials and the official MCP server or REST API.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://airtable.com/developers/web/guides/personal-access-tokens",
+    "quote": "Personal access tokens should be passed with your API requests as a Authorization: Bearer header."
+   },
+   {
+    "field": "auth",
+    "url": "https://airtable.com/developers/agents/mcp/getting-started",
+    "quote": "Our MCP server supports two authentication methods: OAuth (recommended for end-user connections) and Personal Access Tokens"
+   },
+   {
+    "field": "access",
+    "url": "https://airtable.com/pricing",
+    "quote": "Our Free plan is available to teams for no charge and provides the key building blocks to help you build applications."
+   },
+   {
+    "field": "api",
+    "url": "https://airtable.com/developers/web/api/introduction",
+    "quote": "The Airtable API can be used to integrate your data in Airtable with any external system. The API closely follows REST semantics, uses JSON to encode objects"
+   },
+   {
+    "field": "mcp",
+    "url": "https://airtable.com/developers/agents/mcp/getting-started",
+    "quote": "Airtable's MCP server lets you connect AI tools directly to your Airtable bases. This integration allows you to ask questions about your data, create and update records"
+   },
+   {
+    "field": "verdict",
+    "url": "https://airtable.com/developers/agents/mcp/getting-started",
+    "quote": "The server is available to all users on all plans."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Airtable API authentication developer documentation airtable.com/developers",
+  "Airtable API access pricing plan requirements",
+  "Airtable MCP server official"
+ ],
+ "picked": [
+  "https://airtable.com/developers/web/api/introduction",
+  "https://airtable.com/developers/web/guides/personal-access-tokens",
+  "https://airtable.com/developers/web/guides/oauth-integrations",
+  "https://support.airtable.com/articles/2277136852-airtable-plans-overview",
+  "https://airtable.com/pricing",
+  "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server",
+  "https://airtable.com/developers/agents/mcp/getting-started"
+ ],
+ "read": [
+  "https://airtable.com/developers/web/api/introduction",
+  "https://airtable.com/developers/web/guides/personal-access-tokens",
+  "https://airtable.com/developers/web/guides/oauth-integrations",
+  "https://support.airtable.com/articles/2277136852-airtable-plans-overview",
+  "https://airtable.com/pricing",
+  "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server",
+  "https://airtable.com/developers/agents/mcp/getting-started"
+ ]
+}

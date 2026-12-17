@@ -1,0 +1,82 @@
+{
+ "app": {
+  "id": 76,
+  "name": "Monday.com",
+  "category": "Productivity and Project Management",
+  "hint": "developer.monday.com"
+ },
+ "finding": {
+  "one_liner": "Monday.com provides a flexible GraphQL API and Model Context Protocol (MCP) server for managing projects, boards, items, and workflows.",
+  "auth_methods": [
+   "oauth2",
+   "api_key",
+   "token"
+  ],
+  "auth_note": "Requests authenticate via personal V2 API tokens, short-lived tokens, or OAuth 2.1 access tokens passed in the Authorization header.",
+  "access": "self_serve_free",
+  "access_note": "Developers can create a free developer account to get an API token and start testing.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The platform API is built with GraphQL and supports boards, items, column values, users, workspaces, and more.",
+  "mcp": "official",
+  "mcp_note": "Monday.com maintains an official MCP server and a hosted MCP service providing over 60 tools.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can immediately sign up for a free developer account, obtain a token or use the official MCP server, and build toolkits today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.monday.com/api-reference/docs/authentication",
+    "quote": "The monday.com platform API utilizes personal V2 API tokens to authenticate requests and identify the user making the call."
+   },
+   {
+    "field": "access",
+    "url": "https://developer.monday.com/api-reference/docs/authentication",
+    "quote": "If you don't have a monday.com account yet, create a free developer account to get an API token and start testing."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.monday.com/api-reference/docs/basics",
+    "quote": "The monday GraphQL API is part of the monday apps framework. It is an application layer that allows apps to read and update data inside a monday.com account. It supports operations boards, items, column values, users, workspaces, and more."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/mondaycom/mcp",
+    "quote": "This repository, maintained by the monday.com AI team, provides a comprehensive set of tools for AI agent developers who want to integrate with monday.com."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developer.monday.com/api-reference/docs/authentication",
+    "quote": "If you don't have a monday.com account yet, create a free developer account to get an API token and start testing."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Monday.com API authentication developer documentation developer.monday.com",
+  "Monday.com API access pricing plan requirements",
+  "Monday.com MCP server official"
+ ],
+ "picked": [
+  "https://developer.monday.com/api-reference/docs/authentication",
+  "https://developer.monday.com/apps/docs/choosing-auth",
+  "https://developer.monday.com/api-reference/docs/basics",
+  "https://developer.monday.com/api-reference/docs/introduction-to-graphql",
+  "https://github.com/mondaycom/mcp",
+  "https://support.monday.com/hc/en-us/articles/28588158981266-Get-started-with-monday-MCP",
+  "https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp"
+ ],
+ "read": [
+  "https://developer.monday.com/api-reference/docs/authentication",
+  "https://developer.monday.com/apps/docs/choosing-auth",
+  "https://developer.monday.com/api-reference/docs/basics",
+  "https://developer.monday.com/api-reference/docs/introduction-to-graphql",
+  "https://github.com/mondaycom/mcp",
+  "https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp",
+  "https://developer.monday.com"
+ ]
+}

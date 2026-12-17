@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.asana.com/docs/authentication",
+   "quote": "Asana’s API has several options for authenticating. The purpose of your app, who uses it, and its features will dictate the method of auth that’s best for your app.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.asana.com/docs/oauth",
+   "quote": "Applications can be created from the developer console (i.e., \"My apps\")",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.asana.com/reference/rest-api-reference",
+   "quote": "The Asana API is a RESTful interface with predictable resource-oriented URLs, accepts JSON or form-encoded requests, returns JSON, and uses standard HTTP features",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.asana.com/docs/using-asanas-mcp-server",
+   "quote": "Asana offers a Model Context Protocol (MCP) server that allows AI assistants and other applications to access the Asana Work Graph.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.asana.com/docs/integrating-with-asanas-mcp-server",
+   "quote": "This guide walks you through connecting your MCP client to the official Asana MCP server. You'll create an OAuth app in the Asana developer console and use it to authenticate your MCP client.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "api",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://developers.asana.com/reference/rest-api-reference : The Asana API is a RESTful interface with predictable resource-oriented URLs, accepts JSON or form-encoded requests, returns JSON, and uses standard HTTP features"
+  }
+ ]
+}

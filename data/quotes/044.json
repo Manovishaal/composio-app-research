@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+   "quote": "Both the Admin and Shopper APIs are authorized using an access token in the form of a JSON Web Token (JWT).",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.salesforce.com/commerce/pricing/",
+   "quote": "Commerce Cloud B2C Premium For businesses selling to consumers. Contact for pricing",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developer.salesforce.com/docs/commerce/commerce-api/references/about-commerce-api/about.html",
+   "quote": "Use B2C Commerce API (also known as Salesforce Commerce API or SCAPI) to build headless commerce experiences.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/agentic-mcp-shopper-tools-quick-start.html",
+   "quote": "That’s why we built the B2C Commerce Model Context Protocol (MCP) Service, focusing on the most important users: your shoppers.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/agentic-mcp-shopper-tools-quick-start.html",
+   "quote": "To participate in the pilot program: Onboard to SLAS and use the B2C Commerce API (SCAPI). Contact your Salesforce account executive.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

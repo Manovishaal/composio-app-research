@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 27,
+  "name": "Telegram",
+  "category": "Communications and Messaging",
+  "hint": "core.telegram.org"
+ },
+ "finding": {
+  "one_liner": "Telegram offers robust messaging, bot, gateway, and MTProto APIs to build clients, bots, and integrations.",
+  "auth_methods": [
+   "api_key",
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "Depending on the specific Telegram API used, authentication is handled via Bot tokens, Gateway access tokens, or MTProto user session keys and OIDC/OAuth2 login flows.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for Telegram and obtain API credentials or create bots free of charge.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The APIs cover bot management, gateways, MTProto client features, user authorization, and login services.",
+  "mcp": "community",
+  "mcp_note": "A community-built MCP server bridges Telegram via MTProto to AI assistants.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Toolkits can be built today using self-serve credentials and community or official API documentation.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://core.telegram.org/gateway/api",
+    "quote": "The token must be passed in every request in one of two ways: in the HTTP header: Authorization: Bearer <token>"
+   },
+   {
+    "field": "access",
+    "url": "https://core.telegram.org/",
+    "quote": "We offer three kinds of APIs for developers. The Bot API allows you to easily create programs that use Telegram messages for an interface. The Telegram API and TDLib allow you to build your own customized Telegram clients. You are welcome to use both APIs free of charge."
+   },
+   {
+    "field": "api",
+    "url": "https://core.telegram.org/",
+    "quote": "We communicate with this server via a simple HTTPS interface that offers a simplified version of the Telegram API."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/sparfenyuk/mcp-telegram",
+    "quote": "MCP server to work with Telegram through MTProto"
+   },
+   {
+    "field": "verdict",
+    "url": "https://core.telegram.org/api/obtaining_api_id",
+    "quote": "We welcome all developers to use our API and source code to create Telegram-like messaging applications on our platform free of charge."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Telegram API authentication developer documentation core.telegram.org",
+  "Telegram API access pricing plan requirements",
+  "Telegram MCP server official"
+ ],
+ "picked": [
+  "https://core.telegram.org/",
+  "https://core.telegram.org/api/obtaining_api_id",
+  "https://core.telegram.org/bots/api",
+  "https://core.telegram.org/bots/telegram-login",
+  "https://core.telegram.org/gateway/api",
+  "https://core.telegram.org/api/auth",
+  "https://github.com/sparfenyuk/mcp-telegram"
+ ],
+ "read": [
+  "https://core.telegram.org/",
+  "https://core.telegram.org/api/obtaining_api_id",
+  "https://core.telegram.org/bots/api",
+  "https://core.telegram.org/bots/telegram-login",
+  "https://core.telegram.org/gateway/api",
+  "https://core.telegram.org/api/auth",
+  "https://github.com/sparfenyuk/mcp-telegram"
+ ]
+}

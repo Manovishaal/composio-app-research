@@ -1,0 +1,77 @@
+{
+ "app": {
+  "id": 81,
+  "name": "Stripe",
+  "category": "Finance and Fintech",
+  "hint": "stripe.com/docs/api"
+ },
+ "finding": {
+  "one_liner": "Financial infrastructure platform for payment processing, billing, and global commerce APIs.",
+  "auth_methods": [
+   "api_key",
+   "basic",
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "The Stripe API authenticates requests using HTTP Basic Auth with your API key as the username, or via Bearer auth, and supports OAuth and agent API keys for MCP.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account and instantly create test mode API keys at no cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Stripe API is organized around REST, accepting form-encoded request bodies and returning JSON responses.",
+  "mcp": "official",
+  "mcp_note": "Stripe provides an official Model Context Protocol (MCP) server that exposes tools for searching documentation, reading/writing API data, and managing resources.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for free, get sandbox API keys immediately, and use both the REST API and the official MCP server today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.stripe.com/api/authentication",
+    "quote": "The Stripe API authenticates requests using HTTP Basic Auth. Provide your API key as the basic auth username value."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.stripe.com/api",
+    "quote": "You can use the Stripe API in sandboxes without affecting your live data or interacting with banking networks. The API key that you use to authenticate the request determines whether the request runs in live mode or in a sandbox."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.stripe.com/api",
+    "quote": "The Stripe API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses"
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.stripe.com/mcp",
+    "quote": "The Stripe Model Context Protocol (MCP) server provides tools that AI agents can use to interact with the Stripe API and search the Stripe knowledge base"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Stripe API authentication developer documentation stripe.com/docs/api",
+  "Stripe API access pricing plan requirements",
+  "Stripe MCP server official"
+ ],
+ "picked": [
+  "https://docs.stripe.com/api",
+  "https://docs.stripe.com/api/authentication",
+  "https://docs.stripe.com/keys",
+  "https://stripe.com/pricing",
+  "https://docs.stripe.com/mcp",
+  "https://docs.stripe.com/projects/mcp",
+  "https://marketplace.stripe.com/apps/mcp-claude-code"
+ ],
+ "read": [
+  "https://docs.stripe.com/api",
+  "https://docs.stripe.com/api/authentication",
+  "https://docs.stripe.com/keys",
+  "https://stripe.com/in/pricing",
+  "https://docs.stripe.com/mcp",
+  "https://docs.stripe.com/projects/mcp",
+  "https://marketplace.stripe.com/apps/mcp-claude-code"
+ ]
+}

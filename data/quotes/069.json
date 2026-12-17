@@ -1,0 +1,51 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.datadoghq.com/api/latest/",
+   "quote": "Authenticate to the API with an API key using the header DD-API-KEY. For some endpoints, you also need an Application key, which uses the header DD-APPLICATION-KEY.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.datadoghq.com/pricing/",
+   "quote": "When your free trial ends, you can choose to upgrade to a paid plan or move to the Free tier. On the Free tier, you get up to five Basic hosts with 1-day metric retention, at no cost.",
+   "status": "unreachable",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.datadoghq.com/api/latest/",
+   "quote": "The Datadog API is an HTTP REST API. The API uses resource-oriented URLs to call the API, uses status codes to indicate the success or failure of requests, returns JSON from all requests",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/datadog-labs/mcp-server",
+   "quote": "Official Datadog MCP Server · Datadog's managed MCP server connects your AI agents to Datadog's observability tools and data.",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "verdict",
+   "url": "https://github.com/datadog-labs/mcp-server",
+   "quote": "claude mcp add --transport http datadog https://mcp.datadoghq.com/v1/mcp",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "access",
+   "by": "quote check",
+   "problem": "Quote could not be checked: the page did not load. https://docs.datadoghq.com/pricing/ : When your free trial ends, you can choose to upgrade to a paid plan or move to the Free tier. On the Free tier, you get up to five Basic hosts with 1-day metric retention, at no cost."
+  },
+  {
+   "field": "mcp",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://github.com/datadog-labs/mcp-server : Official Datadog MCP Server · Datadog's managed MCP server connects your AI agents to Datadog's observability tools and data."
+  }
+ ]
+}

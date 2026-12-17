@@ -1,0 +1,85 @@
+{
+ "app": {
+  "id": 3,
+  "name": "Pipedrive",
+  "category": "CRM and Sales",
+  "hint": "pipedrive.com"
+ },
+ "finding": {
+  "one_liner": "Pipedrive is a web-based sales CRM with a REST API and an official MCP server for AI integrations.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "API token can be found under settings and provided in the x-api-token header, or OAuth 2.0 can be used for public apps.",
+  "access": "self_serve_free",
+  "access_note": "Every Pipedrive plan comes with free API access and an API token.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers core product functionality including deals, leads, organizations, and activities.",
+  "mcp": "official",
+  "mcp_note": "Pipedrive provides an official MCP server that connects AI assistants like ChatGPT and Claude directly to the CRM.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can get self-serve credentials instantly and build integrations or use the official MCP server today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+    "quote": "The API token must be provided in the x-api-token header for all requests"
+   },
+   {
+    "field": "auth",
+    "url": "https://developers.pipedrive.com/docs/api/v1/Oauth",
+    "quote": "Using OAuth 2.0 is necessary for developing apps that are available in the Pipedrive Marketplace."
+   },
+   {
+    "field": "access",
+    "url": "https://www.pipedrive.com/en/features/crm-api",
+    "quote": "Every Pipedrive plan comes with an API token that gives you access to our RESTful API for free."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.pipedrive.com/docs/api/v1",
+    "quote": "This reference helps you implement the RESTful Pipedrive API. This API uses a JSON format for output"
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.pipedrive.com/en/features/mcp-server",
+    "quote": "An official, reliable and fully supported connection built and maintained by Pipedrive."
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.pipedrive.com/en/features/crm-api",
+    "quote": "Every Pipedrive plan comes with an API token that gives you access to our RESTful API for free."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Pipedrive API authentication developer documentation pipedrive.com",
+  "Pipedrive API access pricing plan requirements",
+  "Pipedrive MCP server official"
+ ],
+ "picked": [
+  "https://developers.pipedrive.com/docs/api/v1",
+  "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+  "https://support.pipedrive.com/en/article/how-can-i-find-my-personal-api-key",
+  "https://developers.pipedrive.com/docs/api/v1/Oauth",
+  "https://www.pipedrive.com/en/features/crm-api",
+  "https://www.pipedrive.com/en/features/mcp-server",
+  "https://support.pipedrive.com/en/article/mcp-claude"
+ ],
+ "read": [
+  "https://developers.pipedrive.com/docs/api/v1",
+  "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+  "https://support.pipedrive.com/en/article/how-can-i-find-my-personal-api-key",
+  "https://developers.pipedrive.com/docs/api/v1/Oauth",
+  "https://www.pipedrive.com/en/features/crm-api",
+  "https://www.pipedrive.com/en/features/mcp-server",
+  "https://support.pipedrive.com/en/article/mcp-claude"
+ ]
+}

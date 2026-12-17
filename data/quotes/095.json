@@ -1,0 +1,66 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.api.reducto.ai/quickstart",
+   "quote": "curl -X POST \"https://platform.reducto.ai/parse\" \\\n-H \"Authorization: Bearer $REDUCTO_API_KEY\" \\\n-H \"Content-Type: application/json\" \\\n-d '{\"input\":\"https://cdn.reducto.ai/samples/fidelity-example.pdf\",\"settings\":{\"model\":\"r-1\"}}'",
+   "status": "unreachable",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.api.reducto.ai/quickstart",
+   "quote": "Create a Reducto account\nSign up for a free account without leaving the docs.",
+   "status": "unreachable",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.api.reducto.ai/",
+   "quote": "Reducto API\nFor developers building automated pipelines. Available in Python, Node.js, Go, and REST, with Studio for visual pipeline building.\n/parse\n/extract\n/split\n/classify\n/edit",
+   "status": "unreachable",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.api.reducto.ai/mcp-server",
+   "quote": "The Reducto MCP server gives AI agents Reducto as tools: Parse, Extract, Split, Classify, and Edit on documents, search over these docs, and Workflows and Evaluations when your organization has them. Reducto hosts the server, and you sign in once with your Reducto account.",
+   "status": "unreachable",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://reducto.ai/",
+   "quote": "Try for free\nMake your first API call in minutes.",
+   "status": "not_found",
+   "via": "browser"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "by": "quote check",
+   "problem": "Quote could not be checked: the page did not load. https://docs.api.reducto.ai/quickstart : curl -X POST \"https://platform.reducto.ai/parse\" \\\n-H \"Authorization: Bearer $REDUCTO_API_KEY\" \\\n-H \"Content-Type: application/json\" \\\n-d '{\"input\":\"https://cdn.reducto.ai/samples/fidelity-example.pdf\",\"settings\":{\"model\":\"r-1\"}}'"
+  },
+  {
+   "field": "access",
+   "by": "quote check",
+   "problem": "Quote could not be checked: the page did not load. https://docs.api.reducto.ai/quickstart : Create a Reducto account\nSign up for a free account without leaving the docs."
+  },
+  {
+   "field": "api",
+   "by": "quote check",
+   "problem": "Quote could not be checked: the page did not load. https://docs.api.reducto.ai/ : Reducto API\nFor developers building automated pipelines. Available in Python, Node.js, Go, and REST, with Studio for visual pipeline building.\n/parse\n/extract\n/split\n/classify\n/edit"
+  },
+  {
+   "field": "mcp",
+   "by": "quote check",
+   "problem": "Quote could not be checked: the page did not load. https://docs.api.reducto.ai/mcp-server : The Reducto MCP server gives AI agents Reducto as tools: Parse, Extract, Split, Classify, and Edit on documents, search over these docs, and Workflows and Evaluations when your organization has them. Reducto hosts the server, and you sign in once with your Reducto account."
+  },
+  {
+   "field": "verdict",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://reducto.ai/ : Try for free\nMake your first API call in minutes."
+  }
+ ]
+}

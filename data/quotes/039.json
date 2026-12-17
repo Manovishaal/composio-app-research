@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.facebook.com/documentation/threads/get-started",
+   "quote": "API authentication is handled by Threads user access tokens that conform to the OAuth 2.0 protocol.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.facebook.com/documentation/threads/get-started",
+   "quote": "A Meta app created with the Threads use case.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.facebook.com/documentation/threads",
+   "quote": "Use the Threads API to create and publish posts, retrieve media and profiles, moderate replies, and access insights.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/quinnjr/threads-mcp",
+   "quote": "Production-ready Model Context Protocol server for Threads.com API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.facebook.com/documentation/threads/get-started",
+   "quote": "To access the Threads API, create an app and pick the Threads use case.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

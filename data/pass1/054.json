@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 54,
+  "name": "MrScraper",
+  "category": "Data, SEO and Scraping",
+  "hint": "docs.mrscraper.com"
+ },
+ "finding": {
+  "one_liner": "MrScraper provides AI-powered web scraping, screenshots, Markdown, brand analysis, JSON extraction, and web search via a REST API and MCP server.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "The API uses API token authentication via the x-api-token header, or Authorization Bearer header for marketplace endpoints. The MCP server supports OAuth 2.1 browser sign-in or an API key fallback.",
+  "access": "self_serve_free",
+  "access_note": "New accounts start with a 7-day free trial or free tier tokens and can create API tokens directly in the dashboard.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers web search, scraper APIs for HTML/Markdown/screenshots/brand/JSON data, and platform workflows.",
+  "mcp": "official",
+  "mcp_note": "An official MrScraper MCP server exists and exposes web retrieval, search, and account status.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up immediately, get an API token or connect via OAuth, and start building toolkits right away.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.mrscraper.com/docs/api/authentication",
+    "quote": "The MrScraper API uses API token authentication to secure all endpoints. Every request must include a valid API token in the HTTP request headers."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.mrscraper.com/docs/api/authentication",
+    "quote": "API tokens are managed directly from your MrScraper dashboard. Sign in to your MrScraper Dashboard. Click your profile icon in the top-right corner and select API Tokens"
+   },
+   {
+    "field": "api",
+    "url": "https://docs.mrscraper.com/docs/api/overview",
+    "quote": "The MrScraper API provides a powerful and flexible way to programmatically scrape web pages and retrieve structured data. Built on REST principles"
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.mrscraper.com/docs/getting-started/mcp-server",
+    "quote": "MrScraper MCP is the official Model Context Protocol server for MrScraper. It connects AI clients to web page retrieval, web search, and your account usage."
+   },
+   {
+    "field": "verdict",
+    "url": "https://mrscraper.com/pricing",
+    "quote": "New accounts start with a 7-day free trial and 1,000 tokens. A card is required to start. Your plan is charged when the 1,000 trial tokens run out or on day 7, whichever comes first"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "MrScraper API authentication developer documentation docs.mrscraper.com",
+  "MrScraper API access pricing plan requirements",
+  "MrScraper MCP server official"
+ ],
+ "picked": [
+  "https://docs.mrscraper.com/docs/api/authentication",
+  "https://docs.mrscraper.com/docs/api/overview",
+  "https://docs.mrscraper.com/docs/getting-started/api-token",
+  "https://mrscraper.com/pricing",
+  "https://docs.mrscraper.com/docs/getting-started/billing",
+  "https://docs.mrscraper.com/docs/getting-started/mcp-server",
+  "https://github.com/mrscraper-com/mrscraper-mcp"
+ ],
+ "read": [
+  "https://docs.mrscraper.com/docs/api/authentication",
+  "https://docs.mrscraper.com/docs/api/overview",
+  "https://docs.mrscraper.com/docs/getting-started/api-token",
+  "https://mrscraper.com/pricing",
+  "https://docs.mrscraper.com/docs/getting-started/billing",
+  "https://docs.mrscraper.com/docs/getting-started/mcp-server",
+  "https://github.com/mrscraper-com/mrscraper-mcp"
+ ]
+}

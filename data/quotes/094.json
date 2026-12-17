@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://github.com/Consensus-NLP/consensus-mcp",
+   "quote": "Point it at https://mcp.consensus.app/mcp and sign in with OAuth, or send an API key as a Bearer token: Authorization: Bearer YOUR_API_KEY",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://consensus.app/home/api/",
+   "quote": "The same index, filters and research agent behind Consensus. Included on every paid plan, and Deep includes 5x the usage of Pro.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://consensus.app/home/api/",
+   "quote": "Building your own application, RAG pipeline or agent? The same search is available as a REST API at api.consensus.app/v1/search, with a Threads API for the research agent.",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/Consensus-NLP/consensus-mcp",
+   "quote": "Official Consensus MCP server. Semantic search over 400M+ research papers, including all of PubMed, for Claude, ChatGPT, Cursor and any MCP client.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://consensus.app/home/api/",
+   "quote": "Ready to Build? Start building with peer-reviewed research today. Create API key",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "api",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://consensus.app/home/api/ : Building your own application, RAG pipeline or agent? The same search is available as a REST API at api.consensus.app/v1/search, with a Threads API for the research agent."
+  }
+ ]
+}

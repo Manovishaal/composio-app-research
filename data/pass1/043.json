@@ -1,0 +1,74 @@
+{
+ "app": {
+  "id": 43,
+  "name": "BigCommerce",
+  "category": "Ecommerce",
+  "hint": "developer.bigcommerce.com"
+ },
+ "finding": {
+  "one_liner": "BigCommerce offers a comprehensive ecommerce platform with REST and GraphQL APIs for store management, storefronts, and B2B operations, plus native Model Context Protocol support.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Most REST and GraphQL Admin APIs authenticate using an X-Auth-Token header containing an API account access token, while Store Management MCP uses OAuth 2.1 with PKCE.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free trial sandbox store and generate API credentials directly within the store control panel.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The APIs cover store catalog, orders, customers, checkouts, payments, storefront data, and account management.",
+  "mcp": "official",
+  "mcp_note": "BigCommerce provides official MCP servers including Storefront MCP, WebMCP, and Store Management MCP.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can immediately sign up for a free sandbox, generate credentials, and build integrations or toolkits today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.bigcommerce.com/developer/docs/overview/quick-start",
+    "quote": "Send requests to https://api.bigcommerce.com/stores/{{STORE_HASH}}/v3/catalog/products and authenticate with an X-Auth-Token header."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.bigcommerce.com/developer/docs/overview/quick-start",
+    "quote": "Sign up for a free BigCommerce trial store to test API calls and build integrations without affecting live data."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.bigcommerce.com/developer/api-reference/about-our-apis",
+    "quote": "The Admin REST APIs are server-side APIs that let you act as a store administrator: manage the catalog, orders, customers, content, store settings, and payments."
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.bigcommerce.com/developer/api-reference/mcp/overview",
+    "quote": "BigCommerce supports MCP in three ways. Each one serves a different kind of agent and acts with a different level of access."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "BigCommerce API authentication developer documentation developer.bigcommerce.com",
+  "BigCommerce API access pricing plan requirements",
+  "BigCommerce MCP server official"
+ ],
+ "picked": [
+  "https://docs.bigcommerce.com/developer/docs/overview/quick-start",
+  "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+  "https://docs.bigcommerce.com/developer/api-reference/about-our-apis",
+  "https://www.bigcommerce.com/pricing/",
+  "https://docs.bigcommerce.com/developer/api-reference/mcp/overview",
+  "https://www.bigcommerce.com/blog/storefront-mcp/",
+  "https://docs.bigcommerce.com/developer/docs/ai-agent-setup"
+ ],
+ "read": [
+  "https://docs.bigcommerce.com/developer/docs/overview/quick-start",
+  "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+  "https://docs.bigcommerce.com/developer/api-reference/about-our-apis",
+  "https://docs.bigcommerce.com/developer/api-reference/mcp/overview",
+  "https://docs.bigcommerce.com/developer/docs/ai-agent-setup"
+ ]
+}

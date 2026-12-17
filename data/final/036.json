@@ -1,0 +1,97 @@
+{
+ "app": {
+  "id": 36,
+  "name": "Klaviyo",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "developers.klaviyo.com"
+ },
+ "finding": {
+  "one_liner": "Klaviyo provides an automation-focused B2C CRM platform with extensive APIs for managing marketing campaigns, customer profiles, lists, and events.",
+  "auth_methods": [
+   "api_key",
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "Klaviyo supports private API keys, public keys for client-side endpoints, and OAuth 2.0 authorization code flows for third-party apps.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free Klaviyo account and generate API keys or create public OAuth apps through the dashboard.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers a vast number of resources including campaigns, profiles, lists, metrics, flows, and custom objects.",
+  "mcp": "official",
+  "mcp_note": "Klaviyo provides an official remote-hosted Model Context Protocol server that integrates with AI clients like Claude, ChatGPT, and Cursor.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "An AI agent toolkit can be built immediately using self-serve API keys or Klaviyo's official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.klaviyo.com/en/docs/authenticate_",
+    "quote": "Klaviyo provides 3 methods of authentication including private key authentication and OAuth (used to call server-side APIs) and public key authentication (used to call client-side APIs)."
+   },
+   {
+    "field": "access",
+    "url": "https://www.klaviyo.com/pricing",
+    "quote": "Klaviyo is free for up to 250 active profiles."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.klaviyo.com/en/reference",
+    "quote": "Every endpoint in the Klaviyo REST API, with its authentication, parameters, request and response bodies, and an example request."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server",
+    "quote": "The Klaviyo Model Context Protocol (MCP) server seamlessly integrates with Klaviyo’s APIs, enabling AI clients to interact with your Klaviyo data."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.klaviyo.com/en/docs/authenticate_",
+   "quote": "Klaviyo provides 3 methods of authentication including private key authentication and OAuth (used to call server-side APIs) and public key authentication (used to call client-side APIs).",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.klaviyo.com/pricing",
+   "quote": "Klaviyo is free for up to 250 active profiles.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.klaviyo.com/en/reference",
+   "quote": "Every endpoint in the Klaviyo REST API, with its authentication, parameters, request and response bodies, and an example request.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server",
+   "quote": "The Klaviyo Model Context Protocol (MCP) server seamlessly integrates with Klaviyo’s APIs, enabling AI clients to interact with your Klaviyo data.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://www.klaviyo.com/legal/api-terms",
+  "https://www.klaviyo.com/blog/api-keys",
+  "https://developers.klaviyo.com/en/docs/get_started_with_the_conversations_api",
+  "https://community.klaviyo.com/marketing-30/unable-to-access-the-orders-api-please-check-connection-settings-and-try-again-6373"
+ ]
+}

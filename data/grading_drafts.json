@@ -1,0 +1,379 @@
+{
+ "2": {
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "OAuth for apps used by many accounts; static tokens and service keys for one account. Developer test accounts are free. GraphQL needs Content Hub Professional, which test accounts include as a trial.",
+  "urls": [
+   "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+   "https://developers.hubspot.com/docs/getting-started/account-types",
+   "https://developers.hubspot.com/mcp"
+  ],
+  "check": "Auth: is the single-account access token an api_key (static, from the dashboard) or a token (made by hand)?"
+ },
+ "6": {
+  "auth_methods": [
+   "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "Every sign-in flow ends in an OAuth access token. The FAQ says free accounts get full API access.",
+  "urls": [
+   "https://developers.podio.com/authentication",
+   "https://developers.podio.com/index/faq",
+   "https://www.progress.com/podio/documentation/using-podio/podio-mcp-server"
+  ],
+  "check": ""
+ },
+ "19": {
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "access": "self_serve_trial",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "Private apps use an API key, public apps must use OAuth2. The API is on all helpdesk plans and there is a 7-day trial.",
+  "urls": [
+   "https://developers.gorgias.com/reference/authentication",
+   "https://docs.gorgias.com/en-US/rest-api-208286",
+   "https://www.gorgias.com/signup",
+   "https://updates.gorgias.com/publications/gorgias-mcp-is-now-in-open-beta"
+  ],
+  "check": "Auth: the key is sent with your email as Basic auth. By our definitions that is api_key, not basic."
+ },
+ "20": {
+  "auth_methods": [
+   "token"
+  ],
+  "access": "partner_gated",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "community",
+  "verdict": "blocked",
+  "why": "A user with the API User permission creates tokens by hand. The site only offers a demo, and a sandbox comes from Gladly's team. Only third-party MCP servers turned up.",
+  "urls": [
+   "https://developer.gladly.com/rest/",
+   "https://www.gladly.com/",
+   "https://help.gladly.com/implementation/docs/environment-access"
+  ],
+  "check": "Auth: could also be read as api_key. Access: check that there is no self-serve sign-up."
+ },
+ "22": {
+  "auth_methods": [
+   "basic",
+   "api_key",
+   "oauth2"
+  ],
+  "access": "self_serve_trial",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "Account SID with Auth Token, API keys, or OAuth client credentials. New accounts start on a free trial.",
+  "urls": [
+   "https://www.twilio.com/docs/usage/requests-to-twilio",
+   "https://www.twilio.com/docs/iam/oauth-apps/overview",
+   "https://www.twilio.com/docs/usage/tutorials/how-to-use-your-free-trial-account",
+   "https://github.com/twilio-labs/mcp"
+  ],
+  "check": ""
+ },
+ "24": {
+  "auth_methods": [
+   "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "The app ID and secret are exchanged for a tenant access token; user access goes through OAuth 2.0. Lark does not review custom apps, the organization's own admin approves them, and you are the admin of an organization you create.",
+  "urls": [
+   "https://open.larksuite.com/document/home/introduction-to-custom-app-development/self-built-application-development-process",
+   "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/auth-v3/tenant_access_token_internal",
+   "https://github.com/larksuite/lark-openapi-mcp"
+  ],
+  "check": "Access: free only because you can be your own admin. Choose admin_approval if you think that counts as a gate."
+ },
+ "39": {
+  "auth_methods": [
+   "oauth2"
+  ],
+  "access": "admin_approval",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "community",
+  "verdict": "ready_with_friction",
+  "why": "Threads user tokens follow OAuth 2.0. Without App Review, only people with a role on your app, such as testers, can grant permissions.",
+  "urls": [
+   "https://developers.facebook.com/docs/threads/get-started",
+   "https://github.com/baguskto/threads-mcp"
+  ],
+  "check": "MCP: search for an official Meta server for Threads; I found only community ones."
+ },
+ "40": {
+  "auth_methods": [
+   "api_key"
+  ],
+  "access": "self_serve_trial",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "community",
+  "verdict": "ready",
+  "why": "The API needs an API key, sent as a Bearer token. New accounts get a 60-day trial instead of a lasting free plan.",
+  "urls": [
+   "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+   "https://support.sendgrid.com/hc/en-us/articles/35270136965403",
+   "https://www.twilio.com/docs/mcp"
+  ],
+  "check": "MCP: Twilio's official server only searches docs, including SendGrid's, and cannot send email. Choose official if you think that counts."
+ },
+ "47": {
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "access": "paid_plan",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "community",
+  "verdict": "ready_with_friction",
+  "why": "Public apps use OAuth 2.0; a custom app for one store gets a fixed secret token. The docs say only stores on paid plans can access the API, though Ecwid upgrades test stores free if you email them.",
+  "urls": [
+   "https://docs.ecwid.com/get-started/make-your-first-api-request",
+   "https://docs.ecwid.com/get-started/set-up-your-dev-environment-in-ecwid",
+   "https://docs.ecwid.com/api-reference"
+  ],
+  "check": "Auth: the secret token could be read as token instead of api_key."
+ },
+ "49": {
+  "auth_methods": [
+   "oauth2"
+  ],
+  "access": "admin_approval",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready_with_friction",
+  "why": "Login with Amazon (OAuth 2.0) issues the access token. Amazon evaluates every developer profile before giving access. Amazon's own samples repository includes MCP servers.",
+  "urls": [
+   "https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api",
+   "https://developer-docs.amazon.com/sp-api/docs/register-as-a-private-developer",
+   "https://github.com/amzn/selling-partner-api-samples"
+  ],
+  "check": ""
+ },
+ "58": {
+  "auth_methods": [
+   "none"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "cli_only"
+  ],
+  "mcp": "community",
+  "verdict": "ready_with_friction",
+  "why": "A free open-source command-line tool with no hosted API, so a toolkit would have to run it on a server.",
+  "urls": [
+   "https://github.com/sherlock-project/sherlock",
+   "https://glama.ai/mcp/servers/Burnsedia/sherlock-mcp"
+  ],
+  "check": ""
+ },
+ "60": {
+  "auth_methods": [
+   "api_key"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "A public REST API uses a key in the clay-api-key header, and there is also a command-line tool. Clay also runs a hosted MCP server.",
+  "urls": [
+   "https://developers.clay.com/public-api/quickstart.md",
+   "https://agent-docs.clay.com/faq/does-clay-have-a-public-api-or-cli-for-developers",
+   "https://university.clay.com/docs/clay-api-cli",
+   "https://university.clay.com/docs/clay-mcp-in-chatgpt"
+  ],
+  "check": "Access: confirm on the API & CLI page that the free plan includes API keys. I saw that only in a search summary."
+ },
+ "61": {
+  "auth_methods": [
+   "oauth2",
+   "token",
+   "other"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "Personal access tokens, OAuth apps, and GitHub Apps that sign a JSON web token. Username and password are not supported.",
+  "urls": [
+   "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+   "https://docs.github.com/en/graphql/overview/about-the-graphql-api",
+   "https://github.com/github/github-mcp-server"
+  ],
+  "check": "Auth: a few app-management endpoints take client ID and secret as Basic auth. I left basic out because it covers so little."
+ },
+ "64": {
+  "auth_methods": [
+   "oauth2",
+   "token",
+   "api_key"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "API tokens you create, the older Global API key, and OAuth apps, which are on the free plan too. GraphQL covers analytics.",
+  "urls": [
+   "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+   "https://developers.cloudflare.com/fundamentals/api/get-started/keys/",
+   "https://developers.cloudflare.com/fundamentals/oauth/",
+   "https://developers.cloudflare.com/analytics/graphql-api/",
+   "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+  ],
+  "check": ""
+ },
+ "72": {
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "Personal access tokens or OAuth; the old API keys were ended in 2024. There is a free plan, and the MCP server is on all plans.",
+  "urls": [
+   "https://airtable.com/developers/web/api/authentication",
+   "https://airtable.com/pricing",
+   "https://support.airtable.com/docs/using-the-airtable-mcp-server"
+  ],
+  "check": ""
+ },
+ "80": {
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "Personal access tokens or OAuth2. There is a free plan for one person.",
+  "urls": [
+   "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+   "https://www.getharvest.com/pricing",
+   "https://support.getharvest.com/hc/en-us/articles/46293697226381-Harvest-MCP"
+  ],
+  "check": "Access: I found nothing saying outright that the free plan includes the API."
+ },
+ "82": {
+  "auth_methods": [
+   "api_key"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready",
+  "why": "Every request carries a client_id and secret that Plaid calls API keys. The sandbox is free after sign-up.",
+  "urls": [
+   "https://plaid.com/docs/api/",
+   "https://plaid.com/docs/quickstart/",
+   "https://plaid.com/docs/account/billing/",
+   "https://plaid.com/docs/resources/mcp/"
+  ],
+  "check": "Auth: our definition of basic includes an account ID paired with a secret, so basic is arguable. Verdict: live data needs an approval step."
+ },
+ "85": {
+  "auth_methods": [
+   "api_key"
+  ],
+  "access": "paid_plan",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready_with_friction",
+  "why": "Requests use a Bearer API key. The developer page lists API tiers from $99 a month, while the MCP server needs no account.",
+  "urls": [
+   "https://ipayx.ai/developers",
+   "https://ipayx.ai/pricing",
+   "https://ipayx.ai/mcp"
+  ],
+  "check": "Access: the site also mentions a sandbox and 3 free audits. Check whether a free account can create an API key."
+ },
+ "92": {
+  "auth_methods": [
+   "api_key"
+  ],
+  "access": "paid_plan",
+  "api_types": [
+   "rest"
+  ],
+  "mcp": "official",
+  "verdict": "ready_with_friction",
+  "why": "The help center describes a Bearer API key for Enterprise workspaces only. Otter also has its own MCP server.",
+  "urls": [
+   "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+   "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server"
+  ],
+  "check": "I could only read search summaries of these two pages, so open both. Access: if Enterprise can only be bought through sales, choose partner_gated and blocked."
+ },
+ "98": {
+  "auth_methods": [
+   "none"
+  ],
+  "access": "self_serve_free",
+  "api_types": [
+   "cli_only",
+   "sdk_only"
+  ],
+  "mcp": "community",
+  "verdict": "ready_with_friction",
+  "why": "A free open-source command-line tool that can also be called from Node.js. It has no hosted API, so a toolkit would have to run it on a server.",
+  "urls": [
+   "https://github.com/mermaid-js/mermaid-cli",
+   "https://mcpservers.org/servers/peng-shawn/mermaid-mcp-server"
+  ],
+  "check": "MCP: Mermaid Chart, a related company, has a hosted server. Choose official if you think it covers this tool."
+ }
+}

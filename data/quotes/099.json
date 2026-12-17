@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://transcriptapi.com/docs/api",
+   "quote": "The API uses Bearer token authentication. Include your API key in the Authorization header of every request:\nAuthorization: Bearer YOUR_API_KEY",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://transcriptapi.com/",
+   "quote": "Your agent creates a TranscriptAPI account and gets an API key on first use — no manual setup needed. You get 100 free credits to start.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://transcriptapi.com/",
+   "quote": "Stop fighting YouTube blocks. Get transcripts, search videos, browse channels, and extract playlists via REST API or YouTube MCP — at scale.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://transcriptapi.com/",
+   "quote": "Yes. TranscriptAPI runs an MCP server at https://transcriptapi.com/mcp. The MCP docs have setup guides for Claude and ChatGPT, which connect with OAuth",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://transcriptapi.com/",
+   "quote": "100 free credits to try the API — no card required. Get started free",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

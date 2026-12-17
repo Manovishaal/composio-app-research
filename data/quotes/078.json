@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://rollout.com/integration-guides/coda/api-essentials",
+   "quote": "Uses Bearer token authentication",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://rollout.com/integration-guides/coda/api-essentials",
+   "quote": "Log in to your Coda account. Go to your Account Settings page (coda.io/account). Scroll down to the \"API Settings\" section. Click \"Generate API Token\"",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://rollout.com/integration-guides/coda/api-essentials",
+   "quote": "Coda provides a RESTful API ... Allows programmatic interaction with Coda docs ... Supports operations like: Listing and searching docs, Creating and copying docs, Listing tables and pages, Retrieving, inserting, and updating rows",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://coda.io/resources/guides/getting_started_with_coda_mcp",
+   "quote": "Under the hood, Superhuman Docs runs an MCP server built on the open Model Context Protocol standard, giving AI clients tools to work directly in your docs.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://dlthub.com/context/source/coda-docs-migration",
+   "quote": "Coda is a productivity platform that provides a REST API for programmatically interacting with documents, tables, and account information.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "api",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://rollout.com/integration-guides/coda/api-essentials : Coda provides a RESTful API ... Allows programmatic interaction with Coda docs ... Supports operations like: Listing and searching docs, Creating and copying docs, Listing tables and pages, Retrieving, inserting, and updating rows"
+  }
+ ]
+}

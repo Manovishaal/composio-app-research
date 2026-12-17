@@ -1,0 +1,78 @@
+{
+ "app": {
+  "id": 32,
+  "name": "Meta Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "developers.facebook.com/docs/marketing-apis"
+ },
+ "finding": {
+  "one_liner": "Meta Ads Marketing API and official MCP server for managing ad campaigns, sets, creatives, and performance analytics.",
+  "auth_methods": [
+   "token",
+   "oauth2"
+  ],
+  "auth_note": "The Marketing API uses access tokens and OAuth for programmatic calls, while the MCP server allows authentication via signing in with Facebook.",
+  "access": "self_serve_free",
+  "access_note": "A Meta Developer account and active ad account are required to set up an app and access the Marketing API or MCP server.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Marketing API covers comprehensive ad creation, management, audiences, and insights.",
+  "mcp": "official",
+  "mcp_note": "Meta provides an official remote-hosted ads MCP server at https://mcp.facebook.com/ads.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "An official MCP server and broad public REST APIs are available today with self-serve developer and ad accounts.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started",
+    "quote": "Authentication See Authentication for more information on getting, extending, and renewing access tokens with the Marketing API."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started",
+    "quote": "To use the Marketing API, you must follow some key steps to set up your environment and gain access to the API's features."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview",
+    "quote": "Use the Marketing API to automate advertising technologies. The API provides functions for ad creation, management, and performance analysis."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview",
+    "quote": "The ads MCP server is a Meta-hosted Model Context Protocol server that lets you manage Meta ads directly from an AI agent."
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.facebook.com/business/tools/ads-mcp-server",
+    "quote": "The ads MCP server lets you manage your Meta ads from the AI tools you already use. It is a secure, official connection between your Meta ad account and supported AI tools."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Meta Ads API authentication developer documentation developers.facebook.com/docs/marketing-apis",
+  "Meta Ads API access pricing plan requirements",
+  "Meta Ads MCP server official"
+ ],
+ "picked": [
+  "https://developers.facebook.com/documentation/ads-commerce/marketing-api",
+  "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started",
+  "https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview",
+  "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview",
+  "https://www.facebook.com/business/tools/ads-mcp-server",
+  "https://business.meta.com/news/meta-ads-ai-connectors/"
+ ],
+ "read": [
+  "https://developers.facebook.com/documentation/ads-commerce/marketing-api",
+  "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started",
+  "https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview",
+  "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview",
+  "https://www.facebook.com/business/tools/ads-mcp-server",
+  "https://business.meta.com/news/meta-ads-ai-connectors/"
+ ]
+}

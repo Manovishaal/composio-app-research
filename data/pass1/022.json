@@ -1,0 +1,77 @@
+{
+ "app": {
+  "id": 22,
+  "name": "Twilio",
+  "category": "Communications and Messaging",
+  "hint": "twilio.com"
+ },
+ "finding": {
+  "one_liner": "Twilio is a communications platform providing APIs for messaging, voice, email, and conversational AI features.",
+  "auth_methods": [
+   "basic",
+   "api_key"
+  ],
+  "auth_note": "To authenticate requests to the Twilio APIs, Twilio supports HTTP Basic authentication. Use your API key SID as the username and your API key secret as the password.",
+  "access": "self_serve_free",
+  "access_note": "Sign up for a free trial with no credit card required and usage-based pay-as-you-go pricing.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Twilio offers a broad REST API covering communications, messaging, voice, video, authentication, and customer data products.",
+  "mcp": "official",
+  "mcp_note": "Twilio provides an official Model Context Protocol server exposing API specs and documentation.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for free, get API credentials, and start building toolkits using Twilio's REST APIs and MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://www.twilio.com/docs/iam/credentials/api",
+    "quote": "To authenticate requests to the Twilio APIs, Twilio supports HTTP Basic authentication. Use your API key SID as the username and your API key secret as the password."
+   },
+   {
+    "field": "access",
+    "url": "https://www.twilio.com/en-us/pricing",
+    "quote": "Sign up for a free trial—no credit card required"
+   },
+   {
+    "field": "api",
+    "url": "https://www.twilio.com/docs/ai/mcp",
+    "quote": "The Twilio Docs Model Context Protocol (MCP) server gives AI coding agents direct, structured access to Twilio's full API surface—over 1,800 endpoints across 30+ products—without leaving your IDE."
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.twilio.com/docs/ai/mcp",
+    "quote": "The Twilio Docs Model Context Protocol (MCP) server gives AI coding agents direct, structured access to Twilio's full API surface—over 1,800 endpoints across 30+ products—without leaving your IDE."
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.twilio.com/en-us/pricing",
+    "quote": "Sign up for a free trial—no credit card required"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Twilio API authentication developer documentation twilio.com",
+  "Twilio API access pricing plan requirements",
+  "Twilio MCP server official"
+ ],
+ "picked": [
+  "https://www.twilio.com/docs/iam/credentials/api",
+  "https://www.twilio.com/docs/iam/api-keys",
+  "https://www.twilio.com/en-us/pricing",
+  "https://www.twilio.com/docs/ai/mcp",
+  "https://github.com/twilio-labs/mcp"
+ ],
+ "read": [
+  "https://www.twilio.com/docs/iam/credentials/api",
+  "https://www.twilio.com/docs/iam/api-keys",
+  "https://www.twilio.com/en-us/pricing",
+  "https://www.twilio.com/docs/ai/mcp",
+  "https://github.com/twilio-labs/mcp",
+  "https://www.twilio.com/en-us"
+ ]
+}

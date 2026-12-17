@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 52,
+  "name": "SE Ranking",
+  "category": "Data, SEO and Scraping",
+  "hint": "seranking.com/api"
+ },
+ "finding": {
+  "one_liner": "SE Ranking provides comprehensive SEO, backlink, and domain analysis data through its Data and Project APIs, alongside an official centrally hosted MCP server.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "The API key must be transferred via the token parameter for each invoked method or via the Authorization HTTP header.",
+  "access": "self_serve_free",
+  "access_note": "A free trial provides 100K API credits, full API and MCP access, and requires no credit card.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The API covers keyword research, backlink analysis, domain performance, SERP data, site audits, and project management.",
+  "mcp": "official",
+  "mcp_note": "SE Ranking publishes a centrally hosted and managed official MCP server supporting Streamable HTTP transports.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A fully functional API and official MCP server are available immediately via self-serve free trial or pay-as-you-go options.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://seranking.com/api/project/getting-started/",
+    "quote": "The API key must be transferred via the token parameter for each invoked method or via the Authorization HTTP header."
+   },
+   {
+    "field": "access",
+    "url": "https://seranking.com/api-pricing.html",
+    "quote": "The 14-day free trial gives you 100K API credits across all six API endpoints, as well as  MCP server access. You also get access to the complete SEO and GEO suite by SE Ranking. No credit card required."
+   },
+   {
+    "field": "api",
+    "url": "https://seranking.com/api.html",
+    "quote": "The Data API covers keyword research, backlink analysis, domain performance, SERP data, site audits, and AI visibility research. The Project API lets you manage and automate SEO workflows within the platform"
+   },
+   {
+    "field": "mcp",
+    "url": "https://seranking.com/api/integrations/mcp/",
+    "quote": "The Model Context Protocol (MCP) server provides a standardized interface that allows any compatible AI model to access your SE Ranking and SE Visible data simply and securely."
+   },
+   {
+    "field": "verdict",
+    "url": "https://seranking.com/api-pricing.html",
+    "quote": "Start with 100K free credits... MCP included. 14-day trial to test every API endpoint. Full API & MCP access from day one"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "SE Ranking API authentication developer documentation seranking.com/api",
+  "SE Ranking API access pricing plan requirements",
+  "SE Ranking MCP server official"
+ ],
+ "picked": [
+  "https://seranking.com/api.html",
+  "https://seranking.com/api/project/getting-started/",
+  "https://seranking.com/api/data/getting-started/",
+  "https://seranking.com/api-pricing.html",
+  "https://seranking.com/api/how-to-get-api/",
+  "https://seranking.com/api/integrations/mcp/",
+  "https://seranking.com/mcp.html"
+ ],
+ "read": [
+  "https://seranking.com/api.html",
+  "https://seranking.com/api/project/getting-started/",
+  "https://seranking.com/api/data/getting-started/",
+  "https://seranking.com/api-pricing.html",
+  "https://seranking.com/api/how-to-get-api/",
+  "https://seranking.com/api/integrations/mcp/",
+  "https://seranking.com/mcp.html"
+ ]
+}

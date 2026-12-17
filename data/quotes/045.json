@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developer.adobe.com/commerce/webapi/rest/",
+   "quote": "Adobe Commerce REST APIs support multiple authentication methods, including: Third-party applications authenticate with OAuth 1.0a. Mobile applications authenticate using tokens. Administrators and customers are authenticated with login credentials.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://business.adobe.com/products/commerce/pricing",
+   "quote": "Get customized pricing for Adobe Commerce. Talk to us about how Adobe Commerce can help you increase your traffic, conversion rates and sales for global, multi-brand, B2B and B2C commerce experiences.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developer.adobe.com/commerce/webapi/",
+   "quote": "The Commerce Web APIs allow you to integrate third-party software and build headless applications for Adobe Commerce. The Web API documentation is divided into three guides: REST, GraphQL, and Getting Started.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developer.adobe.com/commerce/extensibility/developer-agent/coding-tools",
+   "quote": "When migrating to Adobe Commerce as a Cloud Service, you can use the Commerce development MCPs and skills to convert existing Adobe Commerce PHP extensions to Adobe Developer App Builder applications.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

@@ -1,0 +1,70 @@
+{
+ "app": {
+  "id": 59,
+  "name": "Waterfall.io",
+  "category": "Data, SEO and Scraping",
+  "hint": "waterfall.io (contact/company intel)"
+ },
+ "finding": {
+  "one_liner": "Waterfall.io is a B2B data and enrichment API that aggregates over 30 data vendors for contact and company search.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "Send your API key in the x-api-key header.",
+  "access": "partner_gated",
+  "access_note": "Contact the team for API access and pricing.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers prospecting, contact and company enrichment, phone lookup, email verification, and account management.",
+  "mcp": "official",
+  "mcp_note": "Waterfall MCP (Pilot) lets you search, enrich, and verify data from ChatGPT on the web.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "partnership",
+  "verdict_note": "A toolkit can be built, but obtaining API access requires contacting the team.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.waterfall.io/v1/authentication",
+    "quote": "Get access to the Waterfall API, send your API key in the x-api-key header, and manage keys for separate workflows."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.waterfall.io/v1/authentication",
+    "quote": "Authenticate data and account API requests with your Waterfall API key in the x-api-key header. Contact the team for API access and pricing."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.waterfall.io/v1/introduction",
+    "quote": "The Waterfall API is available at https://api.waterfall.io. Send your API key in the x-api-key header."
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.waterfall.io/v1/mcp-connect",
+    "quote": "Connect your Waterfall account to ChatGPT through Waterfall MCP to search, enrich, and verify data from a conversation."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Waterfall.io API authentication developer documentation waterfall.io (contact/company intel)",
+  "Waterfall.io API access pricing plan requirements",
+  "Waterfall.io MCP server official"
+ ],
+ "picked": [
+  "https://docs.waterfall.io/v1/introduction",
+  "https://docs.waterfall.io/v1/authentication",
+  "https://docs.waterfall.io/v1/mcp-connect",
+  "https://docs.waterfall.io/v1/mcp-manage-access",
+  "https://www.waterfall.io/"
+ ],
+ "read": [
+  "https://docs.waterfall.io/v1/introduction",
+  "https://docs.waterfall.io/v1/authentication",
+  "https://docs.waterfall.io/v1/mcp-connect",
+  "https://docs.waterfall.io/v1/mcp-manage-access",
+  "https://www.waterfall.io/"
+ ]
+}

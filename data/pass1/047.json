@@ -1,0 +1,69 @@
+{
+ "app": {
+  "id": 47,
+  "name": "Ecwid",
+  "category": "Ecommerce",
+  "hint": "api-docs.ecwid.com"
+ },
+ "finding": {
+  "one_liner": "Ecwid provides an ecommerce REST API to manage store data, products, orders, and storefront settings.",
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "Ecwid uses OAuth 2.0 authorization, and for custom single-store apps, developers can use a secret access token passed as a Bearer token.",
+  "access": "paid_plan",
+  "access_note": "Only stores on paid plans can access the API, though free plan upgrades can be requested for development and testing stores.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API allows you to access and manage store data, payment and shipping methods, and storefront settings.",
+  "mcp": "none_found",
+  "mcp_note": "No Model Context Protocol server was found in the documentation.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A toolkit can be built, but API access requires a paid plan (or contacting support for a free developer upgrade on a test store).",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.ecwid.com/api-reference",
+    "quote": "We use OAuth 2.0 authorization simplified for single-store customizations, JSON-formatted data, and a clear structure."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.ecwid.com/get-started/set-up-your-dev-environment-in-ecwid",
+    "quote": "Only stores on paid plans can access API. If you don’t yet have a store, sign up with Ecwid."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.ecwid.com/api-reference",
+    "quote": "Ecwid REST API allows you to access and manage any store data, payment and shipping methods, and storefront settings."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Ecwid API authentication developer documentation api-docs.ecwid.com",
+  "Ecwid API access pricing plan requirements",
+  "Ecwid MCP server official"
+ ],
+ "picked": [
+  "https://docs.ecwid.com/api-reference",
+  "https://docs.ecwid.com/get-started/api-glossary",
+  "https://docs.ecwid.com/get-started/make-your-first-api-request",
+  "https://docs.ecwid.com/get-started/set-up-your-dev-environment-in-ecwid",
+  "https://www.ecwid.com/pricing",
+  "https://api2cart.com/api-technology/ecwid-api/"
+ ],
+ "read": [
+  "https://docs.ecwid.com/api-reference",
+  "https://docs.ecwid.com/get-started/api-glossary",
+  "https://docs.ecwid.com/get-started/make-your-first-api-request",
+  "https://docs.ecwid.com/get-started/set-up-your-dev-environment-in-ecwid",
+  "https://www.ecwid.com/pricing",
+  "https://api2cart.com/api-technology/ecwid-api/",
+  "https://docs.ecwid.com"
+ ]
+}

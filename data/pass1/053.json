@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 53,
+  "name": "Ahrefs",
+  "category": "Data, SEO and Scraping",
+  "hint": "ahrefs.com/api"
+ },
+ "finding": {
+  "one_liner": "Ahrefs provides a powerful suite of SEO and marketing tools with a REST API and official remote Model Context Protocol (MCP) server for AI integration.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "Provide your API key in the Authorization header when making requests using the format: Authorization: Bearer YOUR_API_KEY.",
+  "access": "paid_plan",
+  "access_note": "Ahrefs API is available on eligible paid plans starting from the Lite tier.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "API v3 allows you to pull data from Site Explorer, Keywords Explorer, SERP Overview, Rank Tracker, Site Audit, Brand Radar, and more.",
+  "mcp": "official",
+  "mcp_note": "Ahrefs provides a hosted MCP server allowing users with a Lite plan or higher to connect their Ahrefs account to AI tools.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A toolkit can be built today, but it requires a paid Ahrefs subscription since the API and official MCP server are gated behind paid plans starting from Lite.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management",
+    "quote": "Provide it in the Authorization header when making requests: Authorization: Bearer YOUR_API_KEY."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.ahrefs.com/en/api/docs/introduction",
+    "quote": "Ahrefs API is available on eligible paid plans. On all other plans, you'll still have access to a limited set of free test queries."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.ahrefs.com/en/api/docs/introduction",
+    "quote": "Currently, API v3 allows you to pull data from the Site Explorer, Keywords Explorer, SERP Overview, Rank Tracker, Site Audit, Brand Radar, Social Media Management, Content Helper and Bot Analytics endpoints"
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+    "quote": "Ahrefs provides a hosted MCP server that allows users with a Lite plan or higher to connect their Ahrefs account to supported AI tools."
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+    "quote": "The remote MCP server is available on paid plans starting from Lite."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": "none"
+ },
+ "searches": [
+  "Ahrefs API authentication developer documentation ahrefs.com/api",
+  "Ahrefs API access pricing plan requirements",
+  "Ahrefs MCP server official"
+ ],
+ "picked": [
+  "https://docs.ahrefs.com/",
+  "https://docs.ahrefs.com/en/api/docs/introduction",
+  "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management",
+  "https://ahrefs.com/pricing",
+  "https://docs.ahrefs.com/en/mcp/docs/introduction",
+  "https://ahrefs.com/seo-mcp",
+  "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp"
+ ],
+ "read": [
+  "https://docs.ahrefs.com/",
+  "https://docs.ahrefs.com/en/api/docs/introduction",
+  "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management",
+  "https://ahrefs.com/pricing",
+  "https://docs.ahrefs.com/en/mcp/docs/introduction",
+  "https://ahrefs.com/seo-mcp",
+  "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp"
+ ]
+}

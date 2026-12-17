@@ -1,0 +1,69 @@
+{
+ "app": {
+  "id": 84,
+  "name": "Paygent Connect",
+  "category": "Finance and Fintech",
+  "hint": "paygent (NMI-powered)"
+ },
+ "finding": {
+  "one_liner": "Paygent provides monetization and cost tracking infrastructure for AI agents via a REST API.",
+  "auth_methods": [
+   "api_key"
+  ],
+  "auth_note": "Authentication uses a bearer token passed in the Authorization header, such as Authorization: Bearer pg_live_..., with product creation as an unauthenticated exception.",
+  "access": "self_serve_free",
+  "access_note": "A developer can create a product and obtain credentials directly via the API without prior approval or cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The backend API covers products, plans, users, events, webhooks, analytics, and health checks.",
+  "mcp": "none_found",
+  "mcp_note": "No Model Context Protocol server was found in the documentation.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using the self-serve REST API.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.paygent.to/reference/api-reference/",
+    "quote": "Authentication: Bearer token in Authorization: Bearer pg_live_... header."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.paygent.to/reference/api-reference/",
+    "quote": "POST /products Create a new product (tenant). Returns the API key — exactly once. No authentication required."
+   },
+   {
+    "field": "api",
+    "url": "https://docs.paygent.to/reference/api-reference/",
+    "quote": "The Paygent backend exposes a small REST API. The SDK uses it. You also call it directly to manage plans, users, and subscriptions."
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.paygent.to/reference/api-reference/",
+    "quote": "Backend API Reference The Paygent backend exposes a small REST API."
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.paygent.to/reference/api-reference/",
+    "quote": "POST /products Create a new product (tenant). Returns the API key — exactly once. No authentication required."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Paygent Connect API authentication developer documentation paygent (NMI-powered)",
+  "Paygent Connect API access pricing plan requirements",
+  "Paygent Connect MCP server official"
+ ],
+ "picked": [
+  "https://www.withpaygent.com/",
+  "https://docs.paygent.to/reference/api-reference/"
+ ],
+ "read": [
+  "https://www.withpaygent.com/",
+  "https://docs.paygent.to/reference/api-reference/"
+ ]
+}

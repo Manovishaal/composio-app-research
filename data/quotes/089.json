@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.ramp.com/developer-api/v1/authorization",
+   "quote": "Ramp uses OAuth 2.0. Your app gets an access token from /developer/v1/token, authenticating with its client ID and secret (typically HTTP Basic Auth)",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.ramp.com/developer-api/v1/getting-started",
+   "quote": "This guide assumes you are a Ramp customer with admin access to your dashboard. Need a test environment for development? Request sandbox access.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://support.ramp.com/accessing-the-developer-api/",
+   "quote": "Ramp’s Developer API allows teams to programmatically access Ramp data and build automations or integrations tailored to their workflows. It provides secure, scoped access to objects like transactions, cards, users, and more.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.ramp.com/developer-api/v1/ramp-mcp",
+   "quote": "Ramp MCP connects AI tools such as Claude, ChatGPT, and Cursor to your Ramp account. Each connection acts as the signed-in user, with that user's Ramp permissions.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "verdict",
+   "url": "https://docs.ramp.com/developer-api/v1/getting-started",
+   "quote": "This guide will help you make your first Ramp API call in just a few minutes. You'll create an access token and call the Transactions API to retrieve transaction data.",
+   "status": "found",
+   "via": "browser"
+  }
+ ],
+ "open_problems": []
+}

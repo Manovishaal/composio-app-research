@@ -1,0 +1,75 @@
+{
+ "app": {
+  "id": 68,
+  "name": "MongoDB Atlas",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "mongodb.com/docs/atlas/api"
+ },
+ "finding": {
+  "one_liner": "MongoDB Atlas is a fully-managed cloud database platform providing administrative APIs and an official Model Context Protocol (MCP) server for database operations and cluster management.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "The Atlas Administration API supports OAuth2 Service Accounts and HTTP Digest-based API keys.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free tier account and generate programmatic credentials or use local open-source tools without cost.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API allows developers to manage all components and administrative objects in MongoDB Atlas.",
+  "mcp": "official",
+  "mcp_note": "MongoDB publishes an official MCP server supporting local or managed integration with AI agents.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built immediately using self-serve free resources and the official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2",
+    "quote": "The Atlas Administration API supports OAuth2 Service Accounts and HTTP Digest-based API keys."
+   },
+   {
+    "field": "access",
+    "url": "https://www.mongodb.com/pricing",
+    "quote": "Yes, MongoDB Atlas offers a free-forever tier, the M0. Atlas’s free tier includes 512 MB of storage, 32MB of sort memory, and up to 100 operations per second."
+   },
+   {
+    "field": "api",
+    "url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2",
+    "quote": "The MongoDB Atlas Administration API allows developers to manage all components in MongoDB Atlas."
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.mongodb.com/products/tools/mcp-server",
+    "quote": "The MongoDB MCP Server gives AI agents the tools they need to explore, query, and manage MongoDB deployments."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "MongoDB Atlas API authentication developer documentation mongodb.com/docs/atlas/api",
+  "MongoDB Atlas API access pricing plan requirements",
+  "MongoDB Atlas MCP server official"
+ ],
+ "picked": [
+  "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2",
+  "https://www.mongodb.com/docs/atlas/api/api-authentication/",
+  "https://www.mongodb.com/docs/atlas/api/",
+  "https://www.mongodb.com/docs/atlas/configure-api-access/",
+  "https://www.mongodb.com/pricing",
+  "https://www.mongodb.com/products/tools/mcp-server",
+  "https://www.mongodb.com/docs/mcp-server/get-started/"
+ ],
+ "read": [
+  "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2",
+  "https://www.mongodb.com/docs/atlas/api/api-authentication/",
+  "https://www.mongodb.com/docs/atlas/api/",
+  "https://www.mongodb.com/docs/atlas/configure-api-access/",
+  "https://www.mongodb.com/pricing",
+  "https://www.mongodb.com/products/tools/mcp-server",
+  "https://www.mongodb.com/docs/mcp-server/get-started/"
+ ]
+}

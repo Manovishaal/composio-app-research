@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 51,
+  "name": "DataForSEO",
+  "category": "Data, SEO and Scraping",
+  "hint": "docs.dataforseo.com"
+ },
+ "finding": {
+  "one_liner": "DataForSEO provides comprehensive SEO, SERP, keyword, backlink, and domain intelligence APIs for building data-powered applications and AI toolkits.",
+  "auth_methods": [
+   "basic",
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "DataForSEO uses Basic Authentication via a login and password generated from the API Access dashboard, and the official MCP server also supports OAuth 2.0 Bearer tokens.",
+  "access": "self_serve_free",
+  "access_note": "You can sign up for a free account and access credentials, with a $1 trial credit and paid pay-as-you-go balance top-ups (minimum $50).",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers a vast array of SEO, keyword, SERP, backlink, domain analytics, and AI optimization endpoints.",
+  "mcp": "official",
+  "mcp_note": "DataForSEO publishes an official TypeScript MCP server and CLI package supporting stdio and HTTP transports.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up instantly, obtain API credentials, and connect the official MCP server or build a toolkit today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.dataforseo.com/v3/auth/",
+    "quote": "DataForSEO is using the Basic Authentication, which makes it possible to call our APIs with almost any programming language, Postman app, REST API platforms, and all major frameworks."
+   },
+   {
+    "field": "access",
+    "url": "https://dataforseo.com/pricing",
+    "quote": "Yes. You can sign up for free and use your $1 trial credit available to new accounts for trying our APIs in the Playground section of your DataForSEO Dashboard"
+   },
+   {
+    "field": "api",
+    "url": "https://docs.dataforseo.com/v3/",
+    "quote": "DataForSEO API is using the REST technology for interchanging data between your application and our service."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/dataforseo/mcp-server-typescript",
+    "quote": "DataForSEO API modelcontextprotocol server · GitHub ... npx dataforseo-mcp-server@latest"
+   },
+   {
+    "field": "verdict",
+    "url": "https://dataforseo.com/help-center/setting-up-the-official-dataforseo-mcp-server-simple-guide",
+    "quote": "Before getting started, make sure: You installed the latest version of Node.js. You have a DataForSEO account with your API login and password."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "DataForSEO API authentication developer documentation docs.dataforseo.com",
+  "DataForSEO API access pricing plan requirements",
+  "DataForSEO MCP server official"
+ ],
+ "picked": [
+  "https://docs.dataforseo.com/v3/",
+  "https://docs.dataforseo.com/v3/auth/",
+  "https://dataforseo.com/pricing",
+  "https://dataforseo.com/apis",
+  "https://dataforseo.com/model-context-protocol",
+  "https://github.com/dataforseo/mcp-server-typescript",
+  "https://dataforseo.com/help-center/setting-up-the-official-dataforseo-mcp-server-simple-guide"
+ ],
+ "read": [
+  "https://docs.dataforseo.com/v3/",
+  "https://docs.dataforseo.com/v3/auth/",
+  "https://dataforseo.com/pricing",
+  "https://dataforseo.com/apis",
+  "https://dataforseo.com/model-context-protocol",
+  "https://github.com/dataforseo/mcp-server-typescript",
+  "https://dataforseo.com/help-center/setting-up-the-official-dataforseo-mcp-server-simple-guide"
+ ]
+}

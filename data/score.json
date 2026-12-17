@@ -1,0 +1,477 @@
+{
+ "graded_by": "Manovishaal D",
+ "drafted": true,
+ "drafts_changed": 2,
+ "apps_graded": 6,
+ "sample_size": 20,
+ "total": {
+  "n": 30,
+  "pass1": 21,
+  "final": 21
+ },
+ "by_field": {
+  "auth_methods": {
+   "n": 6,
+   "pass1": 2,
+   "final": 2
+  },
+  "access": {
+   "n": 6,
+   "pass1": 3,
+   "final": 3
+  },
+  "api_types": {
+   "n": 6,
+   "pass1": 6,
+   "final": 6
+  },
+  "mcp": {
+   "n": 6,
+   "pass1": 5,
+   "final": 5
+  },
+  "verdict": {
+   "n": 6,
+   "pass1": 5,
+   "final": 5
+  }
+ },
+ "first": {
+  "apps": 20,
+  "by_field": {
+   "auth_methods": {
+    "n": 20,
+    "right": 7
+   },
+   "access": {
+    "n": 20,
+    "right": 13
+   },
+   "api_types": {
+    "n": 20,
+    "right": 15
+   },
+   "mcp": {
+    "n": 20,
+    "right": 14
+   },
+   "verdict": {
+    "n": 20,
+    "right": 14
+   }
+  },
+  "access_wrong": 7,
+  "access_too_open": 7
+ },
+ "regressions": 0,
+ "misses": [
+  {
+   "app": "HubSpot",
+   "field": "auth_methods",
+   "truth": [
+    "oauth2",
+    "api_key"
+   ],
+   "pass1": [
+    "oauth2",
+    "api_key",
+    "token",
+    "other"
+   ],
+   "final": [
+    "oauth2",
+    "api_key",
+    "token",
+    "other"
+   ],
+   "fixed": false
+  },
+  {
+   "app": "Gorgias",
+   "field": "access",
+   "truth": "self_serve_trial",
+   "pass1": "self_serve_free",
+   "final": "self_serve_free",
+   "fixed": false
+  },
+  {
+   "app": "Gladly",
+   "field": "auth_methods",
+   "truth": [
+    "token"
+   ],
+   "pass1": [
+    "basic"
+   ],
+   "final": [
+    "basic"
+   ],
+   "fixed": false
+  },
+  {
+   "app": "Gladly",
+   "field": "access",
+   "truth": "partner_gated",
+   "pass1": "self_serve_free",
+   "final": "self_serve_free",
+   "fixed": false
+  },
+  {
+   "app": "Gladly",
+   "field": "mcp",
+   "truth": "community",
+   "pass1": "official",
+   "final": "official",
+   "fixed": false
+  },
+  {
+   "app": "Gladly",
+   "field": "verdict",
+   "truth": "blocked",
+   "pass1": "ready",
+   "final": "ready",
+   "fixed": false
+  },
+  {
+   "app": "Twilio",
+   "field": "auth_methods",
+   "truth": [
+    "oauth2",
+    "api_key",
+    "basic"
+   ],
+   "pass1": [
+    "basic",
+    "api_key"
+   ],
+   "final": [
+    "api_key",
+    "basic"
+   ],
+   "fixed": false
+  },
+  {
+   "app": "Twilio",
+   "field": "access",
+   "truth": "self_serve_trial",
+   "pass1": "self_serve_free",
+   "final": "self_serve_free",
+   "fixed": false
+  },
+  {
+   "app": "Lark (Larksuite)",
+   "field": "auth_methods",
+   "truth": [
+    "oauth2"
+   ],
+   "pass1": [
+    "oauth2",
+    "api_key"
+   ],
+   "final": [
+    "oauth2",
+    "api_key"
+   ],
+   "fixed": false
+  },
+  {
+   "app": "Threads (Meta)",
+   "field": "access",
+   "truth": "admin_approval",
+   "pass1": "self_serve_free",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Threads (Meta)",
+   "field": "verdict",
+   "truth": "ready_with_friction",
+   "pass1": "ready",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "SendGrid",
+   "field": "access",
+   "truth": "self_serve_trial",
+   "pass1": "self_serve_free",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Ecwid",
+   "field": "auth_methods",
+   "truth": [
+    "oauth2",
+    "api_key"
+   ],
+   "pass1": [
+    "oauth2",
+    "token"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Ecwid",
+   "field": "mcp",
+   "truth": "community",
+   "pass1": "none_found",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Amazon Selling Partner",
+   "field": "auth_methods",
+   "truth": [
+    "oauth2"
+   ],
+   "pass1": [
+    "oauth2",
+    "other"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Amazon Selling Partner",
+   "field": "access",
+   "truth": "admin_approval",
+   "pass1": "self_serve_free",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Amazon Selling Partner",
+   "field": "api_types",
+   "truth": [
+    "rest"
+   ],
+   "pass1": [
+    "rest",
+    "graphql"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Amazon Selling Partner",
+   "field": "mcp",
+   "truth": "official",
+   "pass1": "none_found",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Amazon Selling Partner",
+   "field": "verdict",
+   "truth": "ready",
+   "pass1": "ready_with_friction",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Sherlock",
+   "field": "auth_methods",
+   "truth": [
+    "none"
+   ],
+   "pass1": [
+    "api_key"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Sherlock",
+   "field": "api_types",
+   "truth": [
+    "cli_only"
+   ],
+   "pass1": [
+    "rest",
+    "cli_only"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Sherlock",
+   "field": "verdict",
+   "truth": "ready_with_friction",
+   "pass1": "ready",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "GitHub",
+   "field": "auth_methods",
+   "truth": [
+    "oauth2",
+    "token",
+    "other"
+   ],
+   "pass1": [
+    "oauth2",
+    "api_key",
+    "basic",
+    "token"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Cloudflare",
+   "field": "auth_methods",
+   "truth": [
+    "oauth2",
+    "api_key",
+    "token"
+   ],
+   "pass1": [
+    "oauth2",
+    "api_key"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Harvest",
+   "field": "auth_methods",
+   "truth": [
+    "oauth2",
+    "token"
+   ],
+   "pass1": [
+    "oauth2",
+    "api_key"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Harvest",
+   "field": "mcp",
+   "truth": "official",
+   "pass1": "community",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Plaid",
+   "field": "auth_methods",
+   "truth": [
+    "api_key"
+   ],
+   "pass1": [
+    "api_key",
+    "oauth2",
+    "other"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Plaid",
+   "field": "api_types",
+   "truth": [
+    "rest"
+   ],
+   "pass1": [
+    "rest",
+    "other"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "iPayX",
+   "field": "access",
+   "truth": "paid_plan",
+   "pass1": "self_serve_free",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "iPayX",
+   "field": "api_types",
+   "truth": [
+    "rest"
+   ],
+   "pass1": [],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "iPayX",
+   "field": "mcp",
+   "truth": "official",
+   "pass1": "community",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "iPayX",
+   "field": "verdict",
+   "truth": "ready_with_friction",
+   "pass1": "ready",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Otter AI",
+   "field": "auth_methods",
+   "truth": [
+    "api_key"
+   ],
+   "pass1": [
+    "oauth2",
+    "api_key"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Mermaid CLI",
+   "field": "auth_methods",
+   "truth": [
+    "none"
+   ],
+   "pass1": [
+    "oauth2",
+    "token"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Mermaid CLI",
+   "field": "api_types",
+   "truth": [
+    "cli_only"
+   ],
+   "pass1": [
+    "rest",
+    "sdk_only"
+   ],
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Mermaid CLI",
+   "field": "mcp",
+   "truth": "community",
+   "pass1": "official",
+   "final": null,
+   "fixed": false
+  },
+  {
+   "app": "Mermaid CLI",
+   "field": "verdict",
+   "truth": "ready_with_friction",
+   "pass1": "ready",
+   "final": null,
+   "fixed": false
+  }
+ ]
+}

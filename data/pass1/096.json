@@ -1,0 +1,75 @@
+{
+ "app": {
+  "id": 96,
+  "name": "Devin",
+  "category": "AI, Research and Media-native",
+  "hint": "docs.devin.ai (MCP)"
+ },
+ "finding": {
+  "one_liner": "An AI software engineering agent platform providing REST and WebSocket APIs for session management, knowledge, playbooks, and repository automation.",
+  "auth_methods": [
+   "token"
+  ],
+  "auth_note": "The API uses tokens prefixed with 'cog_', sent via the Authorization Bearer header.",
+  "access": "self_serve_free",
+  "access_note": "You can sign up for free and generate service user API keys or personal access tokens within the platform.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers organization and enterprise scopes, complemented by an ACP WebSocket API.",
+  "mcp": "official",
+  "mcp_note": "An official Devin MCP server is published with full platform capabilities.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Developers can sign up for a self-serve account and begin building toolkits immediately using the public API and official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.devin.ai/api-reference/authentication",
+    "quote": "Include your token in the Authorization header of every request: curl -X GET \"https://api.devin.ai/v3/organizations/$DEVIN_ORG_ID/sessions\" -H \"Authorization: Bearer cog_your_token_here\""
+   },
+   {
+    "field": "access",
+    "url": "https://docs.devin.ai/api-reference/authentication",
+    "quote": "Provision a service user in Settings > Devin API (Service users tab) for an organization"
+   },
+   {
+    "field": "api",
+    "url": "https://docs.devin.ai/api-reference/overview",
+    "quote": "Learn how to programmatically interact with Devin using our REST APIs"
+   },
+   {
+    "field": "mcp",
+    "url": "https://docs.devin.ai/work-with-devin/devin-mcp",
+    "quote": "Set up the official Devin MCP server so external AI tools can manage sessions, playbooks, knowledge, and repository docs."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Devin API authentication developer documentation docs.devin.ai (MCP)",
+  "Devin API access pricing plan requirements",
+  "Devin MCP server official"
+ ],
+ "picked": [
+  "https://docs.devin.ai/api-reference/overview",
+  "https://docs.devin.ai/api-reference/authentication",
+  "https://docs.devin.ai/work-with-devin/devin-mcp",
+  "https://docs.devin.ai/work-with-devin/mcp",
+  "https://devin.ai/pricing",
+  "https://docs.devin.ai/admin/billing",
+  "https://cognition.com/blog/new-self-serve-plans-for-devin"
+ ],
+ "read": [
+  "https://docs.devin.ai/api-reference/overview",
+  "https://docs.devin.ai/api-reference/authentication",
+  "https://docs.devin.ai/work-with-devin/devin-mcp",
+  "https://docs.devin.ai/work-with-devin/mcp",
+  "https://devin.ai/pricing",
+  "https://docs.devin.ai/admin/billing",
+  "https://cognition.com/blog/new-self-serve-plans-for-devin"
+ ]
+}

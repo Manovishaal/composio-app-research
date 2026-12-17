@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 44,
+  "name": "Salesforce Commerce Cloud",
+  "category": "Ecommerce",
+  "hint": "developer.salesforce.com/docs/commerce"
+ },
+ "finding": {
+  "one_liner": "Salesforce Commerce Cloud provides APIs (SCAPI) and an MCP service to build headless commerce experiences and AI-powered shopper integrations.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "Both Admin and Shopper APIs, as well as the B2C Commerce MCP Service, are authorized using OAuth 2.1 access tokens in the form of JSON Web Tokens (JWT) passed via the Bearer authentication scheme.",
+  "access": "paid_plan",
+  "access_note": "Access to Commerce Cloud requires a paid plan or contacting sales, though developer guides and documentation are publicly available.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The B2C Commerce API (SCAPI) is broken into Shopper APIs and Admin APIs covering products, categories, search, baskets, and customer management.",
+  "mcp": "official",
+  "mcp_note": "Salesforce provides an official B2C Commerce Model Context Protocol (MCP) Service (currently in pilot) offering tools for shopper search, product details, carts, and checkout links.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A toolkit can be built using the public REST APIs and the official MCP service, but Commerce Cloud requires a paid plan or sales contact for production access.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+    "quote": "Both the Admin and Shopper APIs are authorized using an access token in the form of a JSON Web Token (JWT)."
+   },
+   {
+    "field": "access",
+    "url": "https://www.salesforce.com/commerce/pricing/",
+    "quote": "Commerce Cloud B2C Premium For businesses selling to consumers. Contact for pricing"
+   },
+   {
+    "field": "api",
+    "url": "https://developer.salesforce.com/docs/commerce/commerce-api/references/about-commerce-api/about.html",
+    "quote": "Use B2C Commerce API (also known as Salesforce Commerce API or SCAPI) to build headless commerce experiences."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/agentic-mcp-shopper-tools-quick-start.html",
+    "quote": "That’s why we built the B2C Commerce Model Context Protocol (MCP) Service, focusing on the most important users: your shoppers."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/agentic-mcp-shopper-tools-quick-start.html",
+    "quote": "To participate in the pilot program: Onboard to SLAS and use the B2C Commerce API (SCAPI). Contact your Salesforce account executive."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Salesforce Commerce Cloud API authentication developer documentation developer.salesforce.com/docs/commerce",
+  "Salesforce Commerce Cloud API access pricing plan requirements",
+  "Salesforce Commerce Cloud MCP server official"
+ ],
+ "picked": [
+  "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+  "https://developer.salesforce.com/docs/commerce/commerce-api/references/auth",
+  "https://developer.salesforce.com/docs/commerce/commerce-api/references/about-commerce-api/about.html",
+  "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/agentic-mcp-shopper-tools-quick-start.html",
+  "https://www.salesforce.com/commerce/pricing/",
+  "https://developer.salesforce.com/blogs/2025/06/introducing-mcp-support-across-salesforce",
+  "https://www.salesforce.com/blog/salesforce-mcp/"
+ ],
+ "read": [
+  "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+  "https://developer.salesforce.com/docs/commerce/commerce-api/references/auth?meta=Summary",
+  "https://developer.salesforce.com/docs/commerce/commerce-api/references/about-commerce-api/about.html",
+  "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/agentic-mcp-shopper-tools-quick-start.html",
+  "https://www.salesforce.com/commerce/pricing/",
+  "https://developer.salesforce.com/blogs/2025/06/introducing-mcp-support-across-salesforce",
+  "https://www.salesforce.com/blog/salesforce-mcp/"
+ ]
+}

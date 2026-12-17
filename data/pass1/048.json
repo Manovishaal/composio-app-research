@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 48,
+  "name": "Gumroad",
+  "category": "Ecommerce",
+  "hint": "gumroad.com/api"
+ },
+ "finding": {
+  "one_liner": "Gumroad provides an OAuth 2.0 REST API and official MCP servers for managing digital products, sales, and payouts.",
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "Developers can use manually generated access tokens for personal accounts or OAuth 2.0 flows for multiple accounts.",
+  "access": "self_serve_free",
+  "access_note": "Any user can sign up for a Gumroad account and generate API access tokens or applications from advanced settings for free.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers products, reviews, categories, files, sales, subscribers, licenses, payouts, earnings, and user profiles.",
+  "mcp": "official",
+  "mcp_note": "Gumroad provides official MCP servers for assistants like Claude and ChatGPT.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "An AI toolkit can be built immediately using self-serve API access or official MCP servers.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://gumroad.com/api",
+    "quote": "The Gumroad OAuth API is based around REST. We return JSON for every request, including errors."
+   },
+   {
+    "field": "access",
+    "url": "https://gumroad.com/help/article/280-create-application-api",
+    "quote": "First, sign in to your Gumroad account. Then, go to advanced settings. Here, you'll see a form to create a new application."
+   },
+   {
+    "field": "api",
+    "url": "https://gumroad.com/api",
+    "quote": "Methods Products Public product page Reviews Categories Files Covers Thumbnails Media library Variant categories Offer codes UTM links Emails Workflows Custom fields User Public profile Refund policy Resource subscriptions Sales Subscribers Licenses Payouts Tax forms Earnings"
+   },
+   {
+    "field": "mcp",
+    "url": "https://gumroad.com/mcp",
+    "quote": "Gumroad MCP Connect your Gumroad store to the AI assistant you already use. Check sales, draft products, publish them, and track payouts from your chat."
+   },
+   {
+    "field": "verdict",
+    "url": "https://gumroad.com/help/article/280-create-application-api",
+    "quote": "With your access token in hand, head back to our API documentation for a list of endpoints the API makes available."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Gumroad API authentication developer documentation gumroad.com/api",
+  "Gumroad API access pricing plan requirements",
+  "Gumroad MCP server official"
+ ],
+ "picked": [
+  "https://gumroad.com/api",
+  "https://gumroad.com/help/article/280-create-application-api",
+  "https://gumroad.com/mcp",
+  "https://gumroad.com/claude",
+  "https://gumroad.com/chatgpt",
+  "https://www.postman.com/api-evangelist/gumroad/request/dcm1xdp/get-products",
+  "https://mcpservers.org/servers/rmarescu/gumroad-mcp"
+ ],
+ "read": [
+  "https://gumroad.com/api",
+  "https://gumroad.com/help/article/280-create-application-api",
+  "https://gumroad.com/mcp",
+  "https://gumroad.com/claude",
+  "https://gumroad.com/chatgpt",
+  "https://www.postman.com/api-evangelist/gumroad/request/dcm1xdp/get-products?sideView=agentMode"
+ ]
+}

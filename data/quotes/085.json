@@ -1,0 +1,37 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://glama.ai/mcp/connectors/io.github.iPAYX-Technologies/mcp-fx-audit/tools/full_forensic_fx_report",
+   "quote": "Available without an API key within the shared allowance of 3 audits per IP per calendar month; valid Bearer API keys retain existing access.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://glama.ai/mcp/connectors/io.github.iPAYX-Technologies/mcp-fx-audit/tools/full_forensic_fx_report",
+   "quote": "Available without an API key within the shared allowance of 3 audits per IP per calendar month; valid Bearer API keys retain existing access.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://www.claudemcp.org/mcp/registry/io-github-ipayx-stellar-fx-audit-917c1f29f0fe.html",
+   "quote": "iPayX FX Audit io.github.Ipayx-stellar/fx-audit Forensic FX audit. Detects hidden bank markups in real time.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "api",
+   "problem": "No evidence given for api.",
+   "by": "rules"
+  },
+  {
+   "field": "api",
+   "problem": "api_types is empty or mixes 'none' with real types.",
+   "by": "rules"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://airtable.com/developers/web/guides/personal-access-tokens",
+   "quote": "Personal access tokens should be passed with your API requests as a Authorization: Bearer header.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "auth",
+   "url": "https://airtable.com/developers/agents/mcp/getting-started",
+   "quote": "Our MCP server supports two authentication methods: OAuth (recommended for end-user connections) and Personal Access Tokens",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://airtable.com/pricing",
+   "quote": "Our Free plan is available to teams for no charge and provides the key building blocks to help you build applications.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://airtable.com/developers/web/api/introduction",
+   "quote": "The Airtable API can be used to integrate your data in Airtable with any external system. The API closely follows REST semantics, uses JSON to encode objects",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://airtable.com/developers/agents/mcp/getting-started",
+   "quote": "Airtable's MCP server lets you connect AI tools directly to your Airtable bases. This integration allows you to ask questions about your data, create and update records",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://airtable.com/developers/agents/mcp/getting-started",
+   "quote": "The server is available to all users on all plans.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "by": "composio catalog",
+   "problem": "Composio's toolkit 'airtable' also lists ['api_key']. Confirm in the vendor docs."
+  }
+ ]
+}

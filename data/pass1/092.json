@@ -1,0 +1,76 @@
+{
+ "app": {
+  "id": 92,
+  "name": "Otter AI",
+  "category": "AI, Research and Media-native",
+  "hint": "help.otter.ai (MCP server)"
+ },
+ "finding": {
+  "one_liner": "Otter.ai provides meeting transcription, summaries, and AI chat, featuring both a hosted MCP server and a Enterprise-gated REST API.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "The MCP server uses OAuth 2.1 with browser consent, whereas the Public API authenticates with a static Bearer API key.",
+  "access": "paid_plan",
+  "access_note": "While standard accounts can access the MCP server, the Public API requires an Enterprise workspace.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers conversations, channels, members, audio downloads, workspace details, and webhooks.",
+  "mcp": "official",
+  "mcp_note": "Otter operates an official hosted MCP server providing search, fetch transcript, and user info capabilities.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "An MCP-backed agent can be built on standard accounts, but the full API requires an Enterprise plan.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
+    "quote": "The MCP server uses OAuth 2.1 with a browser consent step, minting a token scoped to what the user authorized. The API does not support OAuth at all; it uses a static Bearer key the user generates in the dashboard."
+   },
+   {
+    "field": "access",
+    "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
+    "quote": "Availability: Standard Otter account (for MCP) vs Enterprise workspaces only (for API)"
+   },
+   {
+    "field": "api",
+    "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
+    "quote": "The Public API is a REST surface at api.otter.ai/v1, available to Enterprise workspaces only. It authenticates with a Bearer API key created in the workspace Developer settings"
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
+    "quote": "Otter runs a provider-hosted MCP server at mcp.otter.ai/mcp. Access is OAuth-authenticated with per-meeting permissions"
+   },
+   {
+    "field": "verdict",
+    "url": "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+    "quote": "With Otter's MCP Server, your AI tools can: Search your meeting transcripts across all time periods Analyze patterns and themes across multiple meetings"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Otter AI API authentication developer documentation help.otter.ai (MCP server)",
+  "Otter AI API access pricing plan requirements",
+  "Otter AI MCP server official"
+ ],
+ "picked": [
+  "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+  "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server",
+  "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+  "https://otter.ai/integration/claude",
+  "https://otter.ai/pricing",
+  "https://www.scalekit.com/blog/otter-mcp-vs-api"
+ ],
+ "read": [
+  "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+  "https://otter.ai/integration/claude",
+  "https://otter.ai/pricing",
+  "https://www.scalekit.com/blog/otter-mcp-vs-api"
+ ]
+}

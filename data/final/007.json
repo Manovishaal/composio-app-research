@@ -1,0 +1,123 @@
+{
+ "app": {
+  "id": 7,
+  "name": "Zoho CRM",
+  "category": "CRM and Sales",
+  "hint": "zoho.com/crm"
+ },
+ "finding": {
+  "one_liner": "Zoho CRM is a customer relationship management platform featuring comprehensive developer APIs and native Model Context Protocol (MCP) server support for AI agents.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "Zoho CRM APIs use the OAuth 2.0 protocol for authentication and require generating an organization-specific grant token or using the self-client flow.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for free and access developer features, APIs, and the CRM Free Edition supporting up to 3 users.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Zoho CRM offers extensive REST APIs and GraphQL APIs covering modules, records, and customization.",
+  "mcp": "official",
+  "mcp_note": "Zoho provides official MCP servers for Zoho CRM that connect AI tools to CRM capabilities using natural language.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "An AI toolkit can be built immediately using self-serve developer accounts, OAuth 2.0, and official MCP servers.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+    "quote": "The Zoho CRM API uses the OAuth 2.0 protocol for authentication. OAuth 2.0 is an industry-standard protocol specification that enables third-party applications (clients) to gain delegated access to protected resources in Zoho via an API."
+   },
+   {
+    "field": "access",
+    "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+    "quote": "Does Zoho CRM have a free edition? Yes, Zoho CRM does have free edition that supports upto 3 users"
+   },
+   {
+    "field": "api",
+    "url": "https://www.zoho.com/crm/developer/docs/api/v8/",
+    "quote": "Developer APIs GraphQL APIs"
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.zoho.com/crm/developer/docs/mcp/overview.html",
+    "quote": "Zoho CRM MCP servers connect your AI tools to Zoho CRM. They provide CRM capabilities as tools that your AI agent can use during a conversation."
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.zoho.com/crm/developer/mcp.html",
+    "quote": "Deploy four composable MCP servers that give your AI agent secure, scoped access to your Zoho CRM. Works with any LLM. You stay in complete control."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+   "quote": "The Zoho CRM API uses the OAuth 2.0 protocol for authentication. OAuth 2.0 is an industry-standard protocol specification that enables third-party applications (clients) to gain delegated access to protected resources in Zoho via an API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+   "quote": "Does Zoho CRM have a free edition? Yes, Zoho CRM does have free edition that supports upto 3 users",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://www.zoho.com/crm/developer/docs/api/v8/",
+   "quote": "Developer APIs GraphQL APIs",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://www.zoho.com/crm/developer/docs/mcp/overview.html",
+   "quote": "Zoho CRM MCP servers connect your AI tools to Zoho CRM. They provide CRM capabilities as tools that your AI agent can use during a conversation.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://www.zoho.com/crm/developer/mcp.html",
+   "quote": "Deploy four composable MCP servers that give your AI agent secure, scoped access to your Zoho CRM. Works with any LLM. You stay in complete control.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "api",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://www.zoho.com/crm/developer/docs/api/v8/ : Zoho CRM V8 APIs ... Developer APIs ... GraphQL APIs"
+    },
+    {
+     "field": "api",
+     "problem": "The researcher listed GraphQL APIs, but the documentation page (https://www.zoho.com/crm/developer/docs/api/v8/) and index show Developer APIs and REST APIs, but no GraphQL API is documented for Zoho CRM V8.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://help.zoho.com/portal/en/community/topic/enabling-zoho-crm-api-access",
+  "https://help.zoho.com/portal/en/community/topic/zoho-crm-api-access-permission",
+  "https://help.zoho.com/portal/en/community/topic/adding-leads-using-crm-api",
+  "https://help.zoho.com/portal/en/community/topic/setting-up-the-api-key"
+ ]
+}

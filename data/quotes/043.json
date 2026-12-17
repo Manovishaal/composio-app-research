@@ -1,0 +1,39 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.bigcommerce.com/developer/docs/overview/quick-start",
+   "quote": "Send requests to https://api.bigcommerce.com/stores/{{STORE_HASH}}/v3/catalog/products and authenticate with an X-Auth-Token header.",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.bigcommerce.com/developer/docs/overview/quick-start",
+   "quote": "Sign up for a free BigCommerce trial store to test API calls and build integrations without affecting live data.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.bigcommerce.com/developer/api-reference/about-our-apis",
+   "quote": "The Admin REST APIs are server-side APIs that let you act as a store administrator: manage the catalog, orders, customers, content, store settings, and payments.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.bigcommerce.com/developer/api-reference/mcp/overview",
+   "quote": "BigCommerce supports MCP in three ways. Each one serves a different kind of agent and acts with a different level of access.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://docs.bigcommerce.com/developer/docs/overview/quick-start : Send requests to https://api.bigcommerce.com/stores/{{STORE_HASH}}/v3/catalog/products and authenticate with an X-Auth-Token header."
+  }
+ ]
+}

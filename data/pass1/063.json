@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 63,
+  "name": "Netlify",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "docs.netlify.com/api"
+ },
+ "finding": {
+  "one_liner": "A web hosting and developer platform providing APIs to manage atomic site deploys, functions, environment variables, and agent workflows.",
+  "auth_methods": [
+   "oauth2",
+   "token"
+  ],
+  "auth_note": "Netlify uses OAuth2 and personal access tokens (PATs) passed via a Bearer token in the Authorization header.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account immediately with no cost.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Netlify provides a broad REST API and an OpenAPI specification covering sites, deployments, environment variables, forms, and hooks.",
+  "mcp": "official",
+  "mcp_note": "Netlify publishes an official Model Context Protocol (MCP) server supporting remote and local connections for code agents.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Netlify offers a free self-serve account, complete REST API documentation, and an official MCP server, allowing a toolkit to be built immediately.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+    "quote": "To authenticate API requests, include the token in the authorization header: Authorization: Bearer <YOUR_PERSONAL_ACCESS_TOKEN>"
+   },
+   {
+    "field": "access",
+    "url": "https://www.netlify.com/pricing/",
+    "quote": "Free forever. Build and deploy free forever. $0 / forever"
+   },
+   {
+    "field": "api",
+    "url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+    "quote": "Use the Netlify REST API to manage atomic deploys of your sites and apps, manage form submissions, inject JavaScript snippets, manage DNS"
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/netlify/netlify-mcp",
+    "quote": "Netlify's Official MCP server · GitHub"
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+    "quote": "Get started with the Netlify API"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Netlify API authentication developer documentation docs.netlify.com/api",
+  "Netlify API access pricing plan requirements",
+  "Netlify MCP server official"
+ ],
+ "picked": [
+  "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+  "https://open-api.netlify.com/",
+  "https://docs.netlify.com/api-and-cli-guides/cli-guides/get-started-with-cli/",
+  "https://www.netlify.com/pricing/",
+  "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
+  "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/",
+  "https://github.com/netlify/netlify-mcp"
+ ],
+ "read": [
+  "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+  "https://open-api.netlify.com/",
+  "https://docs.netlify.com/api-and-cli-guides/cli-guides/get-started-with-cli/",
+  "https://www.netlify.com/pricing/",
+  "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
+  "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/",
+  "https://github.com/netlify/netlify-mcp"
+ ]
+}

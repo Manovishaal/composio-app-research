@@ -1,0 +1,77 @@
+{
+ "app": {
+  "id": 100,
+  "name": "Grain",
+  "category": "AI, Research and Media-native",
+  "hint": "grain.com (meeting notes)"
+ },
+ "finding": {
+  "one_liner": "An AI meeting notetaker and conversation intelligence platform providing meeting recordings, transcripts, and a public API.",
+  "auth_methods": [
+   "token",
+   "oauth2"
+  ],
+  "auth_note": "Grain supports Personal Access Tokens, Workspace Access Tokens, and OAuth2, with requests carrying the token in an Authorization: Bearer header.",
+  "access": "self_serve_free",
+  "access_note": "Personal API access and Personal Access Tokens are available on every plan, including Free.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The public API lets developers read meeting data, manage recordings, organize playlists and clips, download transcripts, and receive real-time webhooks.",
+  "mcp": "official",
+  "mcp_note": "Grain publishes an official MCP server for Claude and other MCP clients to securely access meetings, notes, transcripts, and deals natively.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for a free account immediately, generate a Personal Access Token, and build integrations or use the official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://support.grain.com/en/articles/18792556-grain-api",
+    "quote": "Grain supports three authentication methods depending on your use case. Every request sends the token in an Authorization: Bearer header."
+   },
+   {
+    "field": "access",
+    "url": "https://support.grain.com/en/articles/18792556-grain-api",
+    "quote": "Personal Access Token (PAT): grants access on behalf of a single user... Available on every plan, including Free."
+   },
+   {
+    "field": "api",
+    "url": "https://support.grain.com/en/articles/18792556-grain-api",
+    "quote": "The Grain API lets developers read meeting data, manage recordings, and receive real-time events from Grain programmatically."
+   },
+   {
+    "field": "mcp",
+    "url": "https://grain.com/release-note/06-18-2025",
+    "quote": "Grain's official MCP server is available now for all users! 🎉"
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.grain.com/",
+    "quote": "A Personal Access Token (PAT) authenticates requests as you, with the same access you have in Grain. Generate one here: https://grain.com/app/settings/integrations?tab=api"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Grain API authentication developer documentation grain.com (meeting notes)",
+  "Grain API access pricing plan requirements",
+  "Grain MCP server official"
+ ],
+ "picked": [
+  "https://support.grain.com/en/articles/18792556-grain-api",
+  "https://developers.grain.com/",
+  "https://grain.com/pricing",
+  "https://developers.grain.com/mcp/",
+  "https://grain.com/release-note/06-18-2025"
+ ],
+ "read": [
+  "https://support.grain.com/en/articles/18792556-grain-api",
+  "https://developers.grain.com/",
+  "https://grain.com/pricing",
+  "https://developers.grain.com/mcp/",
+  "https://grain.com/release-note/06-18-2025",
+  "https://grain.com"
+ ]
+}

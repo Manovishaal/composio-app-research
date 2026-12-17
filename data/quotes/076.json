@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developer.monday.com/api-reference/docs/authentication",
+   "quote": "The monday.com platform API utilizes personal V2 API tokens to authenticate requests and identify the user making the call.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developer.monday.com/api-reference/docs/authentication",
+   "quote": "If you don't have a monday.com account yet, create a free developer account to get an API token and start testing.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developer.monday.com/api-reference/docs/basics",
+   "quote": "The monday GraphQL API is part of the monday apps framework. It is an application layer that allows apps to read and update data inside a monday.com account. It supports operations boards, items, column values, users, workspaces, and more.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://github.com/mondaycom/mcp",
+   "quote": "This repository, maintained by the monday.com AI team, provides a comprehensive set of tools for AI agent developers who want to integrate with monday.com.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developer.monday.com/api-reference/docs/authentication",
+   "quote": "If you don't have a monday.com account yet, create a free developer account to get an API token and start testing.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

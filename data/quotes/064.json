@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/",
+   "quote": "Once you create your API token, all API requests are authorized in the same way. Cloudflare uses the RFC standard Authorization: Bearer <API_TOKEN> interface.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+   "quote": "From the Cloudflare dashboard, go to My Profile > API Tokens for user tokens. For Account API tokens, go to Manage account > Account API tokens.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+   "quote": "It provides access to the entire Cloudflare API — over 2,500 endpoints across DNS, Workers, R2, Zero Trust, and every other product — and to the Cloudflare developer documentation.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+   "quote": "The Cloudflare API MCP server at https://mcp.cloudflare.com/mcp is the only MCP server you need to work with Cloudflare.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://www.cloudflare.com/plans/",
+   "quote": "Start building for free — no credit card required.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 88,
+  "name": "Brex",
+  "category": "Finance and Fintech",
+  "hint": "developer.brex.com"
+ },
+ "finding": {
+  "one_liner": "Brex provides corporate cards, expense management, and payments with comprehensive REST APIs and an official Model Context Protocol server.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Brex supports OAuth for user sessions and API keys (user tokens) generated from the dashboard with specific scopes.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free plan tier and generate API tokens or connect via OAuth self-service.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST APIs cover accounting, budgets, expenses, onboarding, payments, team, transactions, travel, and webhooks.",
+  "mcp": "official",
+  "mcp_note": "Brex publishes an official MCP server hosted at https://api.brex.com/mcp supporting OAuth and API key authentication.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can immediately access APIs and the official MCP server using self-serve credentials on the free tier.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.brex.com/guides/authentication",
+    "quote": "To start making calls to Brex APIs, generate a user token from your Brex dashboard and pass it along in your API call headers."
+   },
+   {
+    "field": "access",
+    "url": "https://www.brex.com/pricing",
+    "quote": "Essentials For startups and growing companies $0 user/month Try Brex for free ... Brex API access"
+   },
+   {
+    "field": "api",
+    "url": "https://developer.brex.com/",
+    "quote": "Brex REST APIs are defined using the OpenAPI specification and use standard HTTP response codes and verbs."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developer.brex.com/docs/mcp",
+    "quote": "The Brex MCP server lets AI assistants interact directly with your Brex account: manage expenses, look up users, check cards, review banking transactions, track bills, and more through natural language."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developer.brex.com/docs/mcp",
+    "quote": "The server is hosted at https://api.brex.com/mcp and supports any MCP-compatible client. Most clients handle authentication automatically with discovery."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Brex API authentication developer documentation developer.brex.com",
+  "Brex API access pricing plan requirements",
+  "Brex MCP server official"
+ ],
+ "picked": [
+  "https://developer.brex.com/",
+  "https://developer.brex.com/guides/authentication",
+  "https://developer.brex.com/guides/quickstart",
+  "https://www.brex.com/product/api",
+  "https://www.brex.com/pricing",
+  "https://developer.brex.com/docs/mcp",
+  "https://www.brex.com/journal/brex-mcp-connect-brex-to-ai-tools"
+ ],
+ "read": [
+  "https://developer.brex.com/",
+  "https://developer.brex.com/guides/authentication",
+  "https://developer.brex.com/guides/quickstart",
+  "https://www.brex.com/product/api",
+  "https://www.brex.com/pricing",
+  "https://developer.brex.com/docs/mcp",
+  "https://www.brex.com/journal/brex-mcp-connect-brex-to-ai-tools"
+ ]
+}

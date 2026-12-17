@@ -1,0 +1,79 @@
+{
+ "app": {
+  "id": 87,
+  "name": "Xero",
+  "category": "Finance and Fintech",
+  "hint": "developer.xero.com"
+ },
+ "finding": {
+  "one_liner": "A cloud-based accounting software platform with APIs and an official Model Context Protocol (MCP) server for financial data automation.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "Xero's API and Remote MCP server use OAuth 2.0 with authorization code, PKCE, or client credentials.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free developer account and create apps starting from a free tier.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The API covers broad accounting, invoicing, contacts, reports, and payroll functionalities.",
+  "mcp": "official",
+  "mcp_note": "Xero provides an official Model Context Protocol (MCP) server and a hosted Remote MCP Server.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Xero provides self-serve free developer access, broad REST APIs, and official MCP support.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+    "quote": "OAuth 2.0 is a protocol that lets your app access a user’s account without accessing their password. Your app requests specific permission scopes and is granted an access token upon a user’s approval."
+   },
+   {
+    "field": "access",
+    "url": "https://developer.xero.com/pricing",
+    "quote": "Multi Organisation App Pricing. Apps that connect to many Xero organisations. Pick a plan based on how many connections you need and how much data your app uses. Starter: No charge."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.xero.com/pricing",
+    "quote": "Every plan includes: Open APIs and webhooks. AI Toolkit: MCP server, agentic SDKs, and prompt library."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/xeroapi/xero-mcp-server",
+    "quote": "This is a Model Context Protocol (MCP) server implementation for Xero. It provides a bridge between the MCP protocol and Xero's API, allowing for standardized access to Xero's accounting and business features."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developer.xero.com/",
+    "quote": "Xero's AI Toolkit. Get Started with Xero's AI Toolkit including OpenAI Agents SDK, MCP Server, LangChain and prompt examples."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Xero API authentication developer documentation developer.xero.com",
+  "Xero API access pricing plan requirements",
+  "Xero MCP server official"
+ ],
+ "picked": [
+  "https://developer.xero.com/",
+  "https://developer.xero.com/documentation/api/accounting/overview",
+  "https://developer.xero.com/documentation/guides/oauth2/overview/",
+  "https://developer.xero.com/pricing",
+  "https://github.com/xeroapi/xero-mcp-server",
+  "https://developer.xero.com/ai",
+  "https://developer.xero.com/documentation/guides/remote-mcp/overview/"
+ ],
+ "read": [
+  "https://developer.xero.com/",
+  "https://developer.xero.com/documentation/api/accounting/overview",
+  "https://developer.xero.com/documentation/guides/oauth2/overview/",
+  "https://developer.xero.com/pricing",
+  "https://github.com/xeroapi/xero-mcp-server",
+  "https://developer.xero.com/ai",
+  "https://developer.xero.com/documentation/guides/remote-mcp/overview/"
+ ]
+}

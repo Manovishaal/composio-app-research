@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 64,
+  "name": "Cloudflare",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "developers.cloudflare.com/api"
+ },
+ "finding": {
+  "one_liner": "Cloudflare provides security, performance, and compute primitives through a comprehensive REST API and official remote MCP servers.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Cloudflare uses API tokens sent as Bearer tokens or OAuth flows for authorization.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account and generate API tokens directly from the dashboard.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST and GraphQL APIs cover the vast majority of Cloudflare products and administrative features.",
+  "mcp": "official",
+  "mcp_note": "Cloudflare maintains official remote MCP servers including the Cloudflare API MCP server at https://mcp.cloudflare.com/mcp.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for free, obtain an API token or use OAuth, and immediately connect to the official MCP server or REST API.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/",
+    "quote": "Once you create your API token, all API requests are authorized in the same way. Cloudflare uses the RFC standard Authorization: Bearer <API_TOKEN> interface."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+    "quote": "From the Cloudflare dashboard, go to My Profile > API Tokens for user tokens. For Account API tokens, go to Manage account > Account API tokens."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+    "quote": "It provides access to the entire Cloudflare API — over 2,500 endpoints across DNS, Workers, R2, Zero Trust, and every other product — and to the Cloudflare developer documentation."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+    "quote": "The Cloudflare API MCP server at https://mcp.cloudflare.com/mcp is the only MCP server you need to work with Cloudflare."
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.cloudflare.com/plans/",
+    "quote": "Start building for free — no credit card required."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Cloudflare API authentication developer documentation developers.cloudflare.com/api",
+  "Cloudflare API access pricing plan requirements",
+  "Cloudflare MCP server official"
+ ],
+ "picked": [
+  "https://developers.cloudflare.com/fundamentals/api/",
+  "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+  "https://www.cloudflare.com/plans/",
+  "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+  "https://github.com/cloudflare/mcp-server-cloudflare",
+  "https://developers.cloudflare.com/api/accounts/",
+  "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/"
+ ],
+ "read": [
+  "https://developers.cloudflare.com/fundamentals/api/",
+  "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+  "https://www.cloudflare.com/plans/",
+  "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+  "https://github.com/cloudflare/mcp-server-cloudflare",
+  "https://developers.cloudflare.com/api/accounts/",
+  "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/"
+ ]
+}

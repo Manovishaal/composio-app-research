@@ -1,0 +1,74 @@
+{
+ "app": {
+  "id": 38,
+  "name": "Pinterest",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "developers.pinterest.com"
+ },
+ "finding": {
+  "one_liner": "Pinterest provides a comprehensive REST API for managing content, ads, catalogs, and analytics, with an official MCP server announced.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "Pinterest API uses OAuth 2.0 and supports Authorization Code and Client Credentials grant types.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free developer account and start with Trial access.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers conversion tracking, content management, ad management, media planning, targeting, shopping management, and analytics.",
+  "mcp": "official",
+  "mcp_note": "An official Pinterest MCP server has been announced and is on the way/in development.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for free, get trial access, and start building today using standard OAuth credentials.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+    "quote": "Our implementation of grant types and access tokens follows OAuth 2.0 specifications. To learn more about OAuth and grant types, see the OAuth 2.0 Authorization Framework RFC."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.pinterest.com/docs/key-concepts/access-tiers/",
+    "quote": "If approved for API use, your app receives Trial access, which is best for exploring our API features."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.pinterest.com/docs/api/v5/introduction/",
+    "quote": "The Pinterest API significantly increases the scope of what is possible for you to create as a site or application developer."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.pinterest.com/about-pinterest-mcp/",
+    "quote": "Model Context Protocol (MCP) is an open standard that enables AI assistants to connect directly with external services. The Pinterest MCP Server brings Pinterest data into the AI tools you already use"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Pinterest API authentication developer documentation developers.pinterest.com",
+  "Pinterest API access pricing plan requirements",
+  "Pinterest MCP server official"
+ ],
+ "picked": [
+  "https://developers.pinterest.com/",
+  "https://developers.pinterest.com/docs/api/v5/introduction/",
+  "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+  "https://developers.pinterest.com/docs/key-concepts/access-tiers/",
+  "https://developers.pinterest.com/about-pinterest-mcp/",
+  "https://community.pinterest.biz/t/introducing-the-pinterest-mcp-server/51358",
+  "https://medium.com/pinterest-engineering/building-an-mcp-ecosystem-at-pinterest-d881eb4c16f1"
+ ],
+ "read": [
+  "https://developers.pinterest.com/",
+  "https://developers.pinterest.com/docs/api/v5/introduction/",
+  "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+  "https://developers.pinterest.com/docs/key-concepts/access-tiers/",
+  "https://developers.pinterest.com/about-pinterest-mcp/",
+  "https://community.pinterest.biz/t/introducing-the-pinterest-mcp-server/51358",
+  "https://developers.pinterest.com"
+ ]
+}

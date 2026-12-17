@@ -1,0 +1,118 @@
+{
+ "app": {
+  "id": 31,
+  "name": "Google Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "developers.google.com/google-ads"
+ },
+ "finding": {
+  "one_liner": "Programmatic interface for managing Google Ads accounts and campaigns with official MCP support.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "Google Ads API uses the OAuth 2.0 protocol for authentication and authorization.",
+  "access": "self_serve_free",
+  "access_note": "You start with Test Access after enabling the API and can apply for production access levels directly in the Google Cloud Console.",
+  "api_types": [
+   "rest",
+   "other"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Covers account management, reporting, campaigns, bidding, and conversions via gRPC/REST endpoints and client libraries.",
+  "mcp": "official",
+  "mcp_note": "An official Google Ads MCP server is provided by Google for LLMs and AI agents to query and manage accounts.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built today using self-serve credentials and the official MCP server or client libraries.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+    "quote": "Just like other Google APIs, Google Ads API uses the OAuth 2.0 protocol for authentication and authorization."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+    "quote": "Enable Google Ads API in your Google Cloud project to automatically be granted Test access for your project."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.google.com/google-ads/api/docs/get-started/introduction",
+    "quote": "The Google Ads API is the programmatic interface to Google Ads, used for managing large or complex Google Ads accounts and campaigns."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+    "quote": "The Google Ads MCP server provides a standardized bridge to the Google Ads API. It lets AI agents retrieve and analyze account data, create assets, upload videos, and manage labels by using natural language."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.google.com/google-ads/api/docs/productionize/access-levels",
+    "quote": "The Google Ads API is free to use; there are no charges for using the Google Ads API at Explorer access, Basic access, or Standard access levels."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+   "quote": "Just like other Google APIs, Google Ads API uses the OAuth 2.0 protocol for authentication and authorization.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+   "quote": "Enable Google Ads API in your Google Cloud project to automatically be granted Test access for your project.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.google.com/google-ads/api/docs/get-started/introduction",
+   "quote": "The Google Ads API is the programmatic interface to Google Ads, used for managing large or complex Google Ads accounts and campaigns.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+   "quote": "The Google Ads MCP server provides a standardized bridge to the Google Ads API. It lets AI agents retrieve and analyze account data, create assets, upload videos, and manage labels by using natural language.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.google.com/google-ads/api/docs/productionize/access-levels",
+   "quote": "The Google Ads API is free to use; there are no charges for using the Google Ads API at Explorer access, Basic access, or Standard access levels.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "verdict",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://developers.google.com/google-ads/api/docs/api-policy/access-levels : The Google Ads API is free to use; there are no charges for using the Google Ads API at Explorer access, Basic access, or Standard access levels."
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://groups.google.com/g/adwords-api/c/5A7_mhHyeFU",
+  "https://support.google.com/google-ads/answer/14428553?hl=en",
+  "https://business.google.com/us/ad-tools/google-ads-api/",
+  "https://developers.google.com/google-ads/api/docs/get-started/make-first-call"
+ ]
+}

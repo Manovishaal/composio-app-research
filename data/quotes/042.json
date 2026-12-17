@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+   "quote": "You may use HTTP Basic Auth by providing the REST API Consumer Key as the username and the REST API Consumer Secret as the password.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://woocommerce.com/pricing/",
+   "quote": "WooCommerce is the free, Open Source ecommerce platform for WordPress. Build a custom online store and only pay for the added features you use — no platform fees, no revenue share.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developer.woocommerce.com/docs/apis/rest-api/",
+   "quote": "WooCommerce (WC) 2.6+ is fully integrated with the WordPress REST API. This allows WC data to be created, read, updated, and deleted using requests in JSON format",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developer.woocommerce.com/docs/features/mcp/",
+   "quote": "WooCommerce registers store operations as abilities in WordPress. AI assistants can discover and run those abilities through the Model Context Protocol (MCP)",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+   "quote": "Most integrations require you to generate API keys in WooCommerce and enter them in the external service to establish the connection.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

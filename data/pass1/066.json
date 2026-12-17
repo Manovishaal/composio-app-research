@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 66,
+  "name": "Neo4j",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "neo4j.com/docs/api"
+ },
+ "finding": {
+  "one_liner": "Graph database platform for storing and querying connected data with Cypher query language and native Model Context Protocol support.",
+  "auth_methods": [
+   "basic",
+   "api_key"
+  ],
+  "auth_note": "Neo4j uses standard username/password credentials for database connections and API keys for the cloud management Aura API.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free cloud instance (AuraDB Free) or download the self-managed community edition at no cost.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The platform provides a modern Query API for executing Cypher statements over HTTP, as well as management and GraphQL APIs.",
+  "mcp": "official",
+  "mcp_note": "Neo4j provides an official MCP server package (neo4j-mcp-server) giving AI assistants direct, structured access to graph schemas and Cypher queries.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit and AI agent integrations can be built today using self-serve free instances and the official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://github.com/neo4j/mcp",
+    "quote": "\"NEO4J_MCP_USERNAME\": \"neo4j\",\n\"NEO4J_MCP_PASSWORD\": \"password\","
+   },
+   {
+    "field": "access",
+    "url": "https://neo4j.com/docs/query-api/current/",
+    "quote": "A running instance of Neo4j — If you don’t have one, install Neo4j locally or sign up for an Aura cloud instance."
+   },
+   {
+    "field": "api",
+    "url": "https://neo4j.com/docs/query-api/current/",
+    "quote": "The Query API allows to execute Cypher statements against a Neo4j server through HTTP requests."
+   },
+   {
+    "field": "mcp",
+    "url": "https://neo4j.com/developer/genai-ecosystem/model-context-protocol-mcp/",
+    "quote": "The official MCP Server for Neo4j, is a local MCP server that is downloadable as a binary and works with all types of Neo4j Deployments"
+   },
+   {
+    "field": "verdict",
+    "url": "https://github.com/neo4j/mcp",
+    "quote": "Neo4j MCP gives AI assistants and LLM-powered tools direct, structured access to your Neo4j graph database."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Neo4j API authentication developer documentation neo4j.com/docs/api",
+  "Neo4j API access pricing plan requirements",
+  "Neo4j MCP server official"
+ ],
+ "picked": [
+  "https://neo4j.com/docs/query-api/current/",
+  "https://neo4j.com/docs/http-api/current/",
+  "https://neo4j.com/docs/aura/api/overview/",
+  "https://neo4j.com/docs/operations-manual/current/authentication-authorization/",
+  "https://neo4j.com/pricing/",
+  "https://neo4j.com/developer/genai-ecosystem/model-context-protocol-mcp/",
+  "https://github.com/neo4j/mcp"
+ ],
+ "read": [
+  "https://neo4j.com/docs/query-api/current/",
+  "https://neo4j.com/docs/http-api/current/",
+  "https://neo4j.com/docs/aura/api/overview/",
+  "https://neo4j.com/docs/operations-manual/current/authentication-authorization/",
+  "https://neo4j.com/pricing/",
+  "https://neo4j.com/developer/genai-ecosystem/model-context-protocol-mcp/",
+  "https://github.com/neo4j/mcp"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "app": {
+  "id": 2,
+  "name": "HubSpot",
+  "category": "CRM and Sales",
+  "hint": "hubspot.com"
+ },
+ "finding": {
+  "one_liner": "A CRM and sales platform providing extensive REST APIs and MCP servers for AI agents and custom app development.",
+  "auth_methods": [
+   "oauth2",
+   "api_key",
+   "token",
+   "other"
+  ],
+  "auth_note": "HubSpot supports OAuth 2.0 (including PKCE for MCP), static auth access tokens, service keys, and developer API keys.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free developer account at no cost to access test data and developer tools.",
+  "api_types": [
+   "rest",
+   "graphql"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST and GraphQL APIs cover the majority of CRM records, marketing assets, content, and system configurations.",
+  "mcp": "official",
+  "mcp_note": "HubSpot publishes official remote and local MCP servers for accessing CRM data and developer tooling.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Toolkits can be built today using self-serve free developer accounts and official APIs or MCP servers.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+    "quote": "While building apps on the developer platform, you can configure authentication based on how you plan to install your app. HubSpot also provides local authentication tooling via the HubSpot CLI."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.hubspot.com/ai-tools/mcp",
+    "quote": "Create a free developer account. You’ll get a test account with sample CRM data to build against."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.hubspot.com/ai-tools/mcp",
+    "quote": "HubSpot’s APIs are the foundation the MCP server and Agent CLI are built on. Use them when a workflow needs precise control, like syncing data, customizing an account, or automating a one-of-a-kind process."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.hubspot.com/ai-tools/mcp",
+    "quote": "The HubSpot MCP server is a hosted endpoint that external AI tools and agents connect to over OAuth. It’s the same server behind HubSpot’s connectors for Claude, ChatGPT, Gemini, and Microsoft Copilot, and it respects each user’s HubSpot permissions."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.hubspot.com/ai-tools/mcp",
+    "quote": "Create a free developer account and connect your first agent to HubSpot in minutes, with permissions in place from the very first call."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+   "quote": "While building apps on the developer platform, you can configure authentication based on how you plan to install your app. HubSpot also provides local authentication tooling via the HubSpot CLI.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.hubspot.com/ai-tools/mcp",
+   "quote": "Create a free developer account. You’ll get a test account with sample CRM data to build against.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.hubspot.com/ai-tools/mcp",
+   "quote": "HubSpot’s APIs are the foundation the MCP server and Agent CLI are built on. Use them when a workflow needs precise control, like syncing data, customizing an account, or automating a one-of-a-kind process.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.hubspot.com/ai-tools/mcp",
+   "quote": "The HubSpot MCP server is a hosted endpoint that external AI tools and agents connect to over OAuth. It’s the same server behind HubSpot’s connectors for Claude, ChatGPT, Gemini, and Microsoft Copilot, and it respects each user’s HubSpot permissions.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.hubspot.com/ai-tools/mcp",
+   "quote": "Create a free developer account and connect your first agent to HubSpot in minutes, with permissions in place from the very first call.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": []
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://knowledge.hubspot.com/user-management/hubspot-user-permissions-guide",
+  "https://developers.hubspot.com/blog/how-to-use-apis-to-supercharge-hubspots-crm"
+ ]
+}

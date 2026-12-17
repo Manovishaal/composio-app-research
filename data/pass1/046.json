@@ -1,0 +1,75 @@
+{
+ "app": {
+  "id": 46,
+  "name": "Squarespace",
+  "category": "Ecommerce",
+  "hint": "developers.squarespace.com"
+ },
+ "finding": {
+  "one_liner": "Squarespace provides Commerce APIs and a remote Model Context Protocol server to build applications, manage storefronts, and integrate AI assistants.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Depending on your development needs, authenticate requests by using an API key or OAuth access token.",
+  "access": "self_serve_free",
+  "access_note": "Developers can generate API keys directly inside a Squarespace site or register an OAuth client through self-serve processes.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Commerce APIs cover orders, products, inventory, transactions, contacts, discounts, analytics, and webhooks.",
+  "mcp": "official",
+  "mcp_note": "Squarespace publishes an official remote MCP server at https://mcp.squarespace.com/mcp supporting domain and commerce toolsets.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A toolkit can be built today using self-serve API keys or OAuth credentials, or via the official remote MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+    "quote": "Then, depending on your development needs, authenticate requests by using an API key or OAuth access token."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+    "quote": "Follow the steps below to generate an API key for a custom application."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.squarespace.com/commerce-apis/overview",
+    "quote": "All Commerce APIs are built on HTTPS and designed with REST principles in mind."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.squarespace.com/mcp/overview",
+    "quote": "The Squarespace MCP server connects AI assistants to Squarespace. It's built on the Model Context Protocol, an open standard for connecting AI applications to outside tools"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Squarespace API authentication developer documentation developers.squarespace.com",
+  "Squarespace API access pricing plan requirements",
+  "Squarespace MCP server official"
+ ],
+ "picked": [
+  "https://developers.squarespace.com/",
+  "https://developers.squarespace.com/commerce-apis/overview",
+  "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+  "https://developers.squarespace.com/commerce-apis/oauth",
+  "https://support.squarespace.com/hc/en-us/articles/236297987-Squarespace-API-keys",
+  "https://developers.squarespace.com/mcp/overview",
+  "https://developers.squarespace.com/mcp/connect-a-client"
+ ],
+ "read": [
+  "https://developers.squarespace.com/",
+  "https://developers.squarespace.com/commerce-apis/overview",
+  "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+  "https://developers.squarespace.com/commerce-apis/oauth",
+  "https://support.squarespace.com/hc/en-us/articles/236297987-Squarespace-API-keys",
+  "https://developers.squarespace.com/mcp/overview",
+  "https://developers.squarespace.com/mcp/connect-a-client"
+ ]
+}

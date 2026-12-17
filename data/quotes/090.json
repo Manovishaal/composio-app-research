@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+   "quote": "To authenticate to the PitchBook API, simply include a header named \"Authorization\" with the value of \"PB-Token {API_KEY}\" with each API request.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+   "quote": "The API is a separate offering from the PitchBook platform that requires a standalone contract agreement.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+   "quote": "The PitchBook API allows for direct, real time access to our expansive database of Companies, Deals, People, Investors, Fund, Service Provider and Limited Partner information.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://mcp-proxy-external.pitchbook.com/",
+   "quote": "PitchBook MCP External Gateway\nStatus\nMetrics\nSign In\n                        PitchBook MCP Gateway\nProduction Environment\n                        Secure Access to PitchBook's MCP Servers",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "verdict",
+   "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+   "quote": "Once you have estimated your API credit requirements, reach out to your Customer Success Manager to be invoiced for the required dollar amount.",
+   "status": "found",
+   "via": "browser"
+  }
+ ],
+ "open_problems": []
+}

@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.clay.com/public-api/authentication",
+   "quote": "Every request to the Clay Public API must include a Clay API key in the clay-api-key header.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.clay.com/pricing",
+   "quote": "Start building in Clay for free. No strings attached.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.clay.com/",
+   "quote": "Use the developer platform to search Clay’s GTM data, run reusable Clay logic, read table data, and work with Audiences programmatically.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://www.clay.com/guides/clay-mcp",
+   "quote": "Clay's MCP server uses it to expose 200+ data providers, AI research agents, and your team's prebuilt workflows inside ChatGPT, Claude, and Codex.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.clay.com/quickstart",
+   "quote": "Use the Public API to call Clay from your own applications and services — backend jobs, internal tools, queues, and product features.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

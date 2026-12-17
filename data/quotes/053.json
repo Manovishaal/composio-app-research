@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management",
+   "quote": "Provide it in the Authorization header when making requests: Authorization: Bearer YOUR_API_KEY.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.ahrefs.com/en/api/docs/introduction",
+   "quote": "Ahrefs API is available on eligible paid plans. On all other plans, you'll still have access to a limited set of free test queries.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://docs.ahrefs.com/en/api/docs/introduction",
+   "quote": "Currently, API v3 allows you to pull data from the Site Explorer, Keywords Explorer, SERP Overview, Rank Tracker, Site Audit, Brand Radar, Social Media Management, Content Helper and Bot Analytics endpoints",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+   "quote": "Ahrefs provides a hosted MCP server that allows users with a Lite plan or higher to connect their Ahrefs account to supported AI tools.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+   "quote": "The remote MCP server is available on paid plans starting from Lite.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "auth",
+   "by": "composio catalog",
+   "problem": "Composio's toolkit 'ahrefs' also lists ['oauth2']. Confirm in the vendor docs."
+  }
+ ]
+}

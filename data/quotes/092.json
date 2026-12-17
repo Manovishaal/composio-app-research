@@ -1,0 +1,46 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
+   "quote": "The MCP server uses OAuth 2.1 with a browser consent step, minting a token scoped to what the user authorized. The API does not support OAuth at all; it uses a static Bearer key the user generates in the dashboard.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
+   "quote": "Availability: Standard Otter account (for MCP) vs Enterprise workspaces only (for API)",
+   "status": "not_found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
+   "quote": "The Public API is a REST surface at api.otter.ai/v1, available to Enterprise workspaces only. It authenticates with a Bearer API key created in the workspace Developer settings",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://www.scalekit.com/blog/otter-mcp-vs-api",
+   "quote": "Otter runs a provider-hosted MCP server at mcp.otter.ai/mcp. Access is OAuth-authenticated with per-meeting permissions",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+   "quote": "With Otter's MCP Server, your AI tools can: Search your meeting transcripts across all time periods Analyze patterns and themes across multiple meetings",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": [
+  {
+   "field": "access",
+   "by": "quote check",
+   "problem": "Quote is not on the cited page. https://www.scalekit.com/blog/otter-mcp-vs-api : Availability: Standard Otter account (for MCP) vs Enterprise workspaces only (for API)"
+  }
+ ]
+}

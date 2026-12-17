@@ -1,0 +1,141 @@
+{
+ "app": {
+  "id": 22,
+  "name": "Twilio",
+  "category": "Communications and Messaging",
+  "hint": "twilio.com"
+ },
+ "finding": {
+  "one_liner": "Twilio is a communications platform providing APIs for messaging, voice, email, and conversational AI features.",
+  "auth_methods": [
+   "api_key",
+   "basic"
+  ],
+  "auth_note": "To authenticate requests to the Twilio APIs, Twilio supports HTTP Basic authentication. Use your API key SID as the username and your API key secret as the password.",
+  "access": "self_serve_free",
+  "access_note": "Sign up for a free trial with no credit card required and usage-based pay-as-you-go pricing.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Twilio offers a broad REST API covering communications, messaging, voice, video, authentication, and customer data products.",
+  "mcp": "official",
+  "mcp_note": "Twilio provides an official hosted documentation MCP server at mcp.twilio.com/docs, while community-driven MCP servers exist for execution-ready API access.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for free, get API credentials, and start building toolkits using Twilio's REST APIs.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://www.twilio.com/docs/iam/credentials/api",
+    "quote": "To authenticate requests to the Twilio APIs, Twilio supports HTTP Basic authentication. Use your API key SID as the username and your API key secret as the password."
+   },
+   {
+    "field": "access",
+    "url": "https://www.twilio.com/en-us/pricing",
+    "quote": "Sign up for a free trial—no credit card required"
+   },
+   {
+    "field": "api",
+    "url": "https://www.twilio.com/docs/ai/mcp",
+    "quote": "The Twilio Docs Model Context Protocol (MCP) server gives AI coding agents direct, structured access to Twilio's full API surface—over 1,800 endpoints across 30+ products—without leaving your IDE."
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.twilio.com/docs/ai/mcp",
+    "quote": "The server is hosted by Twilio at mcp.twilio.com/docs—point your IDE at the URL."
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.twilio.com/en-us/pricing",
+    "quote": "Sign up for a free trial—no credit card required"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://www.twilio.com/docs/iam/credentials/api",
+   "quote": "To authenticate requests to the Twilio APIs, Twilio supports HTTP Basic authentication. Use your API key SID as the username and your API key secret as the password.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.twilio.com/en-us/pricing",
+   "quote": "Sign up for a free trial—no credit card required",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://www.twilio.com/docs/ai/mcp",
+   "quote": "The Twilio Docs Model Context Protocol (MCP) server gives AI coding agents direct, structured access to Twilio's full API surface—over 1,800 endpoints across 30+ products—without leaving your IDE.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://www.twilio.com/docs/ai/mcp",
+   "quote": "The server is hosted by Twilio at mcp.twilio.com/docs—point your IDE at the URL.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://www.twilio.com/en-us/pricing",
+   "quote": "Sign up for a free trial—no credit card required",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "access",
+     "by": "trial check",
+     "problem": "access is 'self_serve_free' but the notes or quotes mention a trial. Keep it only if a page shows a free plan, developer account or sandbox that includes API access after the trial ends. Otherwise it is 'self_serve_trial'."
+    },
+    {
+     "field": "auth",
+     "by": "basic check",
+     "problem": "Lists 'basic' as well as 'api_key', but the notes or quotes describe the API key sent as the Basic username. That is 'api_key' alone. Keep 'basic' only if the API accepts a person's username and password, or an account ID with a secret."
+    },
+    {
+     "field": "mcp",
+     "problem": "The researcher listed MCP as 'official', but according to https://github.com/twilio-labs/mcp and https://www.twilio.com/docs/ai/mcp, Twilio's MCP server is a read-only documentation-retrieval server that indexes public API specs and does not execute API calls or act as a developer API toolkit server.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "composio catalog",
+     "problem": "Composio's toolkit 'twilio' also lists ['basic']. Confirm in the vendor docs."
+    },
+    {
+     "field": "mcp",
+     "problem": "The researcher listed Twilio's MCP server as 'community', but the official Twilio Docs MCP server is hosted and maintained by Twilio at mcp.twilio.com/docs, making it an official server as stated on https://www.twilio.com/docs/ai/mcp.",
+     "by": "critic"
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [
+  "auth_methods"
+ ],
+ "critic_read": [
+  "https://www.twilio.com/en-us/help/sales",
+  "https://www.twilio.com/docs/messaging/features/consent-api",
+  "https://www.twilio.com/en-us/messaging/channels/whatsapp",
+  "https://www.twilio.com/en-us/press/releases/twilio-announces-twilio-enterprise-plan-with-new-capabilities-for-advanced-security-access-management-and-granular-administration"
+ ]
+}

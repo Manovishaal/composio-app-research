@@ -1,0 +1,40 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://gumroad.com/api",
+   "quote": "The Gumroad OAuth API is based around REST. We return JSON for every request, including errors.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "access",
+   "url": "https://gumroad.com/help/article/280-create-application-api",
+   "quote": "First, sign in to your Gumroad account. Then, go to advanced settings. Here, you'll see a form to create a new application.",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "api",
+   "url": "https://gumroad.com/api",
+   "quote": "Methods Products Public product page Reviews Categories Files Covers Thumbnails Media library Variant categories Offer codes UTM links Emails Workflows Custom fields User Public profile Refund policy Resource subscriptions Sales Subscribers Licenses Payouts Tax forms Earnings",
+   "status": "found",
+   "via": "browser"
+  },
+  {
+   "field": "mcp",
+   "url": "https://gumroad.com/mcp",
+   "quote": "Gumroad MCP Connect your Gumroad store to the AI assistant you already use. Check sales, draft products, publish them, and track payouts from your chat.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://gumroad.com/help/article/280-create-application-api",
+   "quote": "With your access token in hand, head back to our API documentation for a list of endpoints the API makes available.",
+   "status": "found",
+   "via": "browser"
+  }
+ ],
+ "open_problems": []
+}

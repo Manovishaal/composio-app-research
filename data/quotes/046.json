@@ -1,0 +1,33 @@
+{
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+   "quote": "Then, depending on your development needs, authenticate requests by using an API key or OAuth access token.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+   "quote": "Follow the steps below to generate an API key for a custom application.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.squarespace.com/commerce-apis/overview",
+   "quote": "All Commerce APIs are built on HTTPS and designed with REST principles in mind.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://developers.squarespace.com/mcp/overview",
+   "quote": "The Squarespace MCP server connects AI assistants to Squarespace. It's built on the Model Context Protocol, an open standard for connecting AI applications to outside tools",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "open_problems": []
+}

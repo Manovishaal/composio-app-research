@@ -1,0 +1,140 @@
+{
+ "app": {
+  "id": 6,
+  "name": "Podio",
+  "category": "CRM and Sales",
+  "hint": "podio.com"
+ },
+ "finding": {
+  "one_liner": "Podio is a customizable work management platform with a complete programmable API and official MCP server integration.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "The Podio API uses the OAuth2 protocol and standard token flows, including client/server authorization codes, app authentication tokens, and direct username and password grants, all exchanging credentials for bearer tokens.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free Podio account and generate their API key directly from the account settings page, with paid tiers available for higher limits.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The Podio API is a complete programmable interface to all Podio functionality, with client libraries available in PHP, .NET, Ruby, Java, Python, and Android.",
+  "mcp": "official",
+  "mcp_note": "An official Podio MCP Server is provided by Progress at https://mcp.podio.com, giving AI assistants tools to read and write Podio data.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Podio provides self-serve API access, comprehensive REST API docs, multiple OAuth2 grant options, and an official MCP server.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.podio.com/authentication",
+    "quote": "The Podio API uses the OAuth2 protocol for authentication. This allows external apps to request authorization to Podio without having direct access to the user's password."
+   },
+   {
+    "field": "auth",
+    "url": "https://developers.podio.com/doc/oauth-authorization/get-access-token-22359",
+    "quote": "password: Use the end users mail and password to access the API. This is only valid for trusted clients"
+   },
+   {
+    "field": "access",
+    "url": "https://developers.podio.com/",
+    "quote": "You'll need a Podio account, first of all. Then you should review our Terms of API use and then grab an API key for each app you want to build from your account settings page."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.podio.com/",
+    "quote": "The Podio API is a complete programmable interface to all Podio functionality. We currently provide wrappers for PHP, .NET, Ruby, Java, Python, Android and Objective-C"
+   },
+   {
+    "field": "mcp",
+    "url": "https://www.progress.com/podio/documentation/using-podio/ai-and-mcp/podio-mcp-server-integration-guide",
+    "quote": "The Podio MCP Server is currently in beta and is intended for evaluation and testing. Features, limits, and behavior may change before general availability."
+   },
+   {
+    "field": "verdict",
+    "url": "https://developers.podio.com/index/faq",
+    "quote": "The Podio API is available to use for both paid and free Podio accounts. Both have full access to the API and the same base rate Limit A and Limit B apply."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developers.podio.com/authentication",
+   "quote": "The Podio API uses the OAuth2 protocol for authentication. This allows external apps to request authorization to Podio without having direct access to the user's password.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "auth",
+   "url": "https://developers.podio.com/doc/oauth-authorization/get-access-token-22359",
+   "quote": "password: Use the end users mail and password to access the API. This is only valid for trusted clients",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://developers.podio.com/",
+   "quote": "You'll need a Podio account, first of all. Then you should review our Terms of API use and then grab an API key for each app you want to build from your account settings page.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developers.podio.com/",
+   "quote": "The Podio API is a complete programmable interface to all Podio functionality. We currently provide wrappers for PHP, .NET, Ruby, Java, Python, Android and Objective-C",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://www.progress.com/podio/documentation/using-podio/ai-and-mcp/podio-mcp-server-integration-guide",
+   "quote": "The Podio MCP Server is currently in beta and is intended for evaluation and testing. Features, limits, and behavior may change before general availability.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://developers.podio.com/index/faq",
+   "quote": "The Podio API is available to use for both paid and free Podio accounts. Both have full access to the API and the same base rate Limit A and Limit B apply.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "access",
+     "problem": "The answers state access is 'self_serve_free', but the Pricing page (https://www.progress.com/podio/pricing) shows that the API is also included on paid plans ('API Integrations: 1000 calls per hour' across Free, Plus, and Premium), and importantly, higher API limits and API Add-ons are restricted to paid plans ('Add-ons are available on paid plans only'). Furthermore, the Free plan has severe operational limits such as a limit of 100 items per organization ('On the free plan, you have a limit of 100 items per organization'), making a realistic development or production setup dependent on paid plans.",
+     "by": "critic"
+    },
+    {
+     "field": "auth",
+     "problem": "The auth methods list only 'oauth2', but the documentation explicitly supports the username & password flow ('password' grant type in Get access token, https://developers.podio.com/doc/oauth-authorization/get-access-token-22359) which uses direct user credentials rather than OAuth redirect flows.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "auth",
+     "problem": "The answers list 'basic' authentication, but the documentation and pages show only OAuth 2.0 flows (including server-side, client-side, username & password, and app authentication flows), which exchange credentials for bearer tokens. 'Basic' is incorrect.",
+     "by": "critic"
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [],
+ "critic_read": [
+  "https://developers.podio.com/authentication/server_side",
+  "https://www.podio.com/",
+  "https://developers.podio.com/authentication/app_auth",
+  "https://developers.podio.com/doc/oauth-authorization/get-access-token-22359"
+ ]
+}

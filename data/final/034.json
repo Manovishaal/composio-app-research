@@ -1,0 +1,143 @@
+{
+ "app": {
+  "id": 34,
+  "name": "GoHighLevel",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "highlevel.stoplight.io"
+ },
+ "finding": {
+  "one_liner": "GoHighLevel provides a CRM and marketing platform with extensive REST APIs and an official Model Context Protocol (MCP) server.",
+  "auth_methods": [
+   "oauth2"
+  ],
+  "auth_note": "HighLevel supports OAuth 2.0 and Private Integration Tokens (PIT), which act as static/fixed OAuth2 Access Tokens sent as a Bearer token.",
+  "access": "self_serve_trial",
+  "access_note": "API access is available across subscription plans during the 14-day free trial period.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers contacts, conversations, calendars, workflows, payments, webhooks, and numerous other CRM features.",
+  "mcp": "official",
+  "mcp_note": "An official HighLevel MCP server (LeadConnector MCP Server) connects via OAuth across major AI clients.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for a free trial and build toolkits today using self-serve credentials.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://marketplace.gohighlevel.com/docs/Authorization/PrivateIntegrationsToken/index.html",
+    "quote": "Private Integrations, to put it simply, are static/fixed OAuth2 Access Tokens."
+   },
+   {
+    "field": "access",
+    "url": "https://www.gohighlevel.com/pricing",
+    "quote": "Start with a FREE 14-day trial on any plan below!"
+   },
+   {
+    "field": "api",
+    "url": "https://marketplace.gohighlevel.com/docs/",
+    "quote": "Comprehensive API Coverage Access all HighLevel platform features through our REST API."
+   },
+   {
+    "field": "mcp",
+    "url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+    "quote": "The HighLevel MCP Server, also called the LeadConnector MCP Server, connects through OAuth: sign in, choose the sub-account or sub-accounts to include, and approve the requested permissions."
+   },
+   {
+    "field": "verdict",
+    "url": "https://www.gohighlevel.com/pricing",
+    "quote": "Yes, we offer a 14-day free trial. You get full access to the features of your chosen tier so you can set up your account, build funnels, and test automations before you pay a dime."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://marketplace.gohighlevel.com/docs/Authorization/PrivateIntegrationsToken/index.html",
+   "quote": "Private Integrations, to put it simply, are static/fixed OAuth2 Access Tokens.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://www.gohighlevel.com/pricing",
+   "quote": "Start with a FREE 14-day trial on any plan below!",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://marketplace.gohighlevel.com/docs/",
+   "quote": "Comprehensive API Coverage Access all HighLevel platform features through our REST API.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+   "quote": "The HighLevel MCP Server, also called the LeadConnector MCP Server, connects through OAuth: sign in, choose the sub-account or sub-accounts to include, and approve the requested permissions.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://www.gohighlevel.com/pricing",
+   "quote": "Yes, we offer a 14-day free trial. You get full access to the features of your chosen tier so you can set up your account, build funnels, and test automations before you pay a dime.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "auth",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation : HighLevel supports two primary authentication methods for modern API integrations. Private Integration Tokens (PIT) ... OAuth 2.0"
+    },
+    {
+     "field": "access",
+     "problem": "The researcher listed access as 'paid_plan', but GoHighLevel offers a 14-day free trial on all plans ('Starter', 'Unlimited', and 'Founder') as documented on https://www.gohighlevel.com/pricing which states: 'Start with a FREE 14-day trial on any plan below!'. Additionally, API access is available across these plans during the trial period, making 'self_serve_trial' more accurate.",
+     "by": "critic"
+    },
+    {
+     "field": "verdict",
+     "problem": "The researcher set the verdict to 'verdict_with_friction' due to the paid plan requirement. However, since a developer can sign up for a 14-day free trial and obtain API credentials immediately, the verdict should be 'ready'.",
+     "by": "critic"
+    },
+    {
+     "field": "auth",
+     "problem": "The researcher listed 'token' as an authentication method. The documentation refers to 'Private Integration Tokens' (PIT), but explicitly clarifies that 'Private Integrations, to put it simply, are static/fixed OAuth2 Access Tokens' and are sent in the Authorization header as a Bearer token. According to the definitions, a static key issued in a dashboard is 'api_key'.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "auth",
+     "problem": "The researcher listed 'api_key' alongside 'oauth2', but the documentation explicitly notes that 'Private Integrations, to put it simple, are static/fixed OAuth2 Access Tokens' (sent in a Bearer header). The only supported developer auth methods for calling the API directly are OAuth 2.0 and Private Integration Tokens (PIT), making 'oauth2' the correct sole classification.",
+     "by": "critic"
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [
+  "auth_methods",
+  "access",
+  "verdict",
+  "main_blocker"
+ ],
+ "critic_read": [
+  "https://www.gohighlevel.com/pricing",
+  "https://help.gohighlevel.com/support/solutions/articles/155000003054-private-integrations-everything-you-need-to-know",
+  "https://marketplace.gohighlevel.com/docs/ghl/surveys/get-surveys-submissions/",
+  "https://marketplace.gohighlevel.com/docs/oauth/ExternalAuthentication/"
+ ]
+}

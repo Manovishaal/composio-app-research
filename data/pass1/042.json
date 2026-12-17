@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 42,
+  "name": "WooCommerce",
+  "category": "Ecommerce",
+  "hint": "woocommerce.com/document/woocommerce-rest-api"
+ },
+ "finding": {
+  "one_liner": "WooCommerce is a flexible, open-source e-commerce platform built on WordPress that provides a REST API and MCP integration for managing products, orders, and store operations.",
+  "auth_methods": [
+   "api_key",
+   "basic",
+   "oauth2",
+   "other"
+  ],
+  "auth_note": "The REST API authenticates using Consumer Keys and Secrets via HTTP Basic Authentication, query parameters, or OAuth 1.0a. The MCP server uses WooCommerce REST API keys passed via the X-MCP-API-Key header or tokens.",
+  "access": "self_serve_free",
+  "access_note": "WooCommerce core is free and open-source to download and install on your own hosting provider, with API keys generated directly within the WordPress admin dashboard.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The WooCommerce REST API (v3) covers core store resources including products, orders, customers, and reporting.",
+  "mcp": "official",
+  "mcp_note": "WooCommerce provides official Model Context Protocol (MCP) support and plugins to connect AI assistants directly to store operations and abilities.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A fully functional toolkit can be built today using the self-hosted open-source WooCommerce plugin and standard REST API credentials.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+    "quote": "You may use HTTP Basic Auth by providing the REST API Consumer Key as the username and the REST API Consumer Secret as the password."
+   },
+   {
+    "field": "access",
+    "url": "https://woocommerce.com/pricing/",
+    "quote": "WooCommerce is the free, Open Source ecommerce platform for WordPress. Build a custom online store and only pay for the added features you use — no platform fees, no revenue share."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.woocommerce.com/docs/apis/rest-api/",
+    "quote": "WooCommerce (WC) 2.6+ is fully integrated with the WordPress REST API. This allows WC data to be created, read, updated, and deleted using requests in JSON format"
+   },
+   {
+    "field": "mcp",
+    "url": "https://developer.woocommerce.com/docs/features/mcp/",
+    "quote": "WooCommerce registers store operations as abilities in WordPress. AI assistants can discover and run those abilities through the Model Context Protocol (MCP)"
+   },
+   {
+    "field": "verdict",
+    "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+    "quote": "Most integrations require you to generate API keys in WooCommerce and enter them in the external service to establish the connection."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "WooCommerce API authentication developer documentation woocommerce.com/document/woocommerce-rest-api",
+  "WooCommerce API access pricing plan requirements",
+  "WooCommerce MCP server official"
+ ],
+ "picked": [
+  "https://woocommerce.com/document/woocommerce-rest-api/",
+  "https://developer.woocommerce.com/docs/apis/rest-api/",
+  "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+  "https://woocommerce.com/pricing/",
+  "https://developer.woocommerce.com/docs/features/mcp/",
+  "https://woocommerce.com/document/w7s-mcp/"
+ ],
+ "read": [
+  "https://woocommerce.com/document/woocommerce-rest-api/",
+  "https://developer.woocommerce.com/docs/apis/rest-api/",
+  "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+  "https://woocommerce.com/pricing/",
+  "https://developer.woocommerce.com/docs/features/mcp/",
+  "https://woocommerce.com/document/w7s-mcp/"
+ ]
+}

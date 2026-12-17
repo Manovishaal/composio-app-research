@@ -1,0 +1,77 @@
+{
+ "app": {
+  "id": 94,
+  "name": "Consensus",
+  "category": "AI, Research and Media-native",
+  "hint": "consensus.app (OAuth requested)"
+ },
+ "finding": {
+  "one_liner": "Consensus is an AI-powered academic search engine and API providing semantic search over 400M+ research papers with citations.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "Consensus supports OAuth 2.0 authentication and API keys passed as Bearer tokens.",
+  "access": "paid_plan",
+  "access_note": "Consensus API features and tools require a paid plan, though an account can be created for free.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers paper search, threads/research agents, collections, and citations.",
+  "mcp": "official",
+  "mcp_note": "An official remote Model Context Protocol (MCP) server is maintained at mcp.consensus.app/mcp.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "A toolkit can be built today using API keys or OAuth, but full API usage and threads require a paid plan.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://github.com/Consensus-NLP/consensus-mcp",
+    "quote": "Point it at https://mcp.consensus.app/mcp and sign in with OAuth, or send an API key as a Bearer token: Authorization: Bearer YOUR_API_KEY"
+   },
+   {
+    "field": "access",
+    "url": "https://consensus.app/home/api/",
+    "quote": "The same index, filters and research agent behind Consensus. Included on every paid plan, and Deep includes 5x the usage of Pro."
+   },
+   {
+    "field": "api",
+    "url": "https://consensus.app/home/api/",
+    "quote": "Building your own application, RAG pipeline or agent? The same search is available as a REST API at api.consensus.app/v1/search, with a Threads API for the research agent."
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/Consensus-NLP/consensus-mcp",
+    "quote": "Official Consensus MCP server. Semantic search over 400M+ research papers, including all of PubMed, for Claude, ChatGPT, Cursor and any MCP client."
+   },
+   {
+    "field": "verdict",
+    "url": "https://consensus.app/home/api/",
+    "quote": "Ready to Build? Start building with peer-reviewed research today. Create API key"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": "none"
+ },
+ "searches": [
+  "Consensus API authentication developer documentation consensus.app (OAuth requested)",
+  "Consensus API access pricing plan requirements",
+  "Consensus MCP server official"
+ ],
+ "picked": [
+  "https://docs.consensus.app/api-get-started",
+  "https://docs.consensus.app/api-plans-and-access",
+  "https://support.goconsensus.com/consensus-api-documents",
+  "https://help.consensus.app/en/articles/16516328-the-consensus-api",
+  "https://docs.consensus.app/consensus-mcp",
+  "https://github.com/Consensus-NLP/consensus-mcp",
+  "https://consensus.app/home/api/"
+ ],
+ "read": [
+  "https://support.goconsensus.com/consensus-api-documents",
+  "https://github.com/Consensus-NLP/consensus-mcp",
+  "https://consensus.app/home/api/",
+  "https://consensus.app/"
+ ]
+}

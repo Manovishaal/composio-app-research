@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 30,
+  "name": "Vonage",
+  "category": "Communications and Messaging",
+  "hint": "developer.vonage.com"
+ },
+ "finding": {
+  "one_liner": "Vonage provides communications and messaging APIs for voice, video, SMS, and authentication.",
+  "auth_methods": [
+   "api_key",
+   "token"
+  ],
+  "auth_note": "Vonage APIs use Basic Authentication (API Key and API Secret) or JWT Bearer authentication signed with your Vonage Application's private key.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free account with no credit card required.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST APIs cover messaging, voice, video, verification, and network features.",
+  "mcp": "official",
+  "mcp_note": "Vonage offers an official Documentation MCP Server and a Server API Bindings MCP Server.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up for a free account, use self-serve credentials, and access official MCP servers today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.vonage.com/en/verify/concepts/authentication",
+    "quote": "Verify supports two authentication methods: Basic authentication and JWT Bearer authentication."
+   },
+   {
+    "field": "access",
+    "url": "https://developer.vonage.com/en/blog/introducing-the-vonage-documentation-mcp-server",
+    "quote": "Free to try, no credit card required."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.vonage.com/en/documentation",
+    "quote": "Explore our comprehensive guides, API references, and tools to build powerful communication and security experiences."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developer.vonage.com/en/mcp-server/conceptual-guides/introduction-to-vonage-mcp",
+    "quote": "Vonage provides a few different individual MCP implementations, based on your needs. We have a Documentation Server... and a Server API Binding MCP server"
+   },
+   {
+    "field": "verdict",
+    "url": "https://developer.vonage.com/en/home",
+    "quote": "Create a free account now! Experience seamless connectivity, real-time messaging, and crystal-clear voice and video calls—all at your fingertips."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Vonage API authentication developer documentation developer.vonage.com",
+  "Vonage API access pricing plan requirements",
+  "Vonage MCP server official"
+ ],
+ "picked": [
+  "https://developer.vonage.com/en/documentation",
+  "https://developer.vonage.com/en/verify/concepts/authentication",
+  "https://www.vonage.com/communications-apis/pricing/",
+  "https://developer.vonage.com/en/mcp-server/overview",
+  "https://developer.vonage.com/en/mcp-server/conceptual-guides/introduction-to-vonage-mcp",
+  "https://developer.vonage.com/en/blog/introducing-the-vonage-documentation-mcp-server",
+  "https://developer.vonage.com/en/mcp-server/how-to-guides/install-documentation-mcp-server"
+ ],
+ "read": [
+  "https://developer.vonage.com/en/documentation",
+  "https://developer.vonage.com/en/verify/concepts/authentication",
+  "https://developer.vonage.com/en/mcp-server/overview",
+  "https://developer.vonage.com/en/mcp-server/conceptual-guides/introduction-to-vonage-mcp",
+  "https://developer.vonage.com/en/blog/introducing-the-vonage-documentation-mcp-server",
+  "https://developer.vonage.com/en/mcp-server/how-to-guides/install-documentation-mcp-server",
+  "https://developer.vonage.com/en/home"
+ ]
+}

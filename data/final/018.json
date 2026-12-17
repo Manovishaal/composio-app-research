@@ -1,0 +1,148 @@
+{
+ "app": {
+  "id": 18,
+  "name": "Help Scout",
+  "category": "Support and Helpdesk",
+  "hint": "helpscout.com"
+ },
+ "finding": {
+  "one_liner": "Help Scout is an AI-powered customer support platform featuring REST APIs for mailboxes and knowledge bases, alongside an official MCP server.",
+  "auth_methods": [
+   "oauth2",
+   "api_key"
+  ],
+  "auth_note": "The Inbox API uses OAuth 2.0 authorization, while the Docs API uses static API keys passed via HTTP Basic Authentication with a dummy password.",
+  "access": "paid_plan",
+  "access_note": "API access requires at least a Standard paid plan; the free plan does not include access to the API.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST APIs provide extensive coverage of conversations, customers, mailboxes, and Docs sites.",
+  "mcp": "official",
+  "mcp_note": "Help Scout provides an official Model Context Protocol (MCP) server accessible at https://mcp.helpscout.net/mcp.",
+  "verdict": "ready_with_friction",
+  "main_blocker": "paid_plan",
+  "verdict_note": "Toolkits can be built today via the public REST APIs or the official MCP server, but API access requires a paid plan.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+    "quote": "This is an HTTPS-only API and it uses OAuth 2.0 authorization, implementing Authorization Code and Client Credential flows."
+   },
+   {
+    "field": "auth",
+    "url": "https://developer.helpscout.com/docs-api/",
+    "quote": "Authentication is based on API keys. Each API key is associated with a Help Scout user. Results returned from various responses are based upon the role of the user to which the API key is tied. The API key is passed via HTTP Basic Authentication and goes in the username field. A dummy password, such as X, goes in the password field."
+   },
+   {
+    "field": "access",
+    "url": "https://docs.helpscout.com/article/1140-mailbox-api",
+    "quote": "Each paid Help Scout plan has different levels of API access."
+   },
+   {
+    "field": "api",
+    "url": "https://developer.helpscout.com/mailbox-api/",
+    "quote": "Welcome to the second generation of our Inbox API. This is an HTTPS-only API, with OAuth 2 authentication and CORS support running at: https://api.helpscout.net/v2"
+   },
+   {
+    "field": "mcp",
+    "url": "https://articles.helpscout.com/blog/introducing-help-scout-mcp/",
+    "quote": "Today, we're bringing Help Scout's Model Context Protocol (MCP) server out of beta, making it generally available to all Help Scout customers."
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports",
+    "quote": "Help Scout MCP gives AI assistants secure, official access to Help Scout data. You can connect Claude, ChatGPT, Cursor, and your own internal AI tools directly to Help Scout to pull up conversations, customer details, mailbox data, and Docs content."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "quotes": [
+  {
+   "field": "auth",
+   "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+   "quote": "This is an HTTPS-only API and it uses OAuth 2.0 authorization, implementing Authorization Code and Client Credential flows.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "auth",
+   "url": "https://developer.helpscout.com/docs-api/",
+   "quote": "Authentication is based on API keys. Each API key is associated with a Help Scout user. Results returned from various responses are based upon the role of the user to which the API key is tied. The API key is passed via HTTP Basic Authentication and goes in the username field. A dummy password, such as X, goes in the password field.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "access",
+   "url": "https://docs.helpscout.com/article/1140-mailbox-api",
+   "quote": "Each paid Help Scout plan has different levels of API access.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "api",
+   "url": "https://developer.helpscout.com/mailbox-api/",
+   "quote": "Welcome to the second generation of our Inbox API. This is an HTTPS-only API, with OAuth 2 authentication and CORS support running at: https://api.helpscout.net/v2",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "mcp",
+   "url": "https://articles.helpscout.com/blog/introducing-help-scout-mcp/",
+   "quote": "Today, we're bringing Help Scout's Model Context Protocol (MCP) server out of beta, making it generally available to all Help Scout customers.",
+   "status": "found",
+   "via": "http"
+  },
+  {
+   "field": "verdict",
+   "url": "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports",
+   "quote": "Help Scout MCP gives AI assistants secure, official access to Help Scout data. You can connect Claude, ChatGPT, Cursor, and your own internal AI tools directly to Help Scout to pull up conversations, customer details, mailbox data, and Docs content.",
+   "status": "found",
+   "via": "http"
+  }
+ ],
+ "history": [
+  {
+   "attempt": 1,
+   "problems": [
+    {
+     "field": "access",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://docs.helpscout.com/article/1140-mailbox-api : Each paid Help Scout plan has different levels of API access. ... The Free plan does not include access to the API or integrations."
+    },
+    {
+     "field": "auth",
+     "by": "oauth check",
+     "problem": "Lists ['api_key'], but the notes or quotes describe getting a token with client credentials. If the key is only used to obtain an OAuth access token, the method is 'oauth2' alone. Keep the others only if API calls accept them directly."
+    },
+    {
+     "field": "access",
+     "problem": "The researcher listed access as 'self_serve_free', but Help Scout support documentation (https://docs.helpscout.com/article/1140-mailbox-api) explicitly states that 'The Free plan does not include access to the API or integrations.' API access requires at least a Standard paid plan. Therefore, access should be classified as 'paid_plan'.",
+     "by": "critic"
+    }
+   ]
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    {
+     "field": "access",
+     "by": "quote check",
+     "problem": "Quote is not on the cited page. https://docs.helpscout.com/article/1140-mailbox-api : Each paid Help Scout plan has different levels of API access. ... The Free plan does not include access to the API or integrations."
+    }
+   ]
+  }
+ ],
+ "open_problems": [],
+ "changed": [
+  "access"
+ ],
+ "critic_read": [
+  "https://www.helpscout.com/pricing/",
+  "https://www.helpscout.com/blog/help-scout-free-plan/",
+  "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+  "https://articles.helpscout.com/blog/help-scout-api/"
+ ]
+}

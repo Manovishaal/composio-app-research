@@ -1,0 +1,81 @@
+{
+ "app": {
+  "id": 56,
+  "name": "Firecrawl",
+  "category": "Data, SEO and Scraping",
+  "hint": "firecrawl.dev"
+ },
+ "finding": {
+  "one_liner": "Web crawling, scraping, search, and data indexing API for AI agents.",
+  "auth_methods": [
+   "api_key",
+   "oauth2",
+   "none"
+  ],
+  "auth_note": "Authentication requires an API key passed in the Authorization header as a Bearer token, or OAuth/keyless access depending on the endpoint.",
+  "access": "self_serve_free",
+  "access_note": "New accounts start on a free plan with 1,000 monthly credits and no credit card required.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers scraping, crawling, mapping, searching, interactive browser sessions, document parsing, monitoring, and agent workflows.",
+  "mcp": "official",
+  "mcp_note": "Firecrawl provides an official MCP server supporting full tool integration via hosted endpoints or local npx execution.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "Firecrawl provides instant self-serve access with a generous free tier and comprehensive documentation.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://docs.firecrawl.dev/api-reference/introduction",
+    "quote": "For authentication, include an Authorization header on every request except the keyless endpoints described below. The header should contain Bearer fc-123456789, where fc-123456789 represents your API Key."
+   },
+   {
+    "field": "access",
+    "url": "https://www.firecrawl.dev/pricing",
+    "quote": "Free Plan A lightweight way to get started. No cost, no card, no hassle. 1,000 credits / month $0 / month Get started"
+   },
+   {
+    "field": "api",
+    "url": "https://docs.firecrawl.dev/api-reference/introduction",
+    "quote": "All requests contain the following base URL: https://api.firecrawl.dev"
+   },
+   {
+    "field": "mcp",
+    "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+    "quote": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client."
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.firecrawl.dev/introduction",
+    "quote": "Create a free account for direct API access and higher limits"
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Firecrawl API authentication developer documentation firecrawl.dev",
+  "Firecrawl API access pricing plan requirements",
+  "Firecrawl MCP server official"
+ ],
+ "picked": [
+  "https://docs.firecrawl.dev/api-reference/introduction",
+  "https://docs.firecrawl.dev/introduction",
+  "https://www.firecrawl.dev/pricing",
+  "https://docs.firecrawl.dev/billing",
+  "https://docs.firecrawl.dev/mcp-server",
+  "https://github.com/firecrawl/firecrawl-mcp-server",
+  "https://www.firecrawl.dev/use-cases/ai-mcps"
+ ],
+ "read": [
+  "https://docs.firecrawl.dev/api-reference/introduction",
+  "https://docs.firecrawl.dev/introduction",
+  "https://www.firecrawl.dev/pricing",
+  "https://docs.firecrawl.dev/billing",
+  "https://docs.firecrawl.dev/mcp-server",
+  "https://github.com/firecrawl/firecrawl-mcp-server",
+  "https://www.firecrawl.dev/use-cases/ai-mcps"
+ ]
+}

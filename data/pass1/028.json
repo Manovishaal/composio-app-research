@@ -1,0 +1,78 @@
+{
+ "app": {
+  "id": 28,
+  "name": "WhatsApp Business",
+  "category": "Communications and Messaging",
+  "hint": "developers.facebook.com/docs/whatsapp"
+ },
+ "finding": {
+  "one_liner": "Enterprise-grade APIs for messaging and calling on the WhatsApp Business Platform.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Requests use a bearer token, which can be a temporary token, system user access token, or OAuth token.",
+  "access": "self_serve_free",
+  "access_note": "Developers can register for free, create a Meta app, and generate temporary or system user access tokens.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "The REST API covers message sending, templates, phone numbers, media, webhooks, and account settings.",
+  "mcp": "official",
+  "mcp_note": "An official Model Context Protocol server exists, named WhatsApp Business Tools.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up, create an app, obtain credentials, and build an integration today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/reference/whatsapp-business-phone-number/message-api",
+    "quote": "Authorization | string | ✓ | Bearer token for API authentication. This should be a valid access token obtained through the appropriate OAuth flow or system user token."
+   },
+   {
+    "field": "access",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
+    "quote": "If not yet registered, visit the developer registration page and follow the prompts."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/overview",
+    "quote": "Build with us... Cloud API: Send and receive WhatsApp messages, make WhatsApp calls, and more from your business phone number."
+   },
+   {
+    "field": "mcp",
+    "url": "https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp",
+    "quote": "For developers building on the WhatsApp Business Platform (Cloud API) — the WhatsApp Business Tools MCP server lets your AI agent and IDE assistant manage and debug your WhatsApp Business integration from one place."
+   },
+   {
+    "field": "verdict",
+    "url": "https://whatsappbusiness.com/resources/faq/",
+    "quote": "Directly accessing the WhatsApp Business Platform by signing up here. You must be a developer in order to do so as this requires being able to call our APIs and set up webhooks."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "WhatsApp Business API authentication developer documentation developers.facebook.com/docs/whatsapp",
+  "WhatsApp Business API access pricing plan requirements",
+  "WhatsApp Business MCP server official"
+ ],
+ "picked": [
+  "https://developers.facebook.com/documentation/business-messaging/whatsapp/overview",
+  "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
+  "https://developers.facebook.com/documentation/business-messaging/whatsapp/reference/whatsapp-business-phone-number/message-api",
+  "https://whatsappbusiness.com/products/platform-pricing/",
+  "https://whatsappbusiness.com/resources/faq/",
+  "https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp"
+ ],
+ "read": [
+  "https://developers.facebook.com/documentation/business-messaging/whatsapp/overview",
+  "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
+  "https://developers.facebook.com/documentation/business-messaging/whatsapp/reference/whatsapp-business-phone-number/message-api",
+  "https://whatsappbusiness.com/products/platform-pricing/",
+  "https://whatsappbusiness.com/resources/faq/",
+  "https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp"
+ ]
+}

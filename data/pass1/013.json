@@ -1,0 +1,80 @@
+{
+ "app": {
+  "id": 13,
+  "name": "Freshdesk",
+  "category": "Support and Helpdesk",
+  "hint": "freshdesk.com"
+ },
+ "finding": {
+  "one_liner": "Freshdesk is a customer support helpdesk software providing ticketing, shared inbox, and multichannel support capabilities with extensive REST APIs and an official MCP server.",
+  "auth_methods": [
+   "api_key",
+   "oauth2"
+  ],
+  "auth_note": "Authentication can be performed using an API key (passed via Basic auth as username with 'X' as password) or via OAuth 2.0 scopes. MCP integration authenticates via an API key.",
+  "access": "self_serve_free",
+  "access_note": "Developers can sign up for a free trial or account and retrieve their API key directly from their profile settings.",
+  "api_types": [
+   "rest"
+  ],
+  "api_breadth": "broad",
+  "api_note": "Freshdesk provides a comprehensive REST API covering tickets, contacts, agents, discussions, ticket fields, and more.",
+  "mcp": "official",
+  "mcp_note": "Freshworks provides an official Model Context Protocol (MCP) server that exposes capabilities such as creating and managing tickets.",
+  "verdict": "ready",
+  "main_blocker": "none",
+  "verdict_note": "A developer can sign up, get an API key, use the REST API, or connect the official MCP server today.",
+  "evidence": [
+   {
+    "field": "auth",
+    "url": "https://support.freshdesk.com/support/solutions/articles/215517-how-to-find-your-api-key",
+    "quote": "Log in to your account. Click on your profile picture on the top right and select Profile Settings. On the right pane, click on the View API key option and complete the captcha verification. Copy-paste this as required to authenticate third-party solutions."
+   },
+   {
+    "field": "access",
+    "url": "https://www.freshworks.com/freshdesk/pricing/",
+    "quote": "When you sign up, you instantly get access to our Enterprise plan for 14 days. We will alert you before your trial expires."
+   },
+   {
+    "field": "api",
+    "url": "https://developers.freshdesk.com/api/",
+    "quote": "Freshdesk Api Reference Introduction Overview What are APIs What's New Rate Limit The number of API calls per hour Policies Changelog Getting Started Authentication How does it work? Who can access my helpdesk?"
+   },
+   {
+    "field": "mcp",
+    "url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+    "quote": "The Freshworks Model Context Protocol (MCP) server enables AI tools like Cursor and Claude to securely connect and interact with Freshdesk."
+   },
+   {
+    "field": "verdict",
+    "url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+    "quote": "Starting September 10, 2026, the Freshworks MCP integration is generally available. The rate limits and action allowances for each plan are outlined below."
+   }
+  ],
+  "needs_human": false,
+  "human_reason": ""
+ },
+ "searches": [
+  "Freshdesk API authentication developer documentation freshdesk.com",
+  "Freshdesk API access pricing plan requirements",
+  "Freshdesk MCP server official"
+ ],
+ "picked": [
+  "https://developers.freshdesk.com/api/",
+  "https://developers.freshdesk.com/",
+  "https://support.freshdesk.com/support/solutions/articles/215517-how-to-find-your-api-key",
+  "https://www.freshworks.com/freshdesk/pricing/",
+  "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+  "https://www.freshworks.com/freshdesk/omni/mcp/",
+  "https://support.freshdesk.com/support/solutions/articles/225439-what-are-the-rate-limits-for-the-api-calls-to-freshdesk-"
+ ],
+ "read": [
+  "https://developers.freshdesk.com/api/",
+  "https://developers.freshdesk.com/",
+  "https://support.freshdesk.com/support/solutions/articles/215517-how-to-find-your-api-key",
+  "https://www.freshworks.com/freshdesk/pricing/",
+  "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+  "https://www.freshworks.com/freshdesk/omni/mcp/",
+  "https://support.freshdesk.com/support/solutions/articles/225439-what-are-the-rate-limits-for-the-api-calls-to-freshdesk-"
+ ]
+}
